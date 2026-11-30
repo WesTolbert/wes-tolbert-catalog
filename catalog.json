@@ -133,7 +133,8 @@
    "modelTakeaway": {
     "model": "compounding",
     "line": "Habits compound like interest. A one-percent improvement repeated daily is not small — it is a different life, on a delay."
-   }
+   },
+   "isbn13": "9780735211292"
   },
   {
    "id": "project-hail-mary",
@@ -157,7 +158,8 @@
    "rating": 4.7,
    "year": 2021,
    "list": "new-arrival",
-   "bestFor": "One astronaut wakes up alone, tasked with saving humanity"
+   "bestFor": "One astronaut wakes up alone, tasked with saving humanity",
+   "isbn13": "9780593135204"
   },
   {
    "id": "the-midnight-library",
@@ -181,7 +183,8 @@
    "price": 18,
    "rating": 4,
    "year": 2020,
-   "bestFor": "Every book a life she could have lived"
+   "bestFor": "Every book a life she could have lived",
+   "isbn13": "9780525559474"
   },
   {
    "id": "sapiens",
@@ -209,7 +212,8 @@
     "model": "narrative-fallacy",
     "line": "Money, nations, and companies run on shared stories. Know which story you are inside of, and who profits from you believing it."
    },
-   "bestFor": "The big history of how we took over"
+   "bestFor": "The big history of how we took over",
+   "isbn13": "9780062316097"
   },
   {
    "id": "the-name-of-the-wind",
@@ -231,7 +235,8 @@
    "mentalModels": [
     "circle-of-competence"
    ],
-   "bestFor": "A legendary wizard tells his own story"
+   "bestFor": "A legendary wizard tells his own story",
+   "isbn13": "9780756404741"
   },
   {
    "id": "educated",
@@ -255,7 +260,8 @@
    "rating": 4.4,
    "year": 2018,
    "list": "trending",
-   "bestFor": "A memoir of breaking away to learn"
+   "bestFor": "A memoir of breaking away to learn",
+   "isbn13": "9780399590504"
   },
   {
    "id": "gone-girl",
@@ -278,7 +284,8 @@
    "price": 18,
    "rating": 4.2,
    "year": 2012,
-   "bestFor": "A wife vanishes on her anniversary"
+   "bestFor": "A wife vanishes on her anniversary",
+   "isbn13": "9780307588371"
   },
   {
    "id": "the-song-of-achilles",
@@ -300,7 +307,8 @@
    "price": 17.99,
    "rating": 4.3,
    "year": 2011,
-   "bestFor": "The Iliad, retold as a love story"
+   "bestFor": "The Iliad, retold as a love story",
+   "isbn13": "9780062060624"
   },
   {
    "id": "thinking-fast-and-slow",
@@ -330,7 +338,8 @@
    "modelTakeaway": {
     "model": "system-1-system-2",
     "line": "Your first answer is a draft, not a verdict. Slow down long enough for the second system to check the first one's work."
-   }
+   },
+   "isbn13": "9780374533557"
   },
   {
    "id": "the-long-field",
@@ -351,7 +360,8 @@
    "mentalModels": [
     "opportunity-cost"
    ],
-   "bestFor": "A slow memoir of place and belonging"
+   "bestFor": "A slow memoir of place and belonging",
+   "isbn13": "9781956763676"
   },
   {
    "id": "cloud-cuckoo-land",
@@ -374,7 +384,8 @@
    "mentalModels": [
     "inversion"
    ],
-   "bestFor": "A novel about the books that save us"
+   "bestFor": "A novel about the books that save us",
+   "isbn13": "9781982168445"
   },
   {
    "id": "the-anthropocene-reviewed",
@@ -396,7 +407,8 @@
    "mentalModels": [
     "narrative-fallacy"
    ],
-   "bestFor": "Short essays that rate the world, tenderly"
+   "bestFor": "Short essays that rate the world, tenderly",
+   "isbn13": "9780525556534"
   },
   {
    "id": "a-line-made-by-walking",
@@ -418,7 +430,8 @@
    "mentalModels": [
     "map-is-not-the-territory"
    ],
-   "bestFor": "A quiet novel of art and retreat"
+   "bestFor": "A quiet novel of art and retreat",
+   "isbn13": "9781328915818"
   },
   {
    "id": "the-overstory",
@@ -441,7 +454,8 @@
    "mentalModels": [
     "compounding"
    ],
-   "bestFor": "Fiction that thinks like a forest"
+   "bestFor": "Fiction that thinks like a forest",
+   "isbn13": "9780393356687"
   },
   {
    "id": "ways-of-seeing",
@@ -463,7 +477,8 @@
    "year": 1972,
    "list": "staff-pick",
    "cover": "https://images-na.ssl-images-amazon.com/images/P/0140135154.01._SCLZZZZZZZ_.jpg",
-   "bestFor": "Learning to actually see images"
+   "bestFor": "Learning to actually see images",
+   "isbn13": "9780140135152"
   },
   {
    "id": "dune",
@@ -485,7 +500,8 @@
    "mentalModels": [
     "second-order-thinking"
    ],
-   "bestFor": "The science-fiction epic everything cites"
+   "bestFor": "The science-fiction epic everything cites",
+   "isbn13": "9780441013593"
   },
   {
    "id": "the-design-of-everyday-things",
@@ -511,7 +527,8 @@
     "model": "first-principles",
     "line": "When you push a door that should be pulled, that is not your failure — it is the design's. Blame the affordance, then fix the system."
    },
-   "bestFor": "Anyone who has ever pushed a pull door"
+   "bestFor": "Anyone who has ever pushed a pull door",
+   "isbn13": "9780465050659"
   },
   {
    "id": "the-law-of-the-sublime",
@@ -533,7 +550,8 @@
     "map-is-not-the-territory"
    ],
    "year": 2026,
-   "list": "new-arrival"
+   "list": "new-arrival",
+   "isbn13": "9781984881045"
   },
   {
    "id": "carry-more-without-breaking",
@@ -571,7 +589,8 @@
    "mentalModels": [
     "map-is-not-the-territory"
    ],
-   "year": 2019
+   "year": 2019,
+   "isbn13": "9781949996067"
   },
   {
    "id": "the-dictators-handbook",
@@ -595,7 +614,8 @@
    "modelTakeaway": {
     "model": "incentives",
     "line": "Leaders do what keeps them in power, not what their speeches say. Read the incentives and the behavior explains itself."
-   }
+   },
+   "isbn13": "9781610391849"
   },
   {
    "id": "the-denial-of-death",
@@ -614,7 +634,8 @@
    "mentalModels": [
     "loss-aversion"
    ],
-   "year": 1973
+   "year": 1973,
+   "isbn13": "9780684832401"
   },
   {
    "id": "the-status-game",
@@ -634,7 +655,8 @@
     "system-1-system-2",
     "social-proof"
    ],
-   "year": 2021
+   "year": 2021,
+   "isbn13": "9780008354671"
   },
   {
    "id": "the-farther-reaches-of-human-nature",
@@ -653,7 +675,8 @@
    "mentalModels": [
     "first-principles"
    ],
-   "year": 1971
+   "year": 1971,
+   "isbn13": "9780140194708"
   },
   {
    "id": "the-courage-to-be-disliked",
@@ -672,7 +695,8 @@
    "mentalModels": [
     "inversion"
    ],
-   "year": 2018
+   "year": 2018,
+   "isbn13": "9781668069530"
   },
   {
    "id": "understanding-human-nature",
@@ -710,7 +734,8 @@
    "mentalModels": [
     "narrative-fallacy"
    ],
-   "year": 1964
+   "year": 1964,
+   "isbn13": "9780440351832"
   },
   {
    "id": "the-origins-and-history-of-consciousness",
@@ -729,7 +754,8 @@
    "mentalModels": [
     "compounding"
    ],
-   "year": 1949
+   "year": 1949,
+   "isbn13": "9780691163598"
   },
   {
    "id": "good-strategy-bad-strategy",
@@ -752,7 +778,8 @@
    "modelTakeaway": {
     "model": "first-principles",
     "line": "Strategy starts with diagnosis: name the obstacle honestly. Most strategy fails because it skips the hard part."
-   }
+   },
+   "isbn13": "9780307886231"
   },
   {
    "id": "the-strategy-paradox",
@@ -771,7 +798,8 @@
    "mentalModels": [
     "second-order-thinking"
    ],
-   "year": 2007
+   "year": 2007,
+   "isbn13": "9780385516228"
   },
   {
    "id": "playing-to-win",
@@ -791,7 +819,8 @@
     "opportunity-cost",
     "the-niche"
    ],
-   "year": 2013
+   "year": 2013,
+   "isbn13": "9781422187395"
   },
   {
    "id": "competitive-strategy",
@@ -812,7 +841,8 @@
     "the-niche",
     "red-queen-effect"
    ],
-   "year": 1980
+   "year": 1980,
+   "isbn13": "9780684841489"
   },
   {
    "id": "the-innovators-dilemma",
@@ -832,7 +862,8 @@
     "inversion",
     "red-queen-effect"
    ],
-   "year": 1997
+   "year": 1997,
+   "isbn13": "9781422196021"
   },
   {
    "id": "the-three-rules",
@@ -851,7 +882,8 @@
    "mentalModels": [
     "compounding"
    ],
-   "year": 2013
+   "year": 2013,
+   "isbn13": "9781591846147"
   },
   {
    "id": "the-lords-of-strategy",
@@ -870,7 +902,8 @@
    "mentalModels": [
     "narrative-fallacy"
    ],
-   "year": 2010
+   "year": 2010,
+   "isbn13": "9781591397823"
   },
   {
    "id": "the-mckinsey-way",
@@ -889,7 +922,8 @@
    "mentalModels": [
     "first-principles"
    ],
-   "year": 1999
+   "year": 1999,
+   "isbn13": "9780070534483"
   },
   {
    "id": "letters-from-a-stoic",
@@ -909,7 +943,8 @@
     "opportunity-cost",
     "the-lindy-effect"
    ],
-   "year": 1969
+   "year": 1969,
+   "isbn13": "9780140442106"
   },
   {
    "id": "discourses-and-selected-writings",
@@ -928,7 +963,8 @@
    "mentalModels": [
     "circle-of-competence"
    ],
-   "year": 2008
+   "year": 2008,
+   "isbn13": "9780140449464"
   },
   {
    "id": "on-obligations",
@@ -947,7 +983,8 @@
    "mentalModels": [
     "second-order-thinking"
    ],
-   "year": 2009
+   "year": 2009,
+   "isbn13": "9780199540716"
   },
   {
    "id": "the-inner-citadel",
@@ -966,7 +1003,8 @@
    "mentalModels": [
     "map-is-not-the-territory"
    ],
-   "year": 1998
+   "year": 1998,
+   "isbn13": "9780674007079"
   },
   {
    "id": "courage-under-fire",
@@ -986,7 +1024,8 @@
     "second-order-thinking",
     "hormesis"
    ],
-   "year": 1993
+   "year": 1993,
+   "isbn13": "9780817936921"
   },
   {
    "id": "a-guide-to-the-good-life",
@@ -1005,7 +1044,8 @@
    "mentalModels": [
     "loss-aversion"
    ],
-   "year": 2008
+   "year": 2008,
+   "isbn13": "9780195374612"
   },
   {
    "id": "how-to-be-a-stoic",
@@ -1024,7 +1064,8 @@
    "mentalModels": [
     "first-principles"
    ],
-   "year": 2017
+   "year": 2017,
+   "isbn13": "9781541644533"
   },
   {
    "id": "how-to-think-like-a-roman-emperor",
@@ -1043,7 +1084,8 @@
    "mentalModels": [
     "system-1-system-2"
    ],
-   "year": 2019
+   "year": 2019,
+   "isbn13": "9781250621436"
   },
   {
    "id": "the-obstacle-is-the-way",
@@ -1068,7 +1110,8 @@
    "modelTakeaway": {
     "model": "inversion",
     "line": "The obstacle is not in the way; it is the way. What blocks the path, handled well, becomes the path."
-   }
+   },
+   "isbn13": "9781591846352"
   },
   {
    "id": "the-daily-stoic",
@@ -1087,7 +1130,8 @@
    "mentalModels": [
     "compounding"
    ],
-   "year": 2016
+   "year": 2016,
+   "isbn13": "9780735211735"
   },
   {
    "id": "meditations",
@@ -1111,7 +1155,8 @@
    "modelTakeaway": {
     "model": "circle-of-competence",
     "line": "Rule your own mind first. Marcus Aurelius keeps returning to the one territory fully in your control: your judgments."
-   }
+   },
+   "isbn13": "9780679642602"
   },
   {
    "id": "the-samson-syndrome",
@@ -1130,7 +1175,8 @@
    "mentalModels": [
     "inversion"
    ],
-   "year": 2003
+   "year": 2003,
+   "isbn13": "9780849921940"
   },
   {
    "id": "king-warrior-magician-lover",
@@ -1149,7 +1195,8 @@
    "mentalModels": [
     "map-is-not-the-territory"
    ],
-   "year": 1990
+   "year": 1990,
+   "isbn13": "9780062506061"
   },
   {
    "id": "no-more-mr-nice-guy",
@@ -1168,7 +1215,8 @@
    "mentalModels": [
     "second-order-thinking"
    ],
-   "year": 2003
+   "year": 2003,
+   "isbn13": "9780762415335"
   },
   {
    "id": "how-emotions-are-made",
@@ -1188,7 +1236,8 @@
     "map-is-not-the-territory"
    ],
    "year": 2017,
-   "bestFor": "Emotions are predictions, not reflexes"
+   "bestFor": "Emotions are predictions, not reflexes",
+   "isbn13": "9781328915436"
   },
   {
    "id": "seven-and-a-half-lessons-about-the-brain",
@@ -1207,7 +1256,8 @@
    "mentalModels": [
     "first-principles"
    ],
-   "year": 2020
+   "year": 2020,
+   "isbn13": "9780358157144"
   },
   {
    "id": "brainwashed",
@@ -1227,7 +1277,8 @@
     "narrative-fallacy",
     "social-proof"
    ],
-   "year": 2010
+   "year": 2010,
+   "isbn13": "9781401925925"
   },
   {
    "id": "parable-of-the-sower",
@@ -1247,7 +1298,8 @@
     "second-order-thinking"
    ],
    "year": 1993,
-   "bestFor": "A new faith for a collapsing world: God is Change"
+   "bestFor": "A new faith for a collapsing world: God is Change",
+   "isbn13": "9781538732182"
   },
   {
    "id": "thinking-in-systems",
@@ -1272,7 +1324,8 @@
    "modelTakeaway": {
     "model": "feedback-loops",
     "line": "Stop pushing on events and look for the loop. Behavior you keep seeing is a structure producing it, not a person failing."
-   }
+   },
+   "isbn13": "9781603580557"
   },
   {
    "id": "the-fifth-discipline",
@@ -1297,7 +1350,8 @@
    "modelTakeaway": {
     "model": "adaptation",
     "line": "Organizations learn at the speed they can change their minds. Build the reflection in, or the market teaches it harder."
-   }
+   },
+   "isbn13": "9780385517256"
   },
   {
    "id": "complexity-a-guided-tour",
@@ -1319,7 +1373,8 @@
     "consilience",
     "ecosystems"
    ],
-   "year": 2011
+   "year": 2011,
+   "isbn13": "9780199798100"
   },
   {
    "id": "the-black-swan",
@@ -1344,7 +1399,8 @@
    "modelTakeaway": {
     "model": "narrative-fallacy",
     "line": "We explain the past with stories, then trust the stories to predict. This book teaches you to distrust the explanation."
-   }
+   },
+   "isbn13": "9780812973815"
   },
   {
    "id": "the-fifth-risk",
@@ -1363,7 +1419,8 @@
    "mentalModels": [
     "second-order-thinking"
    ],
-   "year": 2019
+   "year": 2019,
+   "isbn13": "9780393357455"
   },
   {
    "id": "recoding-america",
@@ -1382,7 +1439,8 @@
    "mentalModels": [
     "first-principles"
    ],
-   "year": 2023
+   "year": 2023,
+   "isbn13": "9781250266774"
   },
   {
    "id": "prisoners-of-geography",
@@ -1402,7 +1460,8 @@
     "map-is-not-the-territory",
     "carrying-capacity"
    ],
-   "year": 2016
+   "year": 2016,
+   "isbn13": "9781501121470"
   },
   {
    "id": "how-big-things-get-done",
@@ -1427,7 +1486,8 @@
    "modelTakeaway": {
     "model": "margin-of-safety",
     "line": "Plan against the reference class, not your optimism. Big things finish when the budget and the schedule assume the world pushes back."
-   }
+   },
+   "isbn13": "9781035018956"
   },
   {
    "id": "powered-by-projects",
@@ -1471,7 +1531,8 @@
    "modelTakeaway": {
     "model": "emergence",
     "line": "In a complex fight, the plan matters less than the network. Shared awareness plus trust lets the edge decide."
-   }
+   },
+   "isbn13": "9781591847489"
   },
   {
    "id": "inside-the-box",
@@ -1492,7 +1553,8 @@
     "the-adjacent-possible"
    ],
    "year": 2014,
-   "bestFor": "Creativity as a discipline, inside the box"
+   "bestFor": "Creativity as a discipline, inside the box",
+   "isbn13": "9781451659290"
   },
   {
    "id": "think-wrong",
@@ -1511,7 +1573,8 @@
    "mentalModels": [
     "inversion"
    ],
-   "year": 2016
+   "year": 2016,
+   "isbn13": "9780692693322"
   },
   {
    "id": "the-medici-effect",
@@ -1533,7 +1596,8 @@
     "exaptation",
     "diversity-as-insurance"
    ],
-   "year": 2006
+   "year": 2006,
+   "isbn13": "9781422102824"
   },
   {
    "id": "being-logical",
@@ -1552,7 +1616,8 @@
    "mentalModels": [
     "first-principles"
    ],
-   "year": 2005
+   "year": 2005,
+   "isbn13": "9780812971156"
   },
   {
    "id": "the-art-of-asking-essential-questions",
@@ -1571,7 +1636,8 @@
    "mentalModels": [
     "circle-of-competence"
    ],
-   "year": 2019
+   "year": 2019,
+   "isbn13": "9780944583166"
   },
   {
    "id": "how-to-read-paintings",
@@ -1590,7 +1656,8 @@
    "mentalModels": [
     "map-is-not-the-territory"
    ],
-   "year": 2018
+   "year": 2018,
+   "isbn13": "9781912217830"
   },
   {
    "id": "how-to-live",
@@ -1609,7 +1676,8 @@
    "mentalModels": [
     "narrative-fallacy"
    ],
-   "year": 2011
+   "year": 2011,
+   "isbn13": "9781590514832"
   },
   {
    "id": "the-knowledge",
@@ -1630,7 +1698,8 @@
     "consilience",
     "carrying-capacity"
    ],
-   "year": 2015
+   "year": 2015,
+   "isbn13": "9780143127048"
   },
   {
    "id": "the-making-of-the-atomic-bomb",
@@ -1649,7 +1718,8 @@
    "mentalModels": [
     "second-order-thinking"
    ],
-   "year": 2012
+   "year": 2012,
+   "isbn13": "9781451677614"
   },
   {
    "id": "the-information",
@@ -1668,7 +1738,8 @@
    "mentalModels": [
     "feedback-loops"
    ],
-   "year": 2012
+   "year": 2012,
+   "isbn13": "9781400096237"
   },
   {
    "id": "the-invention-of-nature",
@@ -1688,7 +1759,8 @@
     "emergence",
     "natural-selection"
    ],
-   "year": 2016
+   "year": 2016,
+   "isbn13": "9780345806291"
   },
   {
    "id": "seeing-like-a-state",
@@ -1707,7 +1779,8 @@
    "mentalModels": [
     "map-is-not-the-territory"
    ],
-   "year": 1999
+   "year": 1999,
+   "isbn13": "9780300078152"
   },
   {
    "id": "the-box",
@@ -1726,7 +1799,8 @@
    "mentalModels": [
     "second-order-thinking"
    ],
-   "year": 2016
+   "year": 2016,
+   "isbn13": "9780691170817"
   },
   {
    "id": "the-master-and-his-emissary",
@@ -1745,7 +1819,8 @@
    "mentalModels": [
     "system-1-system-2"
    ],
-   "year": 2010
+   "year": 2010,
+   "isbn13": "9780300188370"
   },
   {
    "id": "structures",
@@ -1764,7 +1839,8 @@
    "mentalModels": [
     "margin-of-safety"
    ],
-   "year": 2003
+   "year": 2003,
+   "isbn13": "9780306812835"
   },
   {
    "id": "metaphors-we-live-by",
@@ -1783,7 +1859,8 @@
    "mentalModels": [
     "map-is-not-the-territory"
    ],
-   "year": 2003
+   "year": 2003,
+   "isbn13": "9780226468013"
   },
   {
    "id": "impro",
@@ -1804,7 +1881,8 @@
     "social-proof",
     "exaptation"
    ],
-   "year": 1987
+   "year": 1987,
+   "isbn13": "9780878301171"
   },
   {
    "id": "the-horse-the-wheel-and-language",
@@ -1824,7 +1902,8 @@
     "compounding",
     "natural-selection"
    ],
-   "year": 2010
+   "year": 2010,
+   "isbn13": "9780691148182"
   },
   {
    "id": "the-visual-display-of-quantitative-information",
@@ -1843,7 +1922,8 @@
    "mentalModels": [
     "map-is-not-the-territory"
    ],
-   "year": 1983
+   "year": 1983,
+   "isbn13": "9780961392109"
   },
   {
    "id": "the-psychology-of-money",
@@ -1868,7 +1948,8 @@
    "modelTakeaway": {
     "model": "compounding",
     "line": "Compounding needs time more than brilliance. The largest returns in this book belong to people who simply stayed in the game."
-   }
+   },
+   "isbn13": "9780857197689"
   },
   {
    "id": "profit-first",
@@ -1892,7 +1973,8 @@
    "modelTakeaway": {
     "model": "incentives",
     "line": "Pay yourself first by design, not by discipline. Left alone, expenses grow to consume the income; this system starves them on purpose."
-   }
+   },
+   "isbn13": "9780735214149"
   },
   {
    "id": "unshakeable",
@@ -1912,7 +1994,8 @@
     "compounding",
     "loss-aversion"
    ],
-   "year": 2017
+   "year": 2017,
+   "isbn13": "9781501164583"
   },
   {
    "id": "alchemy",
@@ -1936,7 +2019,8 @@
    "modelTakeaway": {
     "model": "social-proof",
     "line": "Facts tell; feelings sell. Sutherland's case is that the irrational route is often the shortest one to a yes."
-   }
+   },
+   "isbn13": "9780062388414"
   },
   {
    "id": "the-great-mental-models-volume-1",
@@ -1964,7 +2048,8 @@
     "model": "inversion",
     "line": "Invert the problem. Ask what would guarantee a bad outcome, then refuse to do those things — most good decisions start there."
    },
-   "bestFor": "Starting the latticework, volume one"
+   "bestFor": "Starting the latticework, volume one",
+   "isbn13": "9780593719978"
   },
   {
    "id": "the-great-mental-models-volume-2",
@@ -1992,7 +2077,8 @@
     "model": "natural-selection",
     "line": "Ideas, habits, and businesses are selected by their environment. Change the environment and you change what survives."
    },
-   "bestFor": "Models from the hard sciences"
+   "bestFor": "Models from the hard sciences",
+   "isbn13": "9780593719985"
   },
   {
    "id": "the-great-mental-models-volume-3",
@@ -2020,7 +2106,8 @@
     "model": "margin-of-safety",
     "line": "Build in more room than the plan requires. The future does not grade on effort; it grades on whether you were still standing."
    },
-   "bestFor": "Systems and mathematics, made usable"
+   "bestFor": "Systems and mathematics, made usable",
+   "isbn13": "9780593719992"
   },
   {
    "id": "super-thinking",
@@ -2047,7 +2134,8 @@
     "model": "incentives",
     "line": "Follow the incentives and you can predict the room. People rarely act against what they are rewarded for."
    },
-   "bestFor": "A lifetime reference of named models"
+   "bestFor": "A lifetime reference of named models",
+   "isbn13": "9780525533580"
   },
   {
    "id": "poor-charlies-almanack",
@@ -2074,7 +2162,8 @@
     "model": "inversion",
     "line": "Invert, always invert. Munger's route to a good life is mostly a list of ways to ruin one, carefully avoided."
    },
-   "bestFor": "Munger's wit and wisdom, collected"
+   "bestFor": "Munger's wit and wisdom, collected",
+   "isbn13": "9781953953230"
   },
   {
    "id": "seeking-wisdom",
@@ -2101,7 +2190,8 @@
     "model": "circle-of-competence",
     "line": "Know the fence line of what you understand. Inside it, act with confidence; outside it, slow down and ask better questions."
    },
-   "bestFor": "From Darwin to Munger, the misjudgment tour"
+   "bestFor": "From Darwin to Munger, the misjudgment tour",
+   "isbn13": "9781578644285"
   },
   {
    "id": "antifragile",
@@ -2128,7 +2218,8 @@
     "model": "antifragility",
     "line": "Do not settle for surviving the shock. Arrange your work so disorder makes it stronger — downside small, upside uncapped."
    },
-   "bestFor": "Gaining from disorder instead of breaking"
+   "bestFor": "Gaining from disorder instead of breaking",
+   "isbn13": "9780812979688"
   },
   {
    "id": "the-millionaire-next-door",
@@ -2153,7 +2244,8 @@
     "model": "compounding",
     "line": "Wealth here is not earned loudly; it accumulates quietly. Time plus a savings rate beats income plus applause."
    },
-   "bestFor": "How the wealthy actually live"
+   "bestFor": "How the wealthy actually live",
+   "isbn13": "9781589795471"
   },
   {
    "id": "your-money-or-your-life",
@@ -2178,7 +2270,8 @@
     "model": "opportunity-cost",
     "line": "Every dollar is hours of your life traded away. Spend it like time, because that is what it cost."
    },
-   "bestFor": "Trading hours for dollars, deliberately"
+   "bestFor": "Trading hours for dollars, deliberately",
+   "isbn13": "9780143115762"
   },
   {
    "id": "the-science-of-getting-rich",
@@ -2203,7 +2296,8 @@
     "model": "first-principles",
     "line": "Wattles builds everything on one axiom: a thought held with purpose, and acted on in a certain way, produces the thing imaged. Start from the principle, not the competition."
    },
-   "bestFor": "Getting rich as a science, not a scramble"
+   "bestFor": "Getting rich as a science, not a scramble",
+   "isbn13": "9781585426010"
   },
   {
    "id": "vintage-watches",
@@ -2229,7 +2323,8 @@
     "line": "A watch that has survived 50 years of wrists, wars, and fashion cycles has already passed the hardest test. Buy what time has proven, not what this season is shouting about."
    },
    "bestFor": "Starting or sharpening a vintage watch collection",
-   "price": 60
+   "price": 60,
+   "isbn13": "9780593837665"
   }
  ],
  "products": [
