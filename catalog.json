@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T23:36:46Z",
+  "updatedAt": "2026-11-30T12:41:00Z",
   "categories": [
     {
       "id": "books",
@@ -156,7 +156,8 @@
       "price": 23,
       "rating": 4.7,
       "year": 2021,
-      "list": "new-arrival"
+      "list": "new-arrival",
+      "bestFor": "One astronaut wakes up alone, tasked with saving humanity"
     },
     {
       "id": "the-midnight-library",
@@ -179,7 +180,8 @@
       ],
       "price": 18,
       "rating": 4,
-      "year": 2020
+      "year": 2020,
+      "bestFor": "Every book a life she could have lived"
     },
     {
       "id": "sapiens",
@@ -228,7 +230,8 @@
       "year": 2007,
       "mentalModels": [
         "circle-of-competence"
-      ]
+      ],
+      "bestFor": "A legendary wizard tells his own story"
     },
     {
       "id": "educated",
@@ -274,7 +277,8 @@
       ],
       "price": 18,
       "rating": 4.2,
-      "year": 2012
+      "year": 2012,
+      "bestFor": "A wife vanishes on her anniversary"
     },
     {
       "id": "the-song-of-achilles",
@@ -295,7 +299,8 @@
       ],
       "price": 17.99,
       "rating": 4.3,
-      "year": 2011
+      "year": 2011,
+      "bestFor": "The Iliad, retold as a love story"
     },
     {
       "id": "thinking-fast-and-slow",
@@ -412,7 +417,8 @@
       "cover": "https://images-na.ssl-images-amazon.com/images/P/1328915816.01._SCLZZZZZZZ_.jpg",
       "mentalModels": [
         "map-is-not-the-territory"
-      ]
+      ],
+      "bestFor": "A quiet novel of art and retreat"
     },
     {
       "id": "the-overstory",
@@ -1181,7 +1187,8 @@
       "mentalModels": [
         "map-is-not-the-territory"
       ],
-      "year": 2017
+      "year": 2017,
+      "bestFor": "Emotions are predictions, not reflexes"
     },
     {
       "id": "seven-and-a-half-lessons-about-the-brain",
@@ -1239,7 +1246,8 @@
       "mentalModels": [
         "second-order-thinking"
       ],
-      "year": 1993
+      "year": 1993,
+      "bestFor": "A new faith for a collapsing world: God is Change"
     },
     {
       "id": "thinking-in-systems",
@@ -1483,7 +1491,8 @@
         "first-principles",
         "the-adjacent-possible"
       ],
-      "year": 2014
+      "year": 2014,
+      "bestFor": "Creativity as a discipline, inside the box"
     },
     {
       "id": "think-wrong",
