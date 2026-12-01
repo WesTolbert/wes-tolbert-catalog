@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-01T04:05:00Z",
+ "updatedAt": "2026-12-01T04:15:00Z",
  "categories": [
   {
    "id": "books",
@@ -2325,6 +2325,344 @@
    "bestFor": "Starting or sharpening a vintage watch collection",
    "price": 60,
    "isbn13": "9780593837665"
+  },
+  {
+   "id": "chatter",
+   "title": "Chatter",
+   "author": "Ethan Kross",
+   "genre": "Psychology",
+   "themes": [
+    "Psychology",
+    "Self-Talk",
+    "Personal Growth"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0525575235.01._SCLZZZZZZZ_.jpg",
+   "description": "A University of Michigan psychologist's account of the inner voice: why self-talk spirals into rumination and worry, and the science-backed tools — distanced self-talk, mental time travel, even ritual — that turn the voice in our head back into an asset.",
+   "amazonUrl": "https://www.amazon.com/dp/0525575235",
+   "mentalModels": [
+    "system-1-system-2",
+    "narrative-fallacy"
+   ],
+   "year": 2021,
+   "isbn13": "9780525575238",
+   "list": "new-arrival"
+  },
+  {
+   "id": "dopamine-nation",
+   "title": "Dopamine Nation: Finding Balance in the Age of Indulgence",
+   "author": "Anna Lembke",
+   "genre": "Psychology",
+   "themes": [
+    "Addiction",
+    "Neuroscience",
+    "Personal Growth"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/152474672X.01._SCLZZZZZZZ_.jpg",
+   "description": "Stanford psychiatrist Anna Lembke argues that a world engineered for cheap dopamine has tipped the brain's pleasure–pain balance toward pain — through her patients' stories and her own, she sets out the reset: honest accounting, deliberate abstinence, and binding yourself before the craving arrives.",
+   "amazonUrl": "https://www.amazon.com/dp/152474672X",
+   "mentalModels": [
+    "incentives",
+    "feedback-loops"
+   ],
+   "year": 2021,
+   "isbn13": "9781524746728",
+   "list": "new-arrival"
+  },
+  {
+   "id": "narconomics",
+   "title": "Narconomics: How to Run a Drug Cartel",
+   "author": "Tom Wainwright",
+   "genre": "Business",
+   "themes": [
+    "Economics",
+    "Organized Crime",
+    "Business Strategy"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1610395832.01._SCLZZZZZZZ_.jpg",
+   "description": "An Economist journalist runs the drug cartels through the tools of business school — supply chains, human resources, franchising, and oligopoly pricing — and finds an industry that obeys the same incentives, and makes the same mistakes, as any legal one.",
+   "amazonUrl": "https://www.amazon.com/dp/1610395832",
+   "mentalModels": [
+    "incentives",
+    "cournot-competition",
+    "prisoners-dilemma"
+   ],
+   "year": 2016,
+   "isbn13": "9781610395830",
+   "list": "new-arrival"
+  },
+  {
+   "id": "the-expectation-effect",
+   "title": "The Expectation Effect",
+   "author": "David Robson",
+   "genre": "Psychology",
+   "themes": [
+    "Psychology",
+    "Mindset",
+    "Health"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1250827639.01._SCLZZZZZZZ_.jpg",
+   "description": "How what we expect — about food, exercise, ageing, stress, and medicine — measurably changes what the body does: the science of placebo and nocebo effects, and how mindset can be deliberately put to work.",
+   "amazonUrl": "https://www.amazon.com/dp/1250827639",
+   "mentalModels": [
+    "narrative-fallacy",
+    "affect-heuristic"
+   ],
+   "year": 2022,
+   "isbn13": "9781250827630",
+   "list": "new-arrival"
+  },
+  {
+   "id": "the-origin-of-consciousness",
+   "title": "The Origins of Consciousness in the Breakdown of the Bicameral Mind",
+   "author": "Julian Jaynes",
+   "genre": "Psychology",
+   "themes": [
+    "Consciousness",
+    "Psychology",
+    "History"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0618057072.01._SCLZZZZZZZ_.jpg",
+   "description": "Jaynes's audacious 1976 thesis: consciousness is not a given but a learned, language-built process, and ancient humans — steered by hallucinated divine voices in a 'bicameral' mind — did without it. Long contested and never settled, it remains unlike anything else on the shelf.",
+   "amazonUrl": "https://www.amazon.com/dp/0618057072",
+   "mentalModels": [
+    "map-is-not-the-territory",
+    "consilience"
+   ],
+   "year": 1976,
+   "isbn13": "9780618057078",
+   "list": "new-arrival"
+  },
+  {
+   "id": "the-retirement-miracle",
+   "title": "The Retirement Miracle",
+   "author": "Patrick Kelly",
+   "genre": "Business",
+   "themes": [
+    "Personal Finance",
+    "Retirement",
+    "Tax Strategy"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0983361509.01._SCLZZZZZZZ_.jpg",
+   "description": "Kelly's follow-up to Tax-Free Retirement: how indexed universal life insurance is meant to let retirement savings grow without market losses and be drawn on without income tax — the strategy, and its sales case, in one short volume.",
+   "amazonUrl": "https://www.amazon.com/dp/0983361509",
+   "mentalModels": [
+    "time-value-of-money",
+    "compounding"
+   ],
+   "year": 2011,
+   "isbn13": "9780983361503",
+   "list": "new-arrival"
+  },
+  {
+   "id": "think-and-grow-rich",
+   "title": "Think and Grow Rich",
+   "author": "Napoleon Hill",
+   "genre": "Self-Help",
+   "themes": [
+    "Success",
+    "Wealth",
+    "Personal Growth"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1585424331.01._SCLZZZZZZZ_.jpg",
+   "description": "The 1937 distillation of Hill's interviews with Carnegie, Ford, Edison, and their peers: thirteen steps — desire, faith, autosuggestion, the mastermind — that became the template for nearly every success book written since.",
+   "amazonUrl": "https://www.amazon.com/dp/1585424331",
+   "mentalModels": [
+    "narrative-fallacy",
+    "social-proof"
+   ],
+   "year": 1937,
+   "isbn13": "9781585424337",
+   "list": "new-arrival"
+  },
+  {
+   "id": "unlimited-power",
+   "title": "Unlimited Power",
+   "author": "Anthony Robbins",
+   "genre": "Self-Help",
+   "themes": [
+    "Success",
+    "NLP",
+    "Personal Growth"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0684845776.01._SCLZZZZZZZ_.jpg",
+   "description": "Robbins's first book (1986): neurolinguistic programming and 'modeling' — the claim that excellence leaves a replicable structure, and that state, belief, and rapport can be deliberately engineered rather than left to chance.",
+   "amazonUrl": "https://www.amazon.com/dp/0684845776",
+   "mentalModels": [
+    "narrative-fallacy",
+    "feedback-loops"
+   ],
+   "year": 1986,
+   "isbn13": "9780684845777",
+   "list": "new-arrival"
+  },
+  {
+   "id": "way-of-the-warrior-kid",
+   "title": "Way of the Warrior Kid",
+   "author": "Jocko Willink",
+   "genre": "Fiction",
+   "themes": [
+    "Discipline",
+    "Coming of Age",
+    "Mentorship"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1250158613.01._SCLZZZZZZZ_.jpg",
+   "description": "A novel for young readers: fifth-grader Marc — failing at school, picked on, afraid of the pull-up bar — spends a summer being rebuilt by his Navy SEAL uncle. Willink's 'way' is discipline and ownership, taught at a ten-year-old's scale.",
+   "amazonUrl": "https://www.amazon.com/dp/1250158613",
+   "mentalModels": [
+    "compounding",
+    "hormesis"
+   ],
+   "year": 2017,
+   "isbn13": "9781250158611",
+   "list": "new-arrival"
+  },
+  {
+   "id": "blue-ocean-strategy",
+   "title": "Blue Ocean Strategy: How to Create Uncontested Market Space and Make the Competition Irrelevant",
+   "author": "W. Chan Kim & Renée Mauborgne",
+   "genre": "Business",
+   "themes": [
+    "Strategy",
+    "Innovation",
+    "Competition"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1625274491.01._SCLZZZZZZZ_.jpg",
+   "description": "Kim and Mauborgne argue that lasting advantage comes not from out-fighting rivals in 'red oceans' but from value innovation — opening market space no one else occupies. This expanded edition adds a decade of cases and the traps that pull companies back into bloody water.",
+   "amazonUrl": "https://www.amazon.com/dp/1625274491",
+   "mentalModels": [
+    "the-niche",
+    "red-queen-effect"
+   ],
+   "year": 2005,
+   "isbn13": "9781625274496",
+   "list": "new-arrival"
+  },
+  {
+   "id": "built-to-finish",
+   "title": "Built to Finish: How to Go the Distance in Business and in Life",
+   "author": "Steven Pivnik",
+   "genre": "Business",
+   "themes": [
+    "Entrepreneurship",
+    "Endurance",
+    "Leadership"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/B0CB9HWSGW.01._SCLZZZZZZZ_.jpg",
+   "description": "Pivnik's twin memoir: building his software company Binary Tree from startup to a successful exit, and racing the Ironman World Championship at Kona — the same discipline of pacing, systems, and going the distance, applied to both finish lines.",
+   "amazonUrl": "https://www.amazon.com/dp/B0CB9HWSGW",
+   "mentalModels": [
+    "compounding",
+    "hormesis"
+   ],
+   "year": 2024,
+   "isbn13": "9798886451399",
+   "list": "new-arrival"
+  },
+  {
+   "id": "connected",
+   "title": "Connected: The Surprising Power of Our Social Networks and How They Shape Our Lives",
+   "author": "Nicholas A. Christakis & James H. Fowler",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Social Networks",
+    "Sociology",
+    "Behavior"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0316036145.01._SCLZZZZZZZ_.jpg",
+   "description": "A physician-sociologist and a political scientist map how obesity, smoking, happiness, and loneliness spread through social networks out to three degrees of influence — farther than our intentions reach, and a reason the company we keep is a force, not a backdrop.",
+   "amazonUrl": "https://www.amazon.com/dp/0316036145",
+   "mentalModels": [
+    "social-proof",
+    "emergence",
+    "feedback-loops"
+   ],
+   "year": 2009,
+   "isbn13": "9780316036146",
+   "list": "new-arrival"
+  },
+  {
+   "id": "flow",
+   "title": "Flow: The Psychology of Optimal Experience",
+   "author": "Mihaly Csikszentmihalyi",
+   "genre": "Psychology",
+   "themes": [
+    "Psychology",
+    "Happiness",
+    "Performance"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0061339202.01._SCLZZZZZZZ_.jpg",
+   "description": "Csikszentmihalyi's landmark study of optimal experience: the absorbed state that arises when challenge and skill are matched, assembled from thousands of experience-sampling interviews across work, sport, art, and everyday life.",
+   "amazonUrl": "https://www.amazon.com/dp/0061339202",
+   "mentalModels": [
+    "feedback-loops",
+    "the-adjacent-possible"
+   ],
+   "year": 1990,
+   "isbn13": "9780061339202",
+   "list": "new-arrival"
+  },
+  {
+   "id": "managing-oneself",
+   "title": "Managing Oneself",
+   "author": "Peter F. Drucker",
+   "genre": "Business",
+   "themes": [
+    "Self-Management",
+    "Career",
+    "Leadership"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/163369304X.01._SCLZZZZZZZ_.jpg",
+   "description": "Drucker's short classic, first published as a Harvard Business Review essay in 1999: know your strengths, how you perform, and what you value — then place yourself where they fit. His 'feedback analysis' is the test: write down what you expect, then compare it with what happens.",
+   "amazonUrl": "https://www.amazon.com/dp/163369304X",
+   "mentalModels": [
+    "circle-of-competence",
+    "feedback-loops"
+   ],
+   "year": 2017,
+   "isbn13": "9781633693043",
+   "list": "new-arrival"
+  },
+  {
+   "id": "never-finished",
+   "title": "Never Finished",
+   "author": "David Goggins",
+   "genre": "Memoir",
+   "themes": [
+    "Endurance",
+    "Resilience",
+    "Personal Growth"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1544534086.01._SCLZZZZZZZ_.jpg",
+   "description": "Goggins's second memoir pushes past Can't Hurt Me into the harder interior work — a mother's story, a failed marriage, the mental 'labyrinth' — arguing the war within is never won outright, only re-enlisted in, daily.",
+   "amazonUrl": "https://www.amazon.com/dp/1544534086",
+   "mentalModels": [
+    "hormesis",
+    "antifragility"
+   ],
+   "year": 2022,
+   "isbn13": "9781544534084",
+   "list": "new-arrival"
+  },
+  {
+   "id": "the-power-of-your-subconscious-mind",
+   "title": "The Power of Your Subconscious Mind",
+   "author": "Joseph Murphy",
+   "genre": "Self-Help",
+   "themes": [
+    "Mind",
+    "Belief",
+    "Personal Growth"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0735204314.01._SCLZZZZZZZ_.jpg",
+   "description": "Murphy's 1963 bestseller: the subconscious as an obedient engine that carries out whatever the conscious mind impresses on it — prayer, visualization, and suggestion presented as practical techniques for health, wealth, and peace of mind.",
+   "amazonUrl": "https://www.amazon.com/dp/0735204314",
+   "mentalModels": [
+    "system-1-system-2",
+    "narrative-fallacy"
+   ],
+   "year": 1963,
+   "isbn13": "9780735204317",
+   "list": "new-arrival"
   }
  ],
  "products": [
