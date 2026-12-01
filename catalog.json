@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T04:33:59Z",
+  "updatedAt": "2026-12-01T04:50:16Z",
   "categories": [
     {
       "id": "books",
@@ -4828,6 +4828,301 @@
       "year": 1944,
       "anchor": "\u2014 Regardless (best regardless of the others)",
       "confusedWith": "Nash Equilibrium \u2014 a dominant-strategy equilibrium is a Nash equilibrium, but most Nash equilibria involve no dominant strategy at all."
+    },
+    {
+      "id": "bayes-theorem",
+      "name": "Bayes' Theorem",
+      "discipline": "Probability & Statistics",
+      "summary": "How to update a belief with evidence: the new probability is the old one \u2014 the prior \u2014 revised by how well the evidence fits each possibility. It is the mathematics of learning from the world without overreacting to it.",
+      "carbonTag": "Belief Updating & Evidence Weighting",
+      "siliconTag": "Bayesian Inference & Posterior Estimation",
+      "parallel": "Naive Bayes classifiers, Bayesian A/B testing, and probabilistic models that carry priors into every prediction.",
+      "origin": "Thomas Bayes",
+      "year": 1763,
+      "relations": [
+        {
+          "target": "base-rates",
+          "type": "algorithmic_twin",
+          "weight": 0.95
+        },
+        {
+          "target": "inductive-thinking",
+          "type": "systemic_multiplier",
+          "weight": 0.88
+        },
+        {
+          "target": "probability-distributions",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Bayes \u2014 the prior, updated: a Beta prior revised by Binomial evidence",
+      "confusedWith": "The base rate alone \u2014 Bayes combines the base rate with the evidence; quoting either one by itself is half the theorem"
+    },
+    {
+      "id": "base-rates",
+      "name": "Base Rates",
+      "discipline": "Probability & Statistics",
+      "summary": "Before the vivid details of this case, ask how often things like this usually happen \u2014 the base rate is the starting odds that every specific story must beat.",
+      "carbonTag": "Reference-Class Frequency & Prior Odds",
+      "siliconTag": "Class Priors & Dataset Prevalence",
+      "parallel": "A diagnostic model is only as good as the prevalence in its data; ignore the prior and precision collapses.",
+      "origin": "Daniel Kahneman & Amos Tversky",
+      "year": 1973,
+      "relations": [
+        {
+          "target": "bayes-theorem",
+          "type": "algorithmic_twin",
+          "weight": 0.95
+        },
+        {
+          "target": "regression-to-the-mean",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "The reference class \u2014 how often this usually happens, before this case's story",
+      "confusedWith": "The inside view \u2014 this case feels different; the base rate is what 'different' must outrun"
+    },
+    {
+      "id": "central-limit-theorem",
+      "name": "Central Limit Theorem",
+      "discipline": "Probability & Statistics",
+      "summary": "Add up enough independent random influences and their total settles toward the Normal curve, whatever shape the pieces started in \u2014 which is why the bell curve governs averages everywhere.",
+      "carbonTag": "Aggregation Toward the Normal",
+      "siliconTag": "Sampling Distributions & Batch Statistics",
+      "parallel": "Why batch means and averaged gradients behave normally in training even when the raw data does not.",
+      "origin": "Pierre-Simon Laplace",
+      "year": 1810,
+      "relations": [
+        {
+          "target": "law-of-large-numbers",
+          "type": "algorithmic_twin",
+          "weight": 0.9
+        },
+        {
+          "target": "probability-distributions",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "regression-to-the-mean",
+          "type": "systemic_multiplier",
+          "weight": 0.82
+        }
+      ],
+      "anchor": "De Moivre\u2013Laplace \u2014 sums and averages go Normal as the count grows",
+      "confusedWith": "The Law of Large Numbers \u2014 the CLT gives the shape of the average's error; the LLN only promises the average settles"
+    },
+    {
+      "id": "law-of-large-numbers",
+      "name": "Law of Large Numbers",
+      "discipline": "Probability & Statistics",
+      "summary": "As trials multiply, the observed frequency converges on the true probability \u2014 the long run is the only run where the odds tell the truth.",
+      "carbonTag": "Convergence of Frequency to Probability",
+      "siliconTag": "Consistency of Estimators at Scale",
+      "parallel": "Evaluation metrics stabilize only at scale; small eval sets report noise as signal.",
+      "origin": "Jacob Bernoulli",
+      "year": 1713,
+      "relations": [
+        {
+          "target": "central-limit-theorem",
+          "type": "algorithmic_twin",
+          "weight": 0.9
+        },
+        {
+          "target": "law-of-small-numbers",
+          "type": "dialectical_antidote",
+          "weight": 0.93
+        },
+        {
+          "target": "expected-value",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Bernoulli \u2014 enough trials, and the frequency becomes the probability",
+      "confusedWith": "The Gambler's Fallacy \u2014 the law works by dilution, not correction: the coin owes you nothing"
+    },
+    {
+      "id": "law-of-small-numbers",
+      "name": "The Law of Small Numbers",
+      "discipline": "Probability & Statistics",
+      "summary": "The mistaken belief that small samples mirror the whole \u2014 a handful of outcomes gets read as a pattern, a streak, a verdict, when it is mostly noise wearing a costume.",
+      "carbonTag": "Small-Sample Overconfidence",
+      "siliconTag": "Overfitting to Tiny Evaluation Sets",
+      "parallel": "Declaring a model better on fifty test cases; the smaller the set, the louder the noise.",
+      "origin": "Amos Tversky & Daniel Kahneman",
+      "year": 1971,
+      "relations": [
+        {
+          "target": "law-of-large-numbers",
+          "type": "dialectical_antidote",
+          "weight": 0.93
+        },
+        {
+          "target": "regression-to-the-mean",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "margin-of-safety",
+          "type": "systemic_multiplier",
+          "weight": 0.78
+        }
+      ],
+      "anchor": "Tversky & Kahneman \u2014 the sample is too small to carry the story told about it",
+      "confusedWith": "The Law of Large Numbers \u2014 its true twin, which it impersonates: large-number trust applied to small-number evidence"
+    },
+    {
+      "id": "expected-value",
+      "name": "Expected Value",
+      "discipline": "Probability & Statistics",
+      "summary": "Multiply each outcome by its probability and add them up \u2014 the long-run average of a decision, and the only fair price for an uncertain future.",
+      "carbonTag": "Probability-Weighted Outcomes",
+      "siliconTag": "Expected Loss & Reward Estimation",
+      "parallel": "Reinforcement learning optimizes expected return; every policy is an expected-value calculation.",
+      "origin": "Christiaan Huygens",
+      "year": 1657,
+      "relations": [
+        {
+          "target": "law-of-large-numbers",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        },
+        {
+          "target": "margin-of-safety",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        },
+        {
+          "target": "bayes-theorem",
+          "type": "algorithmic_twin",
+          "weight": 0.75
+        }
+      ],
+      "anchor": "Pascal & Fermat \u2014 price the gamble by its probability-weighted average",
+      "confusedWith": "The most likely outcome \u2014 expected value can be a result that never actually occurs"
+    },
+    {
+      "id": "fat-tails",
+      "name": "Fat Tails",
+      "discipline": "Probability & Statistics",
+      "summary": "In many real systems the extremes are not rare decorations on the average \u2014 they are fat enough to dominate the total, so planning to the bell curve's thin tails is planning to be ruined politely.",
+      "carbonTag": "Extreme-Event Dominance",
+      "siliconTag": "Heavy-Tailed Loss Distributions & Tail Risk",
+      "parallel": "Loss spikes and outlier gradients: robust training assumes tails the Normal says should never happen.",
+      "origin": "Benoit Mandelbrot",
+      "year": 1963,
+      "relations": [
+        {
+          "target": "power-laws",
+          "type": "algorithmic_twin",
+          "weight": 0.9
+        },
+        {
+          "target": "margin-of-safety",
+          "type": "systemic_multiplier",
+          "weight": 0.88
+        },
+        {
+          "target": "probability-distributions",
+          "type": "systemic_multiplier",
+          "weight": 0.78
+        }
+      ],
+      "anchor": "Mandelbrot \u2014 the tails carry the total; the average is the least important number",
+      "confusedWith": "The Normal distribution \u2014 thin-tailed by construction; using it where tails are fat understates risk by orders of magnitude"
+    },
+    {
+      "id": "probability-distributions",
+      "name": "Probability Distributions",
+      "discipline": "Probability & Statistics",
+      "summary": "Every kind of uncertainty has a shape, and the shape decides the math: counts take Poisson, waiting time takes Exponential, single trials Bernoulli and fixed trials Binomial, trials-to-success Geometric, sampling without replacement Hypergeometric, variance and category tests Chi-Square and F, waiting-time families Gamma, proportions Beta. Match the distribution to the question before trusting any number it gives.",
+      "carbonTag": "Matching the Shape of Uncertainty",
+      "siliconTag": "Distributional Assumptions in Modeling",
+      "parallel": "Choosing a likelihood is choosing a distribution \u2014 Poisson for counts, Gaussian for noise; the wrong family quietly falsifies the model.",
+      "origin": "Jacob Bernoulli to Sim\u00e9on Poisson",
+      "year": 1837,
+      "relations": [
+        {
+          "target": "central-limit-theorem",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "bayes-theorem",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        },
+        {
+          "target": "fat-tails",
+          "type": "algorithmic_twin",
+          "weight": 0.78
+        }
+      ],
+      "anchor": "Name the shape first: counts are Poisson, waiting time is Exponential, success-runs are Geometric \u2014 the question picks the distribution",
+      "confusedWith": "The Normal by default \u2014 most real questions are counts, waits, and proportions, and none of them are bell-shaped"
+    },
+    {
+      "id": "correlation-is-not-causation",
+      "name": "Correlation Is Not Causation",
+      "discipline": "Probability & Statistics",
+      "summary": "Two things moving together proves they move together \u2014 nothing more. A third cause, reverse causation, or pure coincidence can draw the same picture, so a correlation is a question, not an answer.",
+      "carbonTag": "Association Without Mechanism",
+      "siliconTag": "Spurious Features & Shortcut Learning",
+      "parallel": "Models exploit correlated shortcuts that fail out of distribution \u2014 the dataset's watermark becomes the classifier.",
+      "origin": "Karl Pearson",
+      "year": 1895,
+      "relations": [
+        {
+          "target": "inductive-thinking",
+          "type": "dialectical_antidote",
+          "weight": 0.8
+        },
+        {
+          "target": "narrative-fallacy",
+          "type": "algorithmic_twin",
+          "weight": 0.72
+        },
+        {
+          "target": "regression-to-the-mean",
+          "type": "systemic_multiplier",
+          "weight": 0.72
+        }
+      ],
+      "anchor": "Pearson \u2014 r measures co-movement only; the mechanism must be shown separately",
+      "confusedWith": "Causation \u2014 and its mirror error: dismissing a real cause because 'correlation isn't causation' was said loudly"
+    },
+    {
+      "id": "monte-carlo-thinking",
+      "name": "Monte Carlo Thinking",
+      "discipline": "Probability & Statistics",
+      "summary": "When a problem is too tangled for formulas, simulate it: run the uncertain future ten thousand times from its distributions and read the spread of outcomes instead of betting on a single forecast.",
+      "carbonTag": "Simulation Over Closed-Form Guessing",
+      "siliconTag": "Monte Carlo Sampling & Stochastic Simulation",
+      "parallel": "Monte Carlo tree search and sampled rollouts \u2014 the method is native to modern AI decision-making.",
+      "origin": "Stanislaw Ulam & John von Neumann",
+      "year": 1946,
+      "relations": [
+        {
+          "target": "probability-distributions",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "expected-value",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        },
+        {
+          "target": "margin-of-safety",
+          "type": "systemic_multiplier",
+          "weight": 0.76
+        }
+      ],
+      "anchor": "Ulam & von Neumann \u2014 if you can't solve it, simulate it honestly, many times",
+      "confusedWith": "A single-point forecast \u2014 Monte Carlo's whole purpose is replacing one guessed future with the honest spread"
     }
   ]
 }
