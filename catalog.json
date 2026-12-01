@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T04:50:16Z",
+  "updatedAt": "2026-12-01T23:43:09Z",
   "categories": [
     {
       "id": "books",
@@ -2663,6 +2663,214 @@
       "year": 1963,
       "isbn13": "9780735204317",
       "list": "new-arrival"
+    },
+    {
+      "id": "the-intelligence-trap",
+      "title": "The Intelligence Trap",
+      "author": "David Robson",
+      "genre": "Psychology",
+      "themes": [
+        "Critical Thinking",
+        "Cognitive Bias",
+        "Decision Making"
+      ],
+      "cover": "https://images-na.ssl-images-amazon.com/images/P/0393651428.01._SCLZZZZZZZ_.jpg",
+      "description": "Why smart people make dumb mistakes \u2014 and why intelligence can make them worse. Robson shows how expertise becomes a rationalization engine: the cleverer the mind, the better it argues for its first instinct. The way out is not more IQ but intellectual humility, curiosity, and thinking like a scout instead of a soldier.",
+      "amazonUrl": "https://www.amazon.com/dp/0393651428",
+      "list": "new-arrival",
+      "mentalModels": [
+        "circle-of-competence",
+        "wysiati"
+      ],
+      "year": 2019,
+      "modelTakeaway": {
+        "model": "circle-of-competence",
+        "line": "Intelligence expands what you can argue, not what you know. Robson's trap springs exactly where a sharp mind wanders outside its circle and mistakes fluency for knowledge."
+      },
+      "bestFor": "Smart people who want to stop outsmarting themselves",
+      "isbn13": "9780393651423"
+    },
+    {
+      "id": "the-knowledge-illusion",
+      "title": "The Knowledge Illusion",
+      "author": "Steven Sloman and Philip Fernbach",
+      "genre": "Psychology",
+      "themes": [
+        "Critical Thinking",
+        "Knowledge",
+        "Cognition"
+      ],
+      "cover": "https://images.penguinrandomhouse.com/cover/9780399184352",
+      "description": "We never think alone. Sloman and Fernbach demonstrate that most of what any of us 'knows' lives in other people, our tools, and our surroundings \u2014 and that confusing access to knowledge with possessing it is the root of overconfidence, in experts and voters alike.",
+      "amazonUrl": "https://www.amazon.com/dp/039918435X",
+      "list": "new-arrival",
+      "mentalModels": [
+        "wysiati",
+        "consilience"
+      ],
+      "year": 2017,
+      "modelTakeaway": {
+        "model": "wysiati",
+        "line": "What You See Is All There Is \u2014 and most of what you see is borrowed. The mind reports the whole library when it has only read the card catalogue."
+      },
+      "bestFor": "Seeing how much of your knowledge is on loan",
+      "isbn13": "9780399184352"
+    },
+    {
+      "id": "the-halo-effect",
+      "title": "The Halo Effect",
+      "author": "Phil Rosenzweig",
+      "genre": "Business",
+      "themes": [
+        "Business",
+        "Critical Thinking",
+        "Management"
+      ],
+      "cover": "https://images-na.ssl-images-amazon.com/images/P/0743291255.01._SCLZZZZZZZ_.jpg",
+      "description": "Rosenzweig, a management professor, takes apart the business-book industry: when a company wins, we credit its culture, leadership, and strategy; when it stumbles, the same traits get renamed as arrogance and drift. The halo does the writing. Nine delusions, one discipline \u2014 judge decisions by the evidence available when they were made.",
+      "amazonUrl": "https://www.amazon.com/dp/0743291255",
+      "list": "new-arrival",
+      "mentalModels": [
+        "narrative-fallacy",
+        "correlation-is-not-causation"
+      ],
+      "year": 2007,
+      "modelTakeaway": {
+        "model": "narrative-fallacy",
+        "line": "Success writes its own story backwards. Rosenzweig shows the halo supplying the plot: the outcome comes first, and the 'reasons' are cast afterward to fit it."
+      },
+      "bestFor": "Reading business success stories with your eyes open",
+      "isbn13": "9780743291255"
+    },
+    {
+      "id": "calling-bullshit",
+      "title": "Calling Bullshit",
+      "author": "Carl T. Bergstrom and Jevin D. West",
+      "genre": "Non-Fiction",
+      "themes": [
+        "Critical Thinking",
+        "Data",
+        "Statistics"
+      ],
+      "cover": "https://images.penguinrandomhouse.com/cover/9780525509189",
+      "description": "Two scientists teach the course they built at the University of Washington: how to spot bad arguments hiding behind data, charts, and big numbers. The tools are simple \u2014 ask where the data came from, what it was compared against, and whether the picture matches the figures \u2014 and they work on headlines, studies, and sales decks alike.",
+      "amazonUrl": "https://www.amazon.com/dp/0525509186",
+      "list": "new-arrival",
+      "mentalModels": [
+        "correlation-is-not-causation",
+        "law-of-small-numbers"
+      ],
+      "year": 2020,
+      "modelTakeaway": {
+        "model": "correlation-is-not-causation",
+        "line": "A chart of two lines rising together is a question wearing a costume. Bergstrom and West hand you the questions: compared to what, counted how, and who benefits from the picture?"
+      },
+      "bestFor": "Refusing to be fooled by data",
+      "isbn13": "9780525509189"
+    },
+    {
+      "id": "the-tyranny-of-metrics",
+      "title": "The Tyranny of Metrics",
+      "author": "Jerry Z. Muller",
+      "genre": "Non-Fiction",
+      "themes": [
+        "Metrics",
+        "Organizations",
+        "Critical Thinking"
+      ],
+      "cover": "https://images-na.ssl-images-amazon.com/images/P/0691174954.01._SCLZZZZZZZ_.jpg",
+      "description": "A historian's case against metric fixation: schools teach to the test, hospitals game the waitlist, police reclassify the crime \u2014 not because measurement is useless, but because the measure quietly replaces the mission. Muller shows where metrics illuminate, where they corrupt, and how judgment reclaims its seat.",
+      "amazonUrl": "https://www.amazon.com/dp/0691174954",
+      "list": "new-arrival",
+      "mentalModels": [
+        "second-order-thinking",
+        "feedback-loops"
+      ],
+      "year": 2018,
+      "modelTakeaway": {
+        "model": "second-order-thinking",
+        "line": "First order: the metric improves the work. Second order: the work reshapes itself to please the metric. Muller is the second-order audit every dashboard needs."
+      },
+      "bestFor": "Anyone whose work is ruled by a dashboard",
+      "isbn13": "9780691174952"
+    },
+    {
+      "id": "the-logic-of-failure",
+      "title": "The Logic of Failure",
+      "author": "Dietrich D\u00f6rner",
+      "genre": "Non-Fiction",
+      "themes": [
+        "Systems Thinking",
+        "Complexity",
+        "Decision Making"
+      ],
+      "cover": "https://images-na.ssl-images-amazon.com/images/P/0201479486.01._SCLZZZZZZZ_.jpg",
+      "description": "D\u00f6rner put planners in charge of simulated towns and watched reasonable people engineer disasters \u2014 one sensible step at a time. In complex systems, effects arrive late, sideways, and multiplied; the failures he catalogs are not stupidity but linear habits in a non-linear world. The founding text of thinking in systems.",
+      "amazonUrl": "https://www.amazon.com/dp/0201479486",
+      "list": "new-arrival",
+      "mentalModels": [
+        "systems-thinking",
+        "feedback-loops"
+      ],
+      "year": 1996,
+      "modelTakeaway": {
+        "model": "systems-thinking",
+        "line": "Every intervention is a stone in a pond you cannot fully see. D\u00f6rner's failed planners all shared one habit: they fixed the variable in front of them and never asked what it was connected to."
+      },
+      "bestFor": "Understanding why good plans go wrong in complex systems",
+      "isbn13": "9780201479485"
+    },
+    {
+      "id": "superforecasting",
+      "title": "Superforecasting",
+      "author": "Philip E. Tetlock and Dan Gardner",
+      "genre": "Psychology",
+      "themes": [
+        "Forecasting",
+        "Probability",
+        "Decision Making"
+      ],
+      "cover": "https://images.penguinrandomhouse.com/cover/9780804136693",
+      "description": "Tetlock's Good Judgment Project beat intelligence analysts \u2014 with ordinary volunteers who simply thought in probabilities, started from base rates, updated in small steps, and kept score. Superforecasting distills their habits into a discipline anyone can practice: the future is not predicted by the confident, but by the calibrated.",
+      "amazonUrl": "https://www.amazon.com/dp/0804136696",
+      "list": "new-arrival",
+      "mentalModels": [
+        "bayes-theorem",
+        "base-rates"
+      ],
+      "year": 2015,
+      "modelTakeaway": {
+        "model": "bayes-theorem",
+        "line": "The superforecasters are Bayesians in work clothes: a prior from the base rate, evidence weighed without flinching, and beliefs updated in small, honest increments."
+      },
+      "bestFor": "Making predictions you can actually trust",
+      "isbn13": "9780804136693"
+    },
+    {
+      "id": "as-a-man-thinketh",
+      "title": "As a Man Thinketh",
+      "author": "James Allen",
+      "genre": "Philosophy",
+      "themes": [
+        "Mind",
+        "Character",
+        "Personal Growth"
+      ],
+      "cover": "https://images.penguinrandomhouse.com/cover/9781585425648",
+      "description": "Allen's 1903 classic, short enough to read in an hour and dense enough to reread for a lifetime: 'A man is literally what he thinks, his character being the complete sum of all his thoughts.' The mind as a garden \u2014 cultivated or neglected, it bears fruit either way. The seed text of a century of mindset teaching, in the TarcherPerigee edition.",
+      "amazonUrl": "https://www.amazon.com/dp/1585425648",
+      "list": "new-arrival",
+      "mentalModels": [
+        "compounding",
+        "first-principles"
+      ],
+      "year": 1903,
+      "modelTakeaway": {
+        "model": "compounding",
+        "line": "A thought repeated daily is a deposit. Allen saw character as compound interest: small, consistent directions of mind, accumulated over years, into a life."
+      },
+      "bestFor": "The original mindset classic, in one sitting",
+      "isbn13": "9781585425648"
     }
   ],
   "products": [
