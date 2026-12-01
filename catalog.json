@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T04:24:24Z",
+  "updatedAt": "2026-12-01T04:33:59Z",
   "categories": [
     {
       "id": "books",
@@ -3555,7 +3555,9 @@
       "id": "compounding",
       "name": "Compounding",
       "discipline": "Economics",
-      "summary": "Small, consistent gains accumulate exponentially over time."
+      "summary": "Small, consistent gains accumulate exponentially over time.",
+      "anchor": "The exponential curve \u2014 steady multiplicative growth; its outcomes land lognormal, not Normal",
+      "confusedWith": "Linear (arithmetic) growth"
     },
     {
       "id": "inversion",
@@ -3747,13 +3749,17 @@
           "weight": 0.93
         }
       ],
-      "year": 1934
+      "year": 1934,
+      "anchor": "Graham's buffer \u2014 sized for small samples and fat tails (the t-distribution), not the Normal's tidy promises",
+      "confusedWith": "Planning to the average case"
     },
     {
       "id": "power-laws",
       "name": "Power Laws",
       "discipline": "Mathematics",
-      "summary": "Outcomes follow a steep curve, not a bell curve: a few causes drive most results, and the extremes outweigh the average."
+      "summary": "Outcomes follow a steep curve, not a bell curve: a few causes drive most results, and the extremes outweigh the average.",
+      "anchor": "A steep curve with no meaningful average \u2014 the extremes carry the total",
+      "confusedWith": "The Normal bell curve, and its near-twin the Lognormal \u2014 skewed like a power law but thinner-tailed"
     },
     {
       "id": "the-adjacent-possible",
@@ -3789,7 +3795,9 @@
           "weight": 0.81
         }
       ],
-      "year": 1964
+      "year": 1964,
+      "anchor": "Survival that itself follows a power law \u2014 age is evidence",
+      "confusedWith": "Exponential decay \u2014 memoryless: how long a thing has lasted says nothing about what remains. That is not Lindy"
     },
     {
       "id": "antifragility",
@@ -4154,7 +4162,9 @@
           "weight": 0.85
         }
       ],
-      "year": 1886
+      "year": 1886,
+      "anchor": "Galton \u2014 the Normal curve: an extreme reading is measured in standard deviations (z-scores) from the mean",
+      "confusedWith": "A genuine change in skill, health, or conditions"
     },
     {
       "id": "remembering-self",
@@ -4567,7 +4577,9 @@
           "weight": 0.96
         }
       ],
-      "year": 1620
+      "year": 1620,
+      "anchor": "Bacon \u2014 probabilities induced from samples: a Beta prior updated by Binomial evidence",
+      "confusedWith": "Deductive Thinking \u2014 certainty from premises, not samples"
     },
     {
       "id": "deductive-thinking",
