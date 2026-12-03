@@ -71,13 +71,33 @@
       ]
     },
     {
+      "displayDate": "2006–2007 · Louisville, Kentucky",
+      "era": "Louisville",
+      "group": "faith",
+      "headline": "The Slight Edge",
+      "media": "https://images-na.ssl-images-amazon.com/images/P/1626340463.01._SCLZZZZZZZ_.jpg",
+      "mediaCaption": "The Slight Edge — Jeff Olson (2005)",
+      "sort": 4,
+      "text": "It must have been between 2006 and 2007. I had met a man named Dreek Jeffries while I was an in-store personal banker at US Bank on Chamberlain Lane in Louisville, Kentucky. Dreek was a regular customer of mine and he used to invite me out to these meetings regularly for a service called Prepaid Legal at the time. And so I got into the idea of Prepaid Legal and direct marketing, and I think I participated in the program for, I don't know, something like a year or so. At that time I was young, a little bit inexperienced in marketing and business, but it was definitely a transformative time in my life — just learning about what different possibilities there were out there, and just the idea of business from this standpoint. I had never really been in a space with professionals like this as a young professional myself — people of different age ranges, sharing their experiences and success stories — so that was really an interesting time.\n\nKenitha and Kelly and her husband — one of the books that they recommended to read as part of their marketing team was Jeff Olson's The Slight Edge. And in that book was the first time I had ever been exposed to success principles and habits — the first time that I had read about the compound effect and how that manifests. In the book he uses the example of the penny doubling every day — that was the first time I had heard that example really used. So that was definitely a transformative book for me.\n\nAdditionally, around that same time when these concepts were introduced, I learned about Success magazine, published by Darren Hardy, and just the world of success metrics and the world of selling success and entrepreneurship and what that entails and how that manifests in real time. Definitely groundbreaking to learn, and part of the story.",
+      "links": [
+        {
+          "label": "The Slight Edge — On the Shelf",
+          "bookId": "the-slight-edge"
+        }
+      ],
+      "modelTie": {
+        "id": "compounding",
+        "name": "Compounding"
+      }
+    },
+    {
       "displayDate": "~2017",
       "era": "Louisville",
       "group": "work",
       "headline": "Louisville Becomes Home",
       "media": "",
       "mediaCaption": "",
-      "sort": 4,
+      "sort": 5,
       "text": "The New Yorker puts down roots in Louisville — nine years by 2026, and counting. Everything after this entry happens on Kentucky ground.",
       "marker": "2017"
     },
@@ -88,7 +108,7 @@
       "headline": "The Innovation Delivery Team",
       "media": "",
       "mediaCaption": "",
-      "sort": 5,
+      "sort": 6,
       "text": "Project Management Fellow on the Bloomberg-funded Innovation Delivery Team at Louisville Metro Government — city work, done in delivery sprints."
     },
     {
@@ -98,7 +118,7 @@
       "headline": "West Louisville Connectors",
       "media": "",
       "mediaCaption": "",
-      "sort": 6,
+      "sort": 7,
       "text": "Program Associate on the West Louisville Connectors Project at the Leadership Louisville Center — the city's leadership table, from the inside.",
       "links": [
         {
@@ -114,7 +134,7 @@
       "headline": "Campaign for Black Male Achievement",
       "media": "",
       "mediaCaption": "",
-      "sort": 7,
+      "sort": 8,
       "text": "Membership Manager in Louisville, coordinating the Kenan Charitable Trust-funded partnership with Metro United Way and the University of Louisville — field-building for Black men and boys."
     },
     {
@@ -124,7 +144,7 @@
       "headline": "Tolbert Valor Cure",
       "media": "",
       "mediaCaption": "",
-      "sort": 8,
+      "sort": 9,
       "text": "He founds Tolbert Valor Cure, LLC — a concierge platform for small-scale logistics and small-business growth advising. The seed from which Valor Concierge grows."
     },
     {
@@ -134,7 +154,7 @@
       "headline": "Journal of an American Haberdasher",
       "media": "",
       "mediaCaption": "",
-      "sort": 9,
+      "sort": 10,
       "text": "Before it was a house, it was a journal. In August 2017 americanhaberdasher.com opens as the Journal of an American Haberdasher, begun — in his words — “as a way to document this experience” of classic men's style. Its first navigation already carried a Glossary & Guides, and its lead article was “The Journey of an American Haberdasher.” Full circle, ten years later: “the bones took flesh,” and it is “beginning to embody something.”",
       "marker": "2017",
       "links": [
@@ -163,7 +183,7 @@
       "headline": "The American Haberdasher & Co.",
       "media": "/media/product/elegant-dandy-cap-forest-run",
       "mediaCaption": "The Elegant Dandy Cap — Forest Run",
-      "sort": 10,
+      "sort": 11,
       "text": "Founded 2017 as a journal of Elegant Dandyism: fashion as the performance of one's regality and a declaration of agency. Well-fitted garments, in his words, are “my armor.”",
       "marker": "2017",
       "links": [
@@ -180,7 +200,7 @@
       "headline": "Fatherhood, and COBAD",
       "media": "",
       "mediaCaption": "",
-      "sort": 11,
+      "sort": 12,
       "text": "A son, Toussaint, and fatherhood becomes a house of its own: COBAD Media — CO$T OF BEING A DAD — telling the truth about what it costs and what it's worth.",
       "links": [
         {
@@ -196,7 +216,7 @@
       "headline": "I Quit Smoking for This",
       "media": "",
       "mediaCaption": "",
-      "sort": 12,
+      "sort": 13,
       "text": "A discipline chapter: the habit set down, on camera. It becomes one of his most-watched Shorts — formation, witnessed.",
       "links": [
         {
@@ -212,7 +232,7 @@
       "headline": "A Mind of VALOR",
       "media": "",
       "mediaCaption": "",
-      "sort": 13,
+      "sort": 14,
       "text": "The framework crystallizes: Vision, Ambition, Leadership, Organization, Resolve — five pairings, one mission: to take subjects on a process of self-discovery. The workshops carry it into rooms.",
       "marker": "2026",
       "links": [
@@ -233,7 +253,7 @@
       "headline": "The Houses Gather Under One Roof",
       "media": "/media/wall/1280",
       "mediaCaption": "The Emporium gallery wall",
-      "sort": 14,
+      "sort": 15,
       "text": "November 2026: westolbert.com becomes the hub — 97 books, the Mental Model Warehouse, and on November 23 the Emporium opens its doors. The Society Complex auction house is in build. Every house, one address.",
       "marker": "NOV_2026",
       "links": [
@@ -250,7 +270,7 @@
       "headline": "The Word of the Day",
       "media": "",
       "mediaCaption": "",
-      "sort": 15,
+      "sort": 16,
       "text": "A daily practice begins: one word a day, defined and carried — sonder the first, designated by the man himself. Formation in public, a day at a time.",
       "marker": "NOV_2026",
       "links": [
