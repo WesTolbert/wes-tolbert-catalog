@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T10:31:38Z",
+  "updatedAt": "2026-12-03T11:56:41Z",
   "categories": [
     {
       "id": "books",
@@ -147,13 +147,17 @@
         "Friendship"
       ],
       "cover": "https://images-na.ssl-images-amazon.com/images/P/0593135202.01._SCLZZZZZZZ_.jpg",
-      "description": "A lone astronaut must save humanity from extinction \u2014 but he can't remember why he was sent.",
+      "description": "Ryland Grace wakes on a spacecraft with two dead crewmates and no memory of why he is there. Piece by piece the mission returns: an extinction-level dimming of the sun, a desperate one-way trip to another star, and a problem that can only be solved by reasoning from first principles under pressure. Weir pairs hard science with real warmth \u2014 and the friendship at the book's center is the most joyful surprise in modern science fiction.",
       "amazonUrl": "https://www.amazon.com/dp/0593135202",
       "audibleUrl": "https://www.audible.com/pd/Project-Hail-Mary-Audiobook/0593415051",
       "mentalModels": [
         "first-principles",
         "second-order-thinking"
       ],
+      "modelTakeaway": {
+        "model": "first-principles",
+        "line": "Grace survives by stripping every crisis down to physics and rebuilding from there \u2014 first-principles thinking with the stakes at maximum."
+      },
       "price": 23,
       "rating": 4.7,
       "year": 2021,
@@ -274,13 +278,17 @@
         "Psychology"
       ],
       "cover": "https://covers.openlibrary.org/b/isbn/9780307588371-L.jpg",
-      "description": "On a warm summer morning in Missouri, it is Nick and Amy Dunne's fifth wedding anniversary \u2014 and Amy has disappeared.",
+      "description": "On a warm summer morning in Missouri, on Nick and Amy Dunne's fifth wedding anniversary, Amy disappears \u2014 and every clue points into the marriage itself. Flynn built the modern domestic thriller here: two narrators, neither reliable, each performing a version of the relationship for an audience. A page-turner that is also a cold-eyed study of how well two people can know each other and still be strangers.",
       "amazonUrl": "https://www.amazon.com/dp/030758837X",
       "audibleUrl": "https://www.audible.com/pd/Gone-Girl-Audiobook/B008UKW9U8",
       "mentalModels": [
         "hanlons-razor",
         "narrative-fallacy"
       ],
+      "modelTakeaway": {
+        "model": "narrative-fallacy",
+        "line": "Both narrators are authoring the marriage in real time \u2014 Flynn teaches you to ask who is telling the story, and what the story is for."
+      },
       "price": 18,
       "rating": 4.2,
       "year": 2012,
@@ -298,12 +306,16 @@
         "War"
       ],
       "cover": "https://images-na.ssl-images-amazon.com/images/P/0062060627.01._SCLZZZZZZZ_.jpg",
-      "description": "A tale of gods, kings, immortal fame, and the human heart, retelling the story of the Iliad.",
+      "description": "Patroclus \u2014 exiled, quiet, ordinary \u2014 tells the story of Achilles from the inside: their boyhood, their bond, and the road to Troy that everyone in the myth already knows ends in grief. Miller's retelling of the Iliad is a love story first and an epic second, written in prose of unusual beauty. You know how it ends before you begin; it undoes you anyway.",
       "amazonUrl": "https://www.amazon.com/dp/0062060627",
       "audibleUrl": "https://www.audible.com/pd/The-Song-of-Achilles-Audiobook/B0079GH0PG",
       "mentalModels": [
         "inversion"
       ],
+      "modelTakeaway": {
+        "model": "inversion",
+        "line": "The ending is famous before page one; Miller works backward from it, and every joy is weighed against the cost already known."
+      },
       "price": 17.99,
       "rating": 4.3,
       "year": 2011,
@@ -353,7 +365,7 @@
         "Landscape",
         "Travel"
       ],
-      "description": "A memoir of place and belonging that wanders through Wales, America, and the landscapes we carry with us.",
+      "description": "Pamela Petro's memoir of hiraeth \u2014 the Welsh longing for a place that may never have existed as remembered. Raised in America and drawn back to Wales for decades, she walks the long field between the country that made her and the one that calls her, and asks what belonging actually is: the land we come from, or the land that won't let us go.",
       "amazonUrl": "https://www.amazon.com/dp/1956763678",
       "price": 24,
       "rating": 4.5,
@@ -363,6 +375,10 @@
       "mentalModels": [
         "opportunity-cost"
       ],
+      "modelTakeaway": {
+        "model": "opportunity-cost",
+        "line": "Every belonging is chosen against another \u2014 the life in Wales priced against the life in America, and Petro keeps both receipts."
+      },
       "bestFor": "A slow memoir of place and belonging",
       "isbn13": "9781956763676"
     },
@@ -376,7 +392,7 @@
         "Literary Fiction",
         "Epic"
       ],
-      "description": "An intricate, time-spanning novel about a lost ancient text and the readers who protect it across centuries.",
+      "description": "A lost comedy by Antonius Diogenes survives two thousand years because readers keep saving it: a boy in besieged Constantinople, a librarian in present-day Idaho, a girl on a colony ship centuries from now. Doerr braids their stories into one argument \u2014 that books are how the dead speak to the unborn, and that carrying a story forward is a form of rescue.",
       "amazonUrl": "https://www.amazon.com/dp/1982168447",
       "audibleUrl": "https://www.amazon.com/dp/B08TX66JJ7",
       "price": 18.5,
@@ -385,8 +401,13 @@
       "list": "trending",
       "cover": "https://images-na.ssl-images-amazon.com/images/P/1982168447.01._SCLZZZZZZZ_.jpg",
       "mentalModels": [
-        "inversion"
+        "inversion",
+        "the-lindy-effect"
       ],
+      "modelTakeaway": {
+        "model": "the-lindy-effect",
+        "line": "A fragile joke of a story outlives empires because readers keep carrying it \u2014 Lindy, proven by hand, century after century."
+      },
       "bestFor": "A novel about the books that save us",
       "isbn13": "9781982168445"
     },
@@ -399,7 +420,7 @@
         "Culture",
         "Non-Fiction"
       ],
-      "description": "Essays that review human experiences on a five-star scale, from the QWERTY keyboard to the Lascaux cave paintings.",
+      "description": "John Green reviews the human-made world on a five-star scale: the QWERTY keyboard, Diet Dr Pepper, the Lascaux cave paintings, a hot dog stand in Iceland. The premise is a joke that turns serious \u2014 each small review opens into memory, wonder, and grief, until the book becomes a field guide to paying attention to the age we happen to live in.",
       "amazonUrl": "https://www.amazon.com/dp/0525556532",
       "audibleUrl": "https://www.audible.com/pd/The-Anthropocene-Reviewed-Audiobook/0593408535",
       "price": 21,
@@ -410,6 +431,10 @@
       "mentalModels": [
         "narrative-fallacy"
       ],
+      "modelTakeaway": {
+        "model": "narrative-fallacy",
+        "line": "Green shows how the story wrapped around a thing becomes the thing we remember \u2014 the review is never the object, and he knows it."
+      },
       "bestFor": "Short essays that rate the world, tenderly",
       "isbn13": "9780525556534"
     },
@@ -470,10 +495,14 @@
         "Visual Culture",
         "Classic"
       ],
-      "description": "A landmark book on how we view art, advertising, and the images that surround us in modern life.",
+      "description": "From Berger's 1972 BBC series, seven essays that changed how a generation looks at images. His argument is simple and permanent: seeing is never innocent \u2014 every image carries the assumptions of its maker and its moment, and oil paintings, photographs, and advertisements all ask to be read, not just viewed. Short, lucid, and still the best first book on visual literacy.",
       "mentalModels": [
         "map-is-not-the-territory"
       ],
+      "modelTakeaway": {
+        "model": "map-is-not-the-territory",
+        "line": "The image is a map of seeing, drawn by someone, for someone \u2014 Berger's permanent warning against mistaking it for the world."
+      },
       "price": 15.5,
       "amazonUrl": "https://www.amazon.com/dp/0140135154",
       "rating": 4.7,
@@ -492,7 +521,7 @@
         "Classic",
         "Space Opera"
       ],
-      "description": "The epic story of Paul Atreides on the desert planet Arrakis, where spice, politics, and prophecy collide.",
+      "description": "Paul Atreides, heir to a noble house, is moved to Arrakis \u2014 the desert planet that is the only source of the spice melange, the most valuable substance in the universe. Herbert built the best-selling science fiction novel of all time as a working model of politics, religion, ecology, and power: every faction plans three moves deep, and the planet itself is the strongest player. Dense, strange, and endlessly rereadable.",
       "amazonUrl": "https://www.amazon.com/dp/0441013597",
       "audibleUrl": "https://www.audible.com/pd/Dune-Audiobook/B002V1OF70",
       "price": 14.5,
@@ -504,6 +533,10 @@
         "second-order-thinking",
         "balance-of-power"
       ],
+      "modelTakeaway": {
+        "model": "second-order-thinking",
+        "line": "On Arrakis every plan contains a plan \u2014 Herbert trains you to ask what any move makes possible, and what it makes necessary."
+      },
       "bestFor": "The science-fiction epic everything cites",
       "isbn13": "9780441013593"
     },
@@ -3889,19 +3922,61 @@
       "id": "hanlons-razor",
       "name": "Hanlon's Razor",
       "discipline": "Psychology",
-      "summary": "Never attribute to malice that which is adequately explained by stupidity."
+      "summary": "Never attribute to malice that which is adequately explained by stupidity.",
+      "carbonTag": "Charitable Attribution & the Malice Discount",
+      "siliconTag": "Fault Attribution & Error-vs-Adversary Classification",
+      "parallel": "Incident response and security triage: most anomalies are bugs and operator error, not attacks \u2014 classify incompetence before intent, or every outage becomes a breach investigation",
+      "origin": "Robert J. Hanlon",
+      "relations": [
+        {
+          "target": "occams-razor",
+          "type": "algorithmic_twin",
+          "weight": 0.88
+        }
+      ],
+      "year": 1980,
+      "anchor": "Stupidity before malice",
+      "confusedWith": "Occam's Razor \u2014 Hanlon is Occam aimed at motives: the incompetence explanation needs fewer assumptions than the conspiracy, so it goes first."
     },
     {
       "id": "einsteins-razor",
       "name": "Einstein's Razor",
       "discipline": "Philosophy",
-      "summary": "Make everything as simple as possible, but not simpler \u2014 cut whatever a thing can do without, and nothing it can't."
+      "summary": "Make everything as simple as possible, but not simpler \u2014 cut whatever a thing can do without, and nothing it can't.",
+      "carbonTag": "Bounded Parsimony \u2014 Simplicity With a Floor",
+      "siliconTag": "Regularization Bounded by Underfitting Risk",
+      "parallel": "Model selection that penalizes complexity only until fit degrades \u2014 cross-validation and minimum description length with a goodness-of-fit floor; a model pruned past its capacity has not been simplified, it has been broken",
+      "origin": "Albert Einstein",
+      "relations": [
+        {
+          "target": "occams-razor",
+          "type": "dialectical_antidote",
+          "weight": 0.9
+        }
+      ],
+      "year": 1933,
+      "anchor": "As simple as possible, but not simpler",
+      "confusedWith": "Occam's Razor \u2014 Occam says cut to the simplest explanation; Einstein marks the floor of the cut. Past it, simpler stops being truer \u2014 removing a load-bearing assumption is not parsimony, it is error."
     },
     {
       "id": "feynmans-razor",
       "name": "Feynman's Razor",
       "discipline": "Epistemology",
-      "summary": "If you can't explain it simply, you don't understand it yet."
+      "summary": "If you can't explain it simply, you don't understand it yet.",
+      "carbonTag": "Comprehension Tested by Plain Speech",
+      "siliconTag": "Knowledge Distillation & Explanation Fidelity",
+      "parallel": "Knowledge distillation and model compression: what cannot survive compression into plain terms was never cleanly represented in the first place",
+      "origin": "Richard Feynman",
+      "relations": [
+        {
+          "target": "occams-razor",
+          "type": "algorithmic_twin",
+          "weight": 0.82
+        }
+      ],
+      "year": 1964,
+      "anchor": "If you can't explain it simply, you don't understand it",
+      "confusedWith": "Occam's Razor \u2014 Occam chooses between explanations; Feynman tests whether you hold one at all. An explanation you cannot teach is borrowed, not understood."
     },
     {
       "id": "hitchenss-razor",
@@ -3919,25 +3994,81 @@
       "id": "humes-razor",
       "name": "Hume's Razor",
       "discipline": "Philosophy",
-      "summary": "The cause claimed must be proportionate to the effect \u2014 a small cause cannot carry a miraculous result."
+      "summary": "The cause claimed must be proportionate to the effect \u2014 a small cause cannot carry a miraculous result.",
+      "carbonTag": "Proportionality of Cause & Effect",
+      "siliconTag": "Causal Sufficiency & Effect-Size Plausibility Checks",
+      "parallel": "Anomaly attribution in monitoring and diagnostics: a flicker in one sensor cannot carry a system-wide failure claim \u2014 the proposed cause must have the capacity to produce the observed effect",
+      "origin": "David Hume",
+      "relations": [
+        {
+          "target": "occams-razor",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        }
+      ],
+      "year": 1748,
+      "anchor": "No miraculous effect from an inadequate cause",
+      "confusedWith": "Occam's Razor \u2014 Occam counts assumptions; Hume weighs them. An explanation can be admirably simple and still too small for the fact it claims to carry."
     },
     {
       "id": "alders-razor",
       "name": "Alder's Razor",
       "discipline": "Philosophy",
-      "summary": "If a question cannot be settled by experiment or observation, it is not worth debating."
+      "summary": "If a question cannot be settled by experiment or observation, it is not worth debating.",
+      "carbonTag": "Empirical Settlement or Silence",
+      "siliconTag": "Testability Gating & Empirical Validation Requirements",
+      "parallel": "Benchmark gating in machine learning: a claim about a model that no evaluation could settle is not a result, and untestable hypotheses never enter the experiment queue",
+      "origin": "Mike Alder",
+      "relations": [
+        {
+          "target": "occams-razor",
+          "type": "algorithmic_twin",
+          "weight": 0.8
+        }
+      ],
+      "year": 2004,
+      "anchor": "Newton's flaming laser sword \u2014 what no experiment can settle is not worth debating",
+      "confusedWith": "Occam's Razor \u2014 Occam trims the explanations on the table; Alder clears the table itself until an experiment or observation can sit at it."
     },
     {
       "id": "grices-razor",
       "name": "Grice's Razor",
       "discipline": "Psychology",
-      "summary": "Interpret what people mean, not just what they say \u2014 most misunderstanding is literalism."
+      "summary": "Interpret what people mean, not just what they say \u2014 most misunderstanding is literalism.",
+      "carbonTag": "Meaning Over Literalism \u2014 Implicature & Intent",
+      "siliconTag": "Pragmatic Inference & Intent Recognition",
+      "parallel": "Natural-language understanding that models speaker intent and conversational implicature rather than token semantics alone \u2014 the layer where 'can you pass the salt' is a request, not a question about ability",
+      "origin": "H. P. Grice",
+      "relations": [
+        {
+          "target": "occams-razor",
+          "type": "algorithmic_twin",
+          "weight": 0.78
+        }
+      ],
+      "year": 1975,
+      "anchor": "Interpret what they mean, not only what they say",
+      "confusedWith": "Occam's Razor \u2014 Occam simplifies theories; Grice simplifies readings. Reach for the speaker's intended meaning before multiplying literal ones."
     },
     {
       "id": "rands-razor",
       "name": "Rand's Razor",
       "discipline": "Philosophy",
-      "summary": "Never conflate two distinct things \u2014 keep concepts separate and call each by its own name."
+      "summary": "Never conflate two distinct things \u2014 keep concepts separate and call each by its own name.",
+      "carbonTag": "Conceptual Hygiene & Category Discipline",
+      "siliconTag": "Ontology Design & Entity Disambiguation",
+      "parallel": "Schema and ontology engineering: merged or overloaded entities corrupt every downstream join \u2014 distinct concepts get distinct identifiers, or the data lies politely forever",
+      "origin": "Ayn Rand",
+      "relations": [
+        {
+          "target": "occams-razor",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        }
+      ],
+      "year": 1966,
+      "anchor": "Never conflate two distinct things",
+      "confusedWith": "Occam's Razor \u2014 Occam forbids multiplying entities beyond necessity; Rand forbids merging them in disregard of it. One cuts the extra thing; the other refuses to blur two real ones into one."
     },
     {
       "id": "narrative-fallacy",
@@ -4093,19 +4224,86 @@
       "id": "thucydides-trap",
       "name": "Thucydides Trap",
       "discipline": "Geopolitics",
-      "summary": "When a rising power threatens to displace a ruling one, fear on both sides makes war far more likely \u2014 Graham Allison named it for Athens' rise terrifying Sparta; it is read today as China rising against American dominance."
+      "summary": "When a rising power threatens to displace a ruling one, fear on both sides makes war far more likely \u2014 Graham Allison named it for Athens' rise terrifying Sparta; it is read today as China rising against American dominance.",
+      "carbonTag": "The Rising-vs-Ruling Fear Spiral",
+      "siliconTag": "Two-Agent Escalation Dynamics & Arms-Race Instability",
+      "parallel": "Competitive multi-agent systems and arms-race dynamics: when one agent's growth reads as threat, both optimize for dominance and the equilibrium collapses toward conflict neither wanted",
+      "origin": "Thucydides / Graham Allison",
+      "relations": [
+        {
+          "target": "power-transition-theory",
+          "type": "algorithmic_twin",
+          "weight": 0.92
+        },
+        {
+          "target": "security-dilemma",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "hegemonic-stability-theory",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "year": 2017,
+      "anchor": "It was the rise of Athens, and the fear that this inspired in Sparta, that made war inevitable",
+      "confusedWith": "Power Transition Theory \u2014 the Trap is the fear mechanism, felt by statesmen; Power Transition Theory is the structural claim underneath it, about what happens as capabilities draw level."
     },
     {
       "id": "power-transition-theory",
       "name": "Power Transition Theory",
       "discipline": "Geopolitics",
-      "summary": "Organski's rule: conflict becomes likeliest not while a challenger is weak, but as it draws level with the dominant power \u2014 Germany closing on Britain before the First World War, China closing on the American-led order now."
+      "summary": "Organski's rule: conflict becomes likeliest not while a challenger is weak, but as it draws level with the dominant power \u2014 Germany closing on Britain before the First World War, China closing on the American-led order now.",
+      "carbonTag": "Parity & the Challenger's Approach",
+      "siliconTag": "Capability-Parity Thresholds & Hierarchy Instability",
+      "parallel": "Threshold dynamics in competitive systems: instability peaks not at maximum inequality but near parity, when the challenger can first contest the hierarchy",
+      "origin": "A. F. K. Organski",
+      "relations": [
+        {
+          "target": "thucydides-trap",
+          "type": "algorithmic_twin",
+          "weight": 0.92
+        },
+        {
+          "target": "hegemonic-stability-theory",
+          "type": "systemic_multiplier",
+          "weight": 0.82
+        }
+      ],
+      "year": 1958,
+      "anchor": "Danger peaks at parity, not at weakness",
+      "confusedWith": "Thucydides Trap \u2014 the theory is the structure, capabilities converging on a chart; the Trap is the psychology, fear doing the rest in the room."
     },
     {
       "id": "offensive-realism",
       "name": "Offensive Realism",
       "discipline": "Geopolitics",
-      "summary": "Mearsheimer's hard logic: since no state can ever be certain of another's intentions, great powers maximize their power and seek dominance over their own region \u2014 survival leaves no room for a satisfied power."
+      "summary": "Mearsheimer's hard logic: since no state can ever be certain of another's intentions, great powers maximize their power and seek dominance over their own region \u2014 survival leaves no room for a satisfied power.",
+      "carbonTag": "Security Through Dominance \u2014 the Unsatisfied Power",
+      "siliconTag": "Worst-Case Intent Assumptions & Relative-Power Maximization",
+      "parallel": "Adversarial planning under unobservable intent: when another agent's goals cannot be verified, robust strategy assumes the worst case and maximizes relative position",
+      "origin": "John Mearsheimer",
+      "relations": [
+        {
+          "target": "offshore-balancing",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "security-dilemma",
+          "type": "systemic_multiplier",
+          "weight": 0.83
+        },
+        {
+          "target": "thucydides-trap",
+          "type": "systemic_multiplier",
+          "weight": 0.78
+        }
+      ],
+      "year": 2001,
+      "anchor": "No state can ever be certain of another's intentions",
+      "confusedWith": "Offshore Balancing \u2014 offensive realism is the diagnosis: powers must maximize power because intentions are unknowable. Offshore balancing is one prescription written from it: dominate your own region, then restrain yourself elsewhere."
     },
     {
       "id": "balance-of-power",
@@ -4148,25 +4346,101 @@
       "id": "democratic-peace-theory",
       "name": "Democratic Peace Theory",
       "discipline": "Geopolitics",
-      "summary": "Kant's wager, Doyle's evidence: mature democracies almost never make war on each other \u2014 whatever their quarrels, shared institutions and norms hold the peace among them, as among the Western democracies since 1945."
+      "summary": "Kant's wager, Doyle's evidence: mature democracies almost never make war on each other \u2014 whatever their quarrels, shared institutions and norms hold the peace among them, as among the Western democracies since 1945.",
+      "carbonTag": "Shared Institutions as a Peace Technology",
+      "siliconTag": "Norm-Constrained Interaction & Institutional Coupling",
+      "parallel": "Protocol design between autonomous systems: agents sharing norms, transparency, and working dispute procedures sustain cooperation that raw incentives alone would break",
+      "origin": "Immanuel Kant / Michael W. Doyle",
+      "relations": [
+        {
+          "target": "offensive-realism",
+          "type": "dialectical_antidote",
+          "weight": 0.8
+        },
+        {
+          "target": "hegemonic-stability-theory",
+          "type": "dialectical_antidote",
+          "weight": 0.72
+        }
+      ],
+      "year": 1795,
+      "anchor": "Democracies quarrel with each other \u2014 and settle it without war",
+      "confusedWith": "Hegemonic Stability Theory \u2014 both claim the long peace since 1945. One credits the hegemon's umbrella; the other, the democracies' shared institutions. They predict different futures on the day the umbrella folds."
     },
     {
       "id": "offshore-balancing",
       "name": "Offshore Balancing",
       "discipline": "Geopolitics",
-      "summary": "Mearsheimer and Walt's strategy of restraint: a great power stays over the horizon and lets regional allies carry the burden of checking a would-be hegemon, stepping in only if they fail \u2014 America's posture across the Indo-Pacific."
+      "summary": "Mearsheimer and Walt's strategy of restraint: a great power stays over the horizon and lets regional allies carry the burden of checking a would-be hegemon, stepping in only if they fail \u2014 America's posture across the Indo-Pacific.",
+      "carbonTag": "Restraint as Strategy \u2014 Burden-Shifting to Allies",
+      "siliconTag": "Load Balancing & Delegated Regional Control",
+      "parallel": "Load balancing across distributed systems: hold capacity in reserve, let regional nodes carry the everyday load, and surge only when a node is failing",
+      "origin": "Christopher Layne / John Mearsheimer & Stephen Walt",
+      "relations": [
+        {
+          "target": "offensive-realism",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "hegemonic-stability-theory",
+          "type": "dialectical_antidote",
+          "weight": 0.75
+        }
+      ],
+      "year": 1997,
+      "anchor": "Over the horizon, on call, not on patrol",
+      "confusedWith": "Hegemonic Stability Theory \u2014 the hegemon keeps order by showing up everywhere and paying for everything; the offshore balancer keeps it by deliberately doing neither."
     },
     {
       "id": "dependency-theory",
       "name": "Dependency Theory",
       "discipline": "Geopolitics",
-      "summary": "Frank and Amin's charge: the world economy is arranged so wealth flows from periphery to core \u2014 poorer nations export raw materials and import finished goods, and the very terms of trade keep them dependent."
+      "summary": "Frank and Amin's charge: the world economy is arranged so wealth flows from periphery to core \u2014 poorer nations export raw materials and import finished goods, and the very terms of trade keep them dependent.",
+      "carbonTag": "Core\u2013Periphery Extraction & Structured Dependence",
+      "siliconTag": "Asymmetric Value Flows in Networked Economies",
+      "parallel": "Platform dependency in software ecosystems: the periphery builds on the core's rails, exports raw value, and imports the finished product \u2014 the terms of the platform, not the effort of the builder, set the ceiling",
+      "origin": "Ra\u00fal Prebisch / Andre Gunder Frank",
+      "relations": [
+        {
+          "target": "hegemonic-stability-theory",
+          "type": "dialectical_antidote",
+          "weight": 0.8
+        }
+      ],
+      "year": 1966,
+      "anchor": "Underdevelopment is made, not born",
+      "confusedWith": "Hegemonic Stability Theory \u2014 the same world order read with the opposite moral: one sees a public good being underwritten, the other a pump arranged to move wealth from periphery to core."
     },
     {
       "id": "hegemonic-stability-theory",
       "name": "Hegemonic Stability Theory",
       "discipline": "Geopolitics",
-      "summary": "Kindleberger and Gilpin: a stable, open world order needs one power willing and able to underwrite it \u2014 supplying security, open markets, and a trusted currency, as America has since 1945; when the hegemon tires, the order frays."
+      "summary": "Kindleberger and Gilpin: a stable, open world order needs one power willing and able to underwrite it \u2014 supplying security, open markets, and a trusted currency, as America has since 1945; when the hegemon tires, the order frays.",
+      "carbonTag": "Order as a Public Good Someone Must Underwrite",
+      "siliconTag": "Single-Steward Infrastructure & Commons Maintenance",
+      "parallel": "Platform stewardship: an open ecosystem stays open while one actor pays for the commons \u2014 standards, security, settlement. Withdraw the steward and fragmentation follows",
+      "origin": "Charles Kindleberger / Robert Gilpin",
+      "relations": [
+        {
+          "target": "power-transition-theory",
+          "type": "systemic_multiplier",
+          "weight": 0.82
+        },
+        {
+          "target": "thucydides-trap",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        },
+        {
+          "target": "dependency-theory",
+          "type": "dialectical_antidote",
+          "weight": 0.8
+        }
+      ],
+      "year": 1973,
+      "anchor": "Stability is supplied \u2014 and the supplier can tire",
+      "confusedWith": "Power Transition Theory \u2014 stability theory explains the calm while one underwriter pays for the order; transition theory explains the storm when a second power draws level with it."
     },
     {
       "id": "systems-thinking",
