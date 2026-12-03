@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T12:07:16Z",
+  "updatedAt": "2026-12-03T12:31:16Z",
   "categories": [
     {
       "id": "books",
@@ -2938,6 +2938,31 @@
       },
       "bestFor": "The original mindset classic, in one sitting",
       "isbn13": "9781585425648"
+    },
+    {
+      "id": "the-slight-edge",
+      "title": "The Slight Edge",
+      "author": "Jeff Olson",
+      "genre": "Self-Help",
+      "themes": [
+        "Success",
+        "Discipline",
+        "Personal Growth"
+      ],
+      "cover": "https://images-na.ssl-images-amazon.com/images/P/1626340463.01._SCLZZZZZZZ_.jpg",
+      "description": "Olson's premise fits on an index card: the small choices made every day — easy to do, and just as easy not to do — compound quietly until they have decided the outcome. His illustration is the penny doubled daily into a fortune inside a month; his subject is everything else — the page read, the dollar saved, the call returned. Success, in this telling, is not an event but a direction: the curve is always bending, and the daily discipline decides which way.",
+      "amazonUrl": "https://www.amazon.com/dp/1626340463",
+      "list": "new-arrival",
+      "mentalModels": [
+        "compounding"
+      ],
+      "year": 2005,
+      "modelTakeaway": {
+        "model": "compounding",
+        "line": "Compounding before it had a dashboard: Olson's penny, doubled daily, is the exponential curve made personal — proof that the small choice, repeated, outweighs the occasional grand gesture."
+      },
+      "bestFor": "The compound effect as a daily practice, not a formula",
+      "isbn13": "9781626340466"
     }
   ],
   "products": [
