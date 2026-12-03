@@ -30,7 +30,13 @@
       "media": "",
       "mediaCaption": "",
       "sort": 1,
-      "text": "First-generation American Liberian, raised in a Liberian household in White Plains, New York. The household is the root of the style: how a man carries himself is a language, and he learned it at home."
+      "text": "First-generation American Liberian, raised in a Liberian household in White Plains, New York. The household is the root of the style: how a man carries himself is a language, and he learned it at home.",
+      "links": [
+        {
+          "label": "The American Haberdasher",
+          "to": "/the-american-haberdasher"
+        }
+      ]
     },
     {
       "displayDate": "The Theater Years",
@@ -40,7 +46,13 @@
       "media": "",
       "mediaCaption": "",
       "sort": 2,
-      "text": "Ten-plus years in theater and project management run side by side in the early work; his directorial debut, Stop and Frisk, is where the storyteller steps forward."
+      "text": "Ten-plus years in theater and project management run side by side in the early work; his directorial debut, Stop and Frisk, is where the storyteller steps forward.",
+      "links": [
+        {
+          "label": "Original Poetry",
+          "to": "/original-poetry"
+        }
+      ]
     },
     {
       "displayDate": "Louisville, Kentucky",
@@ -50,7 +62,13 @@
       "media": "",
       "mediaCaption": "",
       "sort": 3,
-      "text": "A B.S. in Political Science & Lifelong Learning. The educator's thread — lifelong learning is in the degree's name because it is in the man."
+      "text": "A B.S. in Political Science & Lifelong Learning. The educator's thread — lifelong learning is in the degree's name because it is in the man.",
+      "links": [
+        {
+          "label": "The Books",
+          "to": "/books"
+        }
+      ]
     },
     {
       "displayDate": "~2017",
@@ -81,7 +99,13 @@
       "media": "",
       "mediaCaption": "",
       "sort": 6,
-      "text": "Program Associate on the West Louisville Connectors Project at the Leadership Louisville Center — the city's leadership table, from the inside."
+      "text": "Program Associate on the West Louisville Connectors Project at the Leadership Louisville Center — the city's leadership table, from the inside.",
+      "links": [
+        {
+          "label": "A Mind of VALOR",
+          "to": "/a-mind-of-valor"
+        }
+      ]
     },
     {
       "displayDate": "The Civic Years",
@@ -112,7 +136,13 @@
       "mediaCaption": "The Elegant Dandy Cap — Forest Run",
       "sort": 9,
       "text": "Founded 2017 as a journal of Elegant Dandyism: fashion as the performance of one's regality and a declaration of agency. Well-fitted garments, in his words, are “my armor.”",
-      "marker": "2017"
+      "marker": "2017",
+      "links": [
+        {
+          "label": "The American Haberdasher",
+          "to": "/the-american-haberdasher"
+        }
+      ]
     },
     {
       "displayDate": "Fatherhood",
@@ -122,7 +152,13 @@
       "media": "",
       "mediaCaption": "",
       "sort": 10,
-      "text": "A son, Toussaint, and fatherhood becomes a house of its own: COBAD Media — CO$T OF BEING A DAD — telling the truth about what it costs and what it's worth."
+      "text": "A son, Toussaint, and fatherhood becomes a house of its own: COBAD Media — CO$T OF BEING A DAD — telling the truth about what it costs and what it's worth.",
+      "links": [
+        {
+          "label": "COBAD Media",
+          "to": "/cobad-media"
+        }
+      ]
     },
     {
       "displayDate": "A Discipline Chapter",
@@ -132,7 +168,13 @@
       "media": "",
       "mediaCaption": "",
       "sort": 11,
-      "text": "A discipline chapter: the habit set down, on camera. It becomes one of his most-watched Shorts — formation, witnessed."
+      "text": "A discipline chapter: the habit set down, on camera. It becomes one of his most-watched Shorts — formation, witnessed.",
+      "links": [
+        {
+          "label": "A Mind of VALOR",
+          "to": "/a-mind-of-valor"
+        }
+      ]
     },
     {
       "displayDate": "By 2026",
@@ -143,7 +185,17 @@
       "mediaCaption": "",
       "sort": 12,
       "text": "The framework crystallizes: Vision, Ambition, Leadership, Organization, Resolve — five pairings, one mission: to take subjects on a process of self-discovery. The workshops carry it into rooms.",
-      "marker": "2026"
+      "marker": "2026",
+      "links": [
+        {
+          "label": "A Mind of VALOR",
+          "to": "/a-mind-of-valor"
+        },
+        {
+          "label": "Enter Through the Door",
+          "to": "/door/a-mind-of-valor"
+        }
+      ]
     },
     {
       "displayDate": "November 2026",
@@ -154,7 +206,13 @@
       "mediaCaption": "The Emporium gallery wall",
       "sort": 13,
       "text": "November 2026: westolbert.com becomes the hub — 97 books, the Mental Model Warehouse, and on November 23 the Emporium opens its doors. The Society Complex auction house is in build. Every house, one address.",
-      "marker": "NOV_2026"
+      "marker": "NOV_2026",
+      "links": [
+        {
+          "label": "The Emporium",
+          "to": "/shop"
+        }
+      ]
     },
     {
       "displayDate": "November 2026",
@@ -165,7 +223,13 @@
       "mediaCaption": "",
       "sort": 14,
       "text": "A daily practice begins: one word a day, defined and carried — sonder the first, designated by the man himself. Formation in public, a day at a time.",
-      "marker": "NOV_2026"
+      "marker": "NOV_2026",
+      "links": [
+        {
+          "label": "The Gallery",
+          "to": "/gallery"
+        }
+      ]
     }
   ],
   "title": {
