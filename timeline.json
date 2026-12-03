@@ -128,13 +128,42 @@
       "text": "He founds Tolbert Valor Cure, LLC — a concierge platform for small-scale logistics and small-business growth advising. The seed from which Valor Concierge grows."
     },
     {
+      "displayDate": "August 2017",
+      "era": "The Houses Rise",
+      "group": "houses",
+      "headline": "Journal of an American Haberdasher",
+      "media": "",
+      "mediaCaption": "",
+      "sort": 9,
+      "text": "Before it was a house, it was a journal. In August 2017 americanhaberdasher.com opens as the Journal of an American Haberdasher, begun — in his words — “as a way to document this experience” of classic men's style. Its first navigation already carried a Glossary & Guides, and its lead article was “The Journey of an American Haberdasher.” Full circle, ten years later: “the bones took flesh,” and it is “beginning to embody something.”",
+      "marker": "2017",
+      "links": [
+        {
+          "label": "The American Haberdasher",
+          "to": "/the-american-haberdasher"
+        },
+        {
+          "label": "Terms & Definitions — the Glossary",
+          "to": "/sources/glossary"
+        },
+        {
+          "label": "The Journal in 2017 — Wayback Machine",
+          "href": "https://web.archive.org/web/20170913003620/http://americanhaberdasher.com/"
+        }
+      ],
+      "modelTie": {
+        "id": "compounding",
+        "name": "Compounding"
+      }
+    },
+    {
       "displayDate": "2017",
       "era": "The Houses Rise",
       "group": "houses",
       "headline": "The American Haberdasher & Co.",
       "media": "/media/product/elegant-dandy-cap-forest-run",
       "mediaCaption": "The Elegant Dandy Cap — Forest Run",
-      "sort": 9,
+      "sort": 10,
       "text": "Founded 2017 as a journal of Elegant Dandyism: fashion as the performance of one's regality and a declaration of agency. Well-fitted garments, in his words, are “my armor.”",
       "marker": "2017",
       "links": [
@@ -151,7 +180,7 @@
       "headline": "Fatherhood, and COBAD",
       "media": "",
       "mediaCaption": "",
-      "sort": 10,
+      "sort": 11,
       "text": "A son, Toussaint, and fatherhood becomes a house of its own: COBAD Media — CO$T OF BEING A DAD — telling the truth about what it costs and what it's worth.",
       "links": [
         {
@@ -167,7 +196,7 @@
       "headline": "I Quit Smoking for This",
       "media": "",
       "mediaCaption": "",
-      "sort": 11,
+      "sort": 12,
       "text": "A discipline chapter: the habit set down, on camera. It becomes one of his most-watched Shorts — formation, witnessed.",
       "links": [
         {
@@ -183,7 +212,7 @@
       "headline": "A Mind of VALOR",
       "media": "",
       "mediaCaption": "",
-      "sort": 12,
+      "sort": 13,
       "text": "The framework crystallizes: Vision, Ambition, Leadership, Organization, Resolve — five pairings, one mission: to take subjects on a process of self-discovery. The workshops carry it into rooms.",
       "marker": "2026",
       "links": [
@@ -204,7 +233,7 @@
       "headline": "The Houses Gather Under One Roof",
       "media": "/media/wall/1280",
       "mediaCaption": "The Emporium gallery wall",
-      "sort": 13,
+      "sort": 14,
       "text": "November 2026: westolbert.com becomes the hub — 97 books, the Mental Model Warehouse, and on November 23 the Emporium opens its doors. The Society Complex auction house is in build. Every house, one address.",
       "marker": "NOV_2026",
       "links": [
@@ -221,7 +250,7 @@
       "headline": "The Word of the Day",
       "media": "",
       "mediaCaption": "",
-      "sort": 14,
+      "sort": 15,
       "text": "A daily practice begins: one word a day, defined and carried — sonder the first, designated by the man himself. Formation in public, a day at a time.",
       "marker": "NOV_2026",
       "links": [

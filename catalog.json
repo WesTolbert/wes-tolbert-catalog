@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T11:56:41Z",
+  "updatedAt": "2026-12-03T12:07:16Z",
   "categories": [
     {
       "id": "books",
@@ -3831,6 +3831,17 @@
       "name": "Compounding",
       "discipline": "Economics",
       "summary": "Small, consistent gains accumulate exponentially over time.",
+      "carbonTag": "Exponential Accumulation Over Time",
+      "siliconTag": "Iterative Growth & Accumulating State",
+      "parallel": "Savings and training runs alike: small per-step gains compound into capability jumps.",
+      "origin": "Compound-interest tradition",
+      "relations": [
+        {
+          "target": "time-value-of-money",
+          "type": "algorithmic_twin",
+          "weight": 0.9
+        }
+      ],
       "anchor": "The exponential curve \u2014 steady multiplicative growth; its outcomes land lognormal, not Normal",
       "confusedWith": "Linear (arithmetic) growth"
     },
