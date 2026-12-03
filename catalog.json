@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T12:31:16Z",
+  "updatedAt": "2026-12-03T17:27:23Z",
   "categories": [
     {
       "id": "books",
@@ -1443,7 +1443,7 @@
       "list": "new-arrival",
       "mentalModels": [
         "narrative-fallacy",
-        "power-laws",
+        "pareto-principle",
         "antifragility",
         "fat-tails",
         "poppers-razor",
@@ -1999,7 +1999,7 @@
       "list": "new-arrival",
       "mentalModels": [
         "compounding",
-        "power-laws",
+        "pareto-principle",
         "diversity-as-insurance"
       ],
       "year": 2020,
@@ -2157,7 +2157,7 @@
         "systems-thinking",
         "feedback-loops",
         "compounding",
-        "power-laws",
+        "pareto-principle",
         "margin-of-safety",
         "probability-distributions"
       ],
@@ -3849,7 +3849,30 @@
       "id": "first-principles",
       "name": "First Principles Thinking",
       "discipline": "Philosophy",
-      "summary": "Break a problem down to its most fundamental truths and reason up from there."
+      "summary": "Break a problem down to its most fundamental truths and reason up from there.",
+      "carbonTag": "Reasoning from Fundamental Truths",
+      "siliconTag": "Axiomatic Decomposition & First-Principles Reasoning",
+      "parallel": "Decomposing a problem to its axioms and re-deriving the solution instead of pattern-matching to cached answers.",
+      "origin": "Aristotle",
+      "year": -340,
+      "relations": [
+        {
+          "target": "deductive-thinking",
+          "type": "algorithmic_twin",
+          "weight": 0.88
+        },
+        {
+          "target": "inversion",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Down to the axioms \u2014 what is provably true, before any analogy is allowed",
+      "confusedWith": "Reasoning by analogy \u2014 how similar things were handled before, which is cheaper and often wrong",
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "compounding",
@@ -3868,7 +3891,11 @@
         }
       ],
       "anchor": "The exponential curve \u2014 steady multiplicative growth; its outcomes land lognormal, not Normal",
-      "confusedWith": "Linear (arithmetic) growth"
+      "confusedWith": "Linear (arithmetic) growth",
+      "domain": "Economics",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "inversion",
@@ -3879,6 +3906,7 @@
       "siliconTag": "Loss Maximization & Gradient Ascent Adversarial Training",
       "parallel": "Generating worst-case adversarial perturbations to minimize expected loss; safety red-teaming",
       "origin": "Carl Gustav Jacob Jacobi / Charlie Munger",
+      "year": 1841,
       "relations": [
         {
           "target": "pre-mortem",
@@ -3886,23 +3914,50 @@
           "weight": 0.95
         }
       ],
-      "year": 1841
+      "domain": "Logic & First Principles",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "second-order-thinking",
       "name": "Second-Order Thinking",
       "discipline": "Decision Making",
-      "summary": "Consider the consequences of the consequences, not just the immediate result."
+      "summary": "Consider the consequences of the consequences, not just the immediate result \u2014 and the consequences of those in turn. Hazlitt's lesson, with the Peltzman Effect as its standing warning: seat belts that make drivers bolder, safety that spends itself on risk.",
+      "carbonTag": "Consequences of Consequences",
+      "siliconTag": "Multi-Step Lookahead & Cascading-Effect Modeling",
+      "parallel": "Multi-step predictive modeling: simulating trajectories several generations out to catch the ripples a one-step forecast misses.",
+      "origin": "Henry Hazlitt / Howard Marks",
+      "year": 1946,
+      "relations": [
+        {
+          "target": "feedback-loops",
+          "type": "systemic_multiplier",
+          "weight": 0.95
+        },
+        {
+          "target": "pre-mortem",
+          "type": "algorithmic_twin",
+          "weight": 0.9
+        }
+      ],
+      "anchor": "And then what? \u2014 asked at least twice",
+      "confusedWith": "First-order cleverness \u2014 the move that wins today and bills you tomorrow",
+      "domain": "Epistemology & Decision Theory",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "occams-razor",
       "name": "Occam's Razor",
       "discipline": "Philosophy",
-      "summary": "Among competing explanations, the simplest is usually the best.",
+      "summary": "Among competing explanations, prefer the one that assumes the least: the explanation with the fewest assumptions is the one to hold first, until the evidence proves otherwise. A preference rule under uncertainty \u2014 not a promise that the truth is simple.",
       "carbonTag": "Parsimony Bias & Overfitting Avoidance",
       "siliconTag": "Structural Regularization & Model Sparsity (L1)",
       "parallel": "L1 regularization, LASSO, and sparsity priors enforcing parameter parsimony over excessive weights",
       "origin": "William of Ockham",
+      "year": 1320,
       "relations": [
         {
           "target": "law-of-pragnanz",
@@ -3910,25 +3965,113 @@
           "weight": 0.95
         }
       ],
-      "year": 1320
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "razors",
+        "core"
+      ]
     },
     {
       "id": "system-1-system-2",
       "name": "System 1 / System 2",
       "discipline": "Psychology",
-      "summary": "The mind runs on a fast, intuitive system and a slow, deliberate one."
+      "summary": "The mind runs on a fast, intuitive system and a slow, deliberate one. System 1 is Kahneman's associative machine: it links ideas, memories, words, and emotions automatically, rapidly, and unconsciously. System 2 is the effortful check that can overrule it \u2014 when it bothers to show up.",
+      "carbonTag": "Automatic Association & Deliberate Override",
+      "siliconTag": "Fast Heuristic Inference & Slow Deliberative Reasoning",
+      "parallel": "Spreading activation in embedding spaces: vector activations cascade across dense semantic clusters before any deliberate, sequential reasoning engages.",
+      "origin": "Daniel Kahneman",
+      "year": 2011,
+      "relations": [
+        {
+          "target": "wysiati",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "affect-heuristic",
+          "type": "algorithmic_twin",
+          "weight": 0.8
+        },
+        {
+          "target": "priming",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "anchoring",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "Two gears \u2014 the fast one always engages first; the slow one must be deliberately shifted into",
+      "confusedWith": "Left brain / right brain \u2014 a folk split with no machinery behind it; System 1 and 2 are modes, not places",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "mind"
+      ]
     },
     {
       "id": "loss-aversion",
       "name": "Loss Aversion",
       "discipline": "Behavioral Economics",
-      "summary": "Losses feel roughly twice as painful as equivalent gains feel good."
+      "summary": "Losses feel roughly twice as painful as equivalent gains feel good \u2014 measured nearer two and a half to one. At full strength it becomes Munger's deprival super-reaction syndrome: what was nearly possessed and then taken away hurts most of all, and drives the almost-possessed behavior of the gambler watching the slot machine land Bar-Bar-Lemon.",
+      "carbonTag": "Loss Aversion & Deprival Super-Reaction",
+      "siliconTag": "Asymmetric Loss Functions & Loss-Weighted Gradients",
+      "parallel": "Asymmetric loss functions: errors in one direction are penalized multiples more severely than errors in the opposite direction.",
+      "origin": "Daniel Kahneman & Amos Tversky",
+      "year": 1979,
+      "relations": [
+        {
+          "target": "endowment",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "status-quo-bias",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "sunk-cost-fallacy",
+          "type": "systemic_multiplier",
+          "weight": 0.82
+        }
+      ],
+      "anchor": "Losses loom larger \u2014 roughly two and a half times larger, measured",
+      "confusedWith": "Risk aversion \u2014 refusing gambles generally; loss aversion is specifically the asymmetry between losing and gaining the same amount",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "bias"
+      ]
     },
     {
       "id": "map-is-not-the-territory",
       "name": "Map Is Not the Territory",
       "discipline": "Epistemology",
-      "summary": "Our models of reality are not reality itself \u2014 beware confusing them."
+      "summary": "Our models of reality are not reality itself \u2014 beware confusing them.",
+      "carbonTag": "Model Humility & Representation Error",
+      "siliconTag": "Representation Fidelity & Model\u2013World Mismatch",
+      "parallel": "Every learned representation is a compression: useful exactly where its distortions don't matter, dangerous where they do.",
+      "origin": "Alfred Korzybski",
+      "year": 1933,
+      "relations": [
+        {
+          "target": "first-principles",
+          "type": "dialectical_antidote",
+          "weight": 0.8
+        },
+        {
+          "target": "iceberg-model",
+          "type": "algorithmic_twin",
+          "weight": 0.78
+        }
+      ],
+      "anchor": "The menu is not the meal \u2014 the representation is not the thing",
+      "confusedWith": "Nihilism about models \u2014 the point is not that maps are useless but that they must be checked against the ground",
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "circle-of-competence",
@@ -3939,6 +4082,7 @@
       "siliconTag": "Out-of-Distribution (OOD) Detection & Uncertainty Calibration",
       "parallel": "Model uncertainty estimation and rejection of out-of-distribution inputs via confidence thresholding",
       "origin": "Warren Buffett & Charlie Munger",
+      "year": 1996,
       "relations": [
         {
           "target": "wysiati",
@@ -3946,13 +4090,39 @@
           "weight": 0.92
         }
       ],
-      "year": 1996
+      "domain": "Epistemology & Decision Theory",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "opportunity-cost",
       "name": "Opportunity Cost",
       "discipline": "Economics",
-      "summary": "The true cost of a choice is the best alternative you gave up."
+      "summary": "The true cost of a choice is the best alternative you gave up.",
+      "carbonTag": "Foregone Alternatives & Trade-Off Pricing",
+      "siliconTag": "Resource Allocation & Opportunity-Cost Accounting",
+      "parallel": "Resource allocation tradeoffs: quantifying the specific processing capacity forfeited when choosing one processing thread over another.",
+      "origin": "David I. Green",
+      "year": 1894,
+      "relations": [
+        {
+          "target": "sunk-cost-fallacy",
+          "type": "dialectical_antidote",
+          "weight": 0.85
+        },
+        {
+          "target": "second-order-thinking",
+          "type": "systemic_multiplier",
+          "weight": 0.75
+        }
+      ],
+      "anchor": "The true cost is the best alternative given up",
+      "confusedWith": "The sticker price \u2014 money spent is the visible cost; opportunity cost is the invisible one, and usually the larger",
+      "domain": "Economics & Finance",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "hanlons-razor",
@@ -3963,6 +4133,7 @@
       "siliconTag": "Fault Attribution & Error-vs-Adversary Classification",
       "parallel": "Incident response and security triage: most anomalies are bugs and operator error, not attacks \u2014 classify incompetence before intent, or every outage becomes a breach investigation",
       "origin": "Robert J. Hanlon",
+      "year": 1980,
       "relations": [
         {
           "target": "occams-razor",
@@ -3970,9 +4141,12 @@
           "weight": 0.88
         }
       ],
-      "year": 1980,
       "anchor": "Stupidity before malice",
-      "confusedWith": "Occam's Razor \u2014 Hanlon is Occam aimed at motives: the incompetence explanation needs fewer assumptions than the conspiracy, so it goes first."
+      "confusedWith": "Occam's Razor \u2014 Hanlon is Occam aimed at motives: the incompetence explanation needs fewer assumptions than the conspiracy, so it goes first.",
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "razors"
+      ]
     },
     {
       "id": "einsteins-razor",
@@ -3983,6 +4157,7 @@
       "siliconTag": "Regularization Bounded by Underfitting Risk",
       "parallel": "Model selection that penalizes complexity only until fit degrades \u2014 cross-validation and minimum description length with a goodness-of-fit floor; a model pruned past its capacity has not been simplified, it has been broken",
       "origin": "Albert Einstein",
+      "year": 1933,
       "relations": [
         {
           "target": "occams-razor",
@@ -3990,9 +4165,12 @@
           "weight": 0.9
         }
       ],
-      "year": 1933,
       "anchor": "As simple as possible, but not simpler",
-      "confusedWith": "Occam's Razor \u2014 Occam says cut to the simplest explanation; Einstein marks the floor of the cut. Past it, simpler stops being truer \u2014 removing a load-bearing assumption is not parsimony, it is error."
+      "confusedWith": "Occam's Razor \u2014 Occam says cut to the simplest explanation; Einstein marks the floor of the cut. Past it, simpler stops being truer \u2014 removing a load-bearing assumption is not parsimony, it is error.",
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "razors"
+      ]
     },
     {
       "id": "feynmans-razor",
@@ -4003,6 +4181,7 @@
       "siliconTag": "Knowledge Distillation & Explanation Fidelity",
       "parallel": "Knowledge distillation and model compression: what cannot survive compression into plain terms was never cleanly represented in the first place",
       "origin": "Richard Feynman",
+      "year": 1964,
       "relations": [
         {
           "target": "occams-razor",
@@ -4010,21 +4189,65 @@
           "weight": 0.82
         }
       ],
-      "year": 1964,
       "anchor": "If you can't explain it simply, you don't understand it",
-      "confusedWith": "Occam's Razor \u2014 Occam chooses between explanations; Feynman tests whether you hold one at all. An explanation you cannot teach is borrowed, not understood."
+      "confusedWith": "Occam's Razor \u2014 Occam chooses between explanations; Feynman tests whether you hold one at all. An explanation you cannot teach is borrowed, not understood.",
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "razors"
+      ]
     },
     {
       "id": "hitchenss-razor",
       "name": "Hitchens's Razor",
       "discipline": "Philosophy",
-      "summary": "What can be asserted without evidence can be dismissed without evidence."
+      "summary": "What can be asserted without evidence can be dismissed without evidence.",
+      "carbonTag": "Burden of Proof & Evidential Standards",
+      "siliconTag": "Evidence Thresholding & Claim Rejection",
+      "parallel": "A claim arriving with no supporting signal is rejected at the gate \u2014 no compute spent refuting what was never substantiated.",
+      "origin": "Christopher Hitchens",
+      "year": 2003,
+      "relations": [
+        {
+          "target": "occams-razor",
+          "type": "algorithmic_twin",
+          "weight": 0.9
+        }
+      ],
+      "anchor": "Asserted without evidence, dismissed without evidence",
+      "confusedWith": "Occam's Razor \u2014 Occam chooses among explanations; Hitchens decides whether an unsupported claim earns a hearing at all",
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "razors"
+      ]
     },
     {
       "id": "poppers-razor",
       "name": "Popper's Razor",
       "discipline": "Epistemology",
-      "summary": "A claim that no test could ever prove wrong is not knowledge \u2014 demand that claims be falsifiable."
+      "summary": "A claim that no test could ever prove wrong is not knowledge \u2014 demand that claims be falsifiable.",
+      "carbonTag": "Falsifiability as the Price of Knowledge",
+      "siliconTag": "Falsification Testing & Hypothesis Rejection",
+      "parallel": "A hypothesis that no possible output could refute carries no information \u2014 Popper's line is the ancestor of every held-out test set.",
+      "origin": "Karl Popper",
+      "year": 1934,
+      "relations": [
+        {
+          "target": "confirmation-bias",
+          "type": "dialectical_antidote",
+          "weight": 0.9
+        },
+        {
+          "target": "deductive-thinking",
+          "type": "algorithmic_twin",
+          "weight": 0.82
+        }
+      ],
+      "anchor": "What would prove it wrong? If nothing could, it is not knowledge",
+      "confusedWith": "Verification \u2014 piling up confirmations, which Popper showed proves nothing; only survived attempts at refutation count",
+      "domain": "Logic & Philosophy of Science",
+      "tags": [
+        "razors"
+      ]
     },
     {
       "id": "humes-razor",
@@ -4035,6 +4258,7 @@
       "siliconTag": "Causal Sufficiency & Effect-Size Plausibility Checks",
       "parallel": "Anomaly attribution in monitoring and diagnostics: a flicker in one sensor cannot carry a system-wide failure claim \u2014 the proposed cause must have the capacity to produce the observed effect",
       "origin": "David Hume",
+      "year": 1748,
       "relations": [
         {
           "target": "occams-razor",
@@ -4042,9 +4266,12 @@
           "weight": 0.85
         }
       ],
-      "year": 1748,
       "anchor": "No miraculous effect from an inadequate cause",
-      "confusedWith": "Occam's Razor \u2014 Occam counts assumptions; Hume weighs them. An explanation can be admirably simple and still too small for the fact it claims to carry."
+      "confusedWith": "Occam's Razor \u2014 Occam counts assumptions; Hume weighs them. An explanation can be admirably simple and still too small for the fact it claims to carry.",
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "razors"
+      ]
     },
     {
       "id": "alders-razor",
@@ -4055,6 +4282,7 @@
       "siliconTag": "Testability Gating & Empirical Validation Requirements",
       "parallel": "Benchmark gating in machine learning: a claim about a model that no evaluation could settle is not a result, and untestable hypotheses never enter the experiment queue",
       "origin": "Mike Alder",
+      "year": 2004,
       "relations": [
         {
           "target": "occams-razor",
@@ -4062,9 +4290,12 @@
           "weight": 0.8
         }
       ],
-      "year": 2004,
       "anchor": "Newton's flaming laser sword \u2014 what no experiment can settle is not worth debating",
-      "confusedWith": "Occam's Razor \u2014 Occam trims the explanations on the table; Alder clears the table itself until an experiment or observation can sit at it."
+      "confusedWith": "Occam's Razor \u2014 Occam trims the explanations on the table; Alder clears the table itself until an experiment or observation can sit at it.",
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "razors"
+      ]
     },
     {
       "id": "grices-razor",
@@ -4075,6 +4306,7 @@
       "siliconTag": "Pragmatic Inference & Intent Recognition",
       "parallel": "Natural-language understanding that models speaker intent and conversational implicature rather than token semantics alone \u2014 the layer where 'can you pass the salt' is a request, not a question about ability",
       "origin": "H. P. Grice",
+      "year": 1975,
       "relations": [
         {
           "target": "occams-razor",
@@ -4082,9 +4314,12 @@
           "weight": 0.78
         }
       ],
-      "year": 1975,
       "anchor": "Interpret what they mean, not only what they say",
-      "confusedWith": "Occam's Razor \u2014 Occam simplifies theories; Grice simplifies readings. Reach for the speaker's intended meaning before multiplying literal ones."
+      "confusedWith": "Occam's Razor \u2014 Occam simplifies theories; Grice simplifies readings. Reach for the speaker's intended meaning before multiplying literal ones.",
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "razors"
+      ]
     },
     {
       "id": "rands-razor",
@@ -4095,6 +4330,7 @@
       "siliconTag": "Ontology Design & Entity Disambiguation",
       "parallel": "Schema and ontology engineering: merged or overloaded entities corrupt every downstream join \u2014 distinct concepts get distinct identifiers, or the data lies politely forever",
       "origin": "Ayn Rand",
+      "year": 1966,
       "relations": [
         {
           "target": "occams-razor",
@@ -4102,55 +4338,197 @@
           "weight": 0.85
         }
       ],
-      "year": 1966,
       "anchor": "Never conflate two distinct things",
-      "confusedWith": "Occam's Razor \u2014 Occam forbids multiplying entities beyond necessity; Rand forbids merging them in disregard of it. One cuts the extra thing; the other refuses to blur two real ones into one."
+      "confusedWith": "Occam's Razor \u2014 Occam forbids multiplying entities beyond necessity; Rand forbids merging them in disregard of it. One cuts the extra thing; the other refuses to blur two real ones into one.",
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "razors"
+      ]
     },
     {
       "id": "narrative-fallacy",
       "name": "Narrative Fallacy",
       "discipline": "Psychology",
-      "summary": "We invent tidy stories to explain messy, random events after the fact."
+      "summary": "We invent tidy stories to explain messy, random events after the fact.",
+      "carbonTag": "Post-Hoc Storytelling & False Coherence",
+      "siliconTag": "Overfitted Narratives & Spurious Pattern Completion",
+      "parallel": "A model that interpolates a smooth story through noisy points has explained the noise, not the signal \u2014 narrative is overfitting with better prose.",
+      "origin": "Nassim Nicholas Taleb",
+      "year": 2007,
+      "relations": [
+        {
+          "target": "hindsight-bias",
+          "type": "systemic_multiplier",
+          "weight": 0.88
+        },
+        {
+          "target": "wysiati",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "The tidy story told afterward \u2014 coherence is manufactured, not found",
+      "confusedWith": "Causal explanation \u2014 a story that survives testing against alternatives; the fallacy is the story that was never tested at all",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "bias"
+      ]
     },
     {
       "id": "incentives",
       "name": "Incentives",
       "discipline": "Behavioral Economics",
-      "summary": "Behavior follows what is actually rewarded, not what is preached \u2014 find the incentive and you can predict the outcome."
+      "summary": "Behavior follows what is actually rewarded, not what is preached \u2014 find the incentive and you can predict the outcome. The fuller treatment adds two working parts: system gaming, where the rewarded rules get manipulated for personal gain, and the standing tension between intrinsic motivation and extrinsic reward, which can crowd each other out.",
+      "carbonTag": "Reward Structures & Behavioral Prediction",
+      "siliconTag": "Reward Signals & Incentive Gradients",
+      "parallel": "Reinforcement learning: an agent updates its behavior patterns based entirely on maximizing a scalar reward signal \u2014 set the reward, and you have set the behavior.",
+      "origin": "Charlie Munger",
+      "year": 1995,
+      "relations": [
+        {
+          "target": "goodharts-law",
+          "type": "systemic_multiplier",
+          "weight": 0.98
+        },
+        {
+          "target": "moral-hazard",
+          "type": "systemic_multiplier",
+          "weight": 0.91
+        },
+        {
+          "target": "operant-conditioning",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "Show me the incentive and I'll show you the outcome",
+      "confusedWith": "Stated intentions \u2014 what people say they value; incentives are what the system actually pays for",
+      "domain": "Economics & Finance",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "feedback-loops",
       "name": "Feedback Loops",
-      "discipline": "Systems",
-      "summary": "A system's outputs circle back as its inputs: reinforcing loops compound change, balancing loops hold things steady."
+      "discipline": "Systems Thinking",
+      "summary": "A system's outputs circle back as its inputs: reinforcing loops compound change, balancing loops hold things steady.",
+      "carbonTag": "Reinforcing & Balancing Loops",
+      "siliconTag": "Recurrent Feedback & Closed-Loop Control",
+      "parallel": "Recurrent activation paths: a network's historical hidden states feed directly into its modern input evaluations, tracking continuity across time.",
+      "origin": "Norbert Wiener",
+      "year": 1948,
+      "relations": [
+        {
+          "target": "compounding",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "causal-loop-diagrams",
+          "type": "algorithmic_twin",
+          "weight": 0.92
+        }
+      ],
+      "anchor": "Outputs circle back as inputs \u2014 reinforcing loops compound, balancing loops hold",
+      "confusedWith": "A cycle \u2014 mere repetition; a feedback loop's return signal changes what the system does next",
+      "domain": "Systems & Operations",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "emergence",
       "name": "Emergence",
-      "discipline": "Systems",
-      "summary": "Complex order arises from simple rules repeated at scale \u2014 no single part plans the whole."
+      "discipline": "Systems Thinking",
+      "summary": "The whole exhibits properties that none of its parts possess and none of them predict: order, capability, and behavior that exist only at the level of the system. Self-organization from simple rules is one species of it \u2014 the genus is that the whole is more than the sum of its parts.",
+      "carbonTag": "The Whole Greater Than Its Parts",
+      "siliconTag": "Emergent Capabilities & Non-Decomposable System Behavior",
+      "parallel": "Emergent computational capabilities: complex problem-solving skills unlocking inside large parameter neural networks that were completely absent in lower-scale iterations.",
+      "origin": "George Henry Lewes",
+      "year": 1875,
+      "relations": [
+        {
+          "target": "feedback-loops",
+          "type": "systemic_multiplier",
+          "weight": 0.96
+        },
+        {
+          "target": "autocatalysis",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "Properties at the level of the whole that no part possesses and none predicts",
+      "confusedWith": "Complication \u2014 a merely complicated system can be taken apart and reassembled; an emergent one cannot be read off its pieces",
+      "domain": "Systems & Operations",
+      "tags": [
+        "systems"
+      ]
     },
     {
       "id": "social-proof",
       "name": "Social Proof",
       "discipline": "Psychology",
-      "summary": "We copy what the people around us visibly do \u2014 imitation is the mind's shortcut for deciding what is normal, safe, and worth wanting."
+      "summary": "We copy what the people around us visibly do \u2014 imitation is the mind's shortcut for deciding what is normal, safe, and worth wanting.",
+      "carbonTag": "Safety in Numbers & Herd Imitation",
+      "siliconTag": "Consensus Protocols & Ensemble Imitation",
+      "parallel": "Consensus protocols and ensemble averaging: resolving uncertainty by pulling parallel probability weights from adjacent distributed nodes.",
+      "origin": "Solomon Asch",
+      "year": 1951,
+      "relations": [
+        {
+          "target": "clanning",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "network-effects",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Under uncertainty, we copy what the people around us visibly do",
+      "confusedWith": "Peer pressure \u2014 deliberate pressure to conform; social proof works silently, through observation alone",
+      "domain": "Systems & Operations",
+      "tags": [
+        "mind"
+      ]
     },
     {
       "id": "hormesis",
       "name": "Hormesis",
       "discipline": "Biology",
-      "summary": "A measured dose of stress makes a system stronger \u2014 muscle, bone, immunity, and character grow under load and weaken under total shelter."
+      "summary": "A measured dose of stress makes a system stronger \u2014 muscle, bone, immunity, and character grow under load and weaken under total shelter.",
+      "carbonTag": "Beneficial Stress & Dose Response",
+      "siliconTag": "Stress Inoculation & Adaptive Overcompensation",
+      "parallel": "Training under measured perturbation \u2014 noise, dropout, adversarial examples \u2014 produces systems more robust than sheltered training ever does.",
+      "origin": "Chester Southam & John Ehrlich",
+      "year": 1943,
+      "relations": [
+        {
+          "target": "antifragility",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "The dose makes the growth \u2014 a little stress strengthens, none weakens",
+      "confusedWith": "Damage \u2014 past the hormetic zone the same stressor only harms; the model lives in the dose",
+      "domain": "Biology & Evolutionary Science",
+      "tags": [
+        "evolution-and-ecology"
+      ]
     },
     {
       "id": "margin-of-safety",
       "name": "Margin of Safety",
       "discipline": "Decision Making",
-      "summary": "Build buffers before you need them: families, budgets, and projects break at the margin, not on the average day.",
+      "summary": "Capacity built in advance, above the expected load: the bridge engineered for ten times the traffic it expects, the budget that survives being wrong. Graham's question \u2014 what if I'm wrong? \u2014 answered before the fact, in the design.",
       "carbonTag": "Structural Cushioning & Fault Buffer",
       "siliconTag": "Safety Margins, Temperature Thresholds & Guardrails",
       "parallel": "Guardrail thresholds, fallback model cascades, and conservative safety margins in deployment",
       "origin": "Benjamin Graham",
+      "year": 1934,
       "relations": [
         {
           "target": "redundancy",
@@ -4158,35 +4536,94 @@
           "weight": 0.93
         }
       ],
-      "year": 1934,
       "anchor": "Graham's buffer \u2014 sized for small samples and fat tails (the t-distribution), not the Normal's tidy promises",
-      "confusedWith": "Planning to the average case"
-    },
-    {
-      "id": "power-laws",
-      "name": "Power Laws",
-      "discipline": "Mathematics",
-      "summary": "Outcomes follow a steep curve, not a bell curve: a few causes drive most results, and the extremes outweigh the average.",
-      "anchor": "A steep curve with no meaningful average \u2014 the extremes carry the total",
-      "confusedWith": "The Normal bell curve, and its near-twin the Lognormal \u2014 skewed like a power law but thinner-tailed"
+      "confusedWith": "Planning to the average case",
+      "domain": "Engineering & Value Investing",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "the-adjacent-possible",
       "name": "The Adjacent Possible",
-      "discipline": "Systems",
-      "summary": "What can be built next is bounded by what already exists \u2014 new ideas arrive one reachable step at a time, and each step opens the next set of doors."
+      "discipline": "Systems Thinking",
+      "summary": "What can be built next is bounded by what already exists \u2014 new ideas arrive one reachable step at a time, and each step opens the next set of doors.",
+      "carbonTag": "Reachable Next Steps & Combinatorial Frontiers",
+      "siliconTag": "Search-Space Frontiers & Incremental Reachability",
+      "parallel": "A search can only expand into states one move from the current frontier \u2014 each expansion redraws the frontier it can reach next.",
+      "origin": "Stuart Kauffman",
+      "year": 2000,
+      "relations": [
+        {
+          "target": "exaptation",
+          "type": "algorithmic_twin",
+          "weight": 0.82
+        },
+        {
+          "target": "ecosystems",
+          "type": "systemic_multiplier",
+          "weight": 0.78
+        }
+      ],
+      "anchor": "One reachable step at a time \u2014 each step opens doors that did not exist before it",
+      "confusedWith": "Leapfrogging \u2014 skipping the intermediate states; the adjacent possible charges full price for every skipped step, later",
+      "domain": "Systems & Operations",
+      "tags": [
+        "systems"
+      ]
     },
     {
       "id": "exaptation",
       "name": "Exaptation",
       "discipline": "Biology",
-      "summary": "A trait built for one job gets recruited for another \u2014 feathers evolved for warmth become feathers for flight; the use you find is not always the use intended."
+      "summary": "A trait built for one job gets recruited for another \u2014 feathers evolved for warmth become feathers for flight; the use you find is not always the use intended.",
+      "carbonTag": "Repurposed Traits & Found Uses",
+      "siliconTag": "Feature Reuse & Transfer Learning",
+      "parallel": "Transfer learning: representations trained for one task turn out to carry a second task they were never optimized for.",
+      "origin": "Stephen Jay Gould & Elisabeth Vrba",
+      "year": 1982,
+      "relations": [
+        {
+          "target": "the-adjacent-possible",
+          "type": "algorithmic_twin",
+          "weight": 0.82
+        },
+        {
+          "target": "adaptation",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Built for one job, recruited for another \u2014 feathers for warmth become feathers for flight",
+      "confusedWith": "Adaptation \u2014 a trait shaped BY its current use; an exaptation was shaped for something else, or for nothing",
+      "domain": "Biology & Evolutionary Science",
+      "tags": [
+        "evolution-and-ecology"
+      ]
     },
     {
       "id": "consilience",
       "name": "Consilience",
       "discipline": "Philosophy",
-      "summary": "When independent fields arrive at the same answer by different roads, confidence compounds \u2014 truth is what survives being approached from several directions."
+      "summary": "When independent fields arrive at the same answer by different roads, confidence compounds \u2014 truth is what survives being approached from several directions.",
+      "carbonTag": "Independent Lines Converging",
+      "siliconTag": "Ensemble Agreement & Cross-Validation Across Domains",
+      "parallel": "Ensemble methods and cross-validation: confidence is earned when independent models, trained apart, arrive at the same answer.",
+      "origin": "William Whewell",
+      "year": 1840,
+      "relations": [
+        {
+          "target": "bayes-theorem",
+          "type": "algorithmic_twin",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Jumping together \u2014 independent roads arriving at the same place",
+      "confusedWith": "Consensus \u2014 people agreeing because they copied each other; consilience requires the lines to be genuinely independent",
+      "domain": "Philosophy & Epistemology",
+      "tags": [
+        "reasoning"
+      ]
     },
     {
       "id": "the-lindy-effect",
@@ -4197,6 +4634,7 @@
       "siliconTag": "Algorithmic Longevity & Proven Architectural Primitives",
       "parallel": "Baseline algorithmic primitives (e.g., Backpropagation, Transformer attention, Gradient Descent) outlasting ephemeral model iterations",
       "origin": "Albert Goldman / Nassim Nicholas Taleb",
+      "year": 1964,
       "relations": [
         {
           "target": "autocatalysis",
@@ -4204,57 +4642,244 @@
           "weight": 0.81
         }
       ],
-      "year": 1964,
       "anchor": "Survival that itself follows a power law \u2014 age is evidence",
-      "confusedWith": "Exponential decay \u2014 memoryless: how long a thing has lasted says nothing about what remains. That is not Lindy"
+      "confusedWith": "Exponential decay \u2014 memoryless: how long a thing has lasted says nothing about what remains. That is not Lindy",
+      "domain": "Probability & Complex Systems",
+      "tags": [
+        "decision-making"
+      ]
     },
     {
       "id": "antifragility",
       "name": "Antifragility",
-      "discipline": "Systems",
-      "summary": "Some systems don't merely survive stress \u2014 they improve from it. Where the fragile break and the robust endure, the antifragile treat volatility as information and grow."
+      "discipline": "Systems Thinking",
+      "summary": "Some systems don't merely survive stress \u2014 they improve from it. Where the fragile break and the robust endure, the antifragile treat volatility as information and grow.",
+      "carbonTag": "Gaining from Disorder",
+      "siliconTag": "Stress-Adaptive Systems & Convex Payoffs",
+      "parallel": "Systems with convex responses to volatility \u2014 bounded downside, open upside \u2014 improve under the shocks that break merely robust designs.",
+      "origin": "Nassim Nicholas Taleb",
+      "year": 2012,
+      "relations": [
+        {
+          "target": "hormesis",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        },
+        {
+          "target": "fat-tails",
+          "type": "systemic_multiplier",
+          "weight": 0.88
+        }
+      ],
+      "anchor": "The third category \u2014 beyond fragile and robust, what stress improves",
+      "confusedWith": "Resilience \u2014 enduring shocks unchanged; the antifragile comes out of them better than it went in",
+      "domain": "Systems & Operations",
+      "tags": [
+        "systems"
+      ]
     },
     {
       "id": "natural-selection",
       "name": "Natural Selection",
       "discipline": "Biology",
-      "summary": "Variation, selection, time: what persists is not what is perfect but what fits its environment \u2014 change the environment and you change what survives in it."
+      "summary": "Variation, selection, time: what persists is not what is perfect but what fits its environment \u2014 change the environment and you change what survives in it. Dawkins' selfish gene is its sharpest modern telling: selection acting at the level of the replicator, with organisms as its vehicles.",
+      "carbonTag": "Variation, Selection & Environmental Fit",
+      "siliconTag": "Evolutionary Algorithms & Fitness Landscapes",
+      "parallel": "Genetic algorithms: populations of candidate solutions mutated, crossed, and selected against a fitness function across generations.",
+      "origin": "Charles Darwin",
+      "year": 1859,
+      "relations": [
+        {
+          "target": "adaptation",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "red-queen-effect",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "What fits its environment persists \u2014 perfection is not the criterion, fit is",
+      "confusedWith": "Survival of the strongest \u2014 strength is one kind of fit among many, and often not the deciding one",
+      "domain": "Biology & Evolutionary Science",
+      "tags": [
+        "evolution-and-ecology"
+      ]
     },
     {
       "id": "adaptation",
       "name": "Adaptation",
       "discipline": "Biology",
-      "summary": "Living things reshape themselves to their niche \u2014 behavior follows environment far more reliably than it follows intention, in animals, children, and organizations alike."
+      "summary": "Living things reshape themselves to their niche \u2014 behavior follows environment far more reliably than it follows intention, in animals, children, and organizations alike.",
+      "carbonTag": "Reshaping to the Niche",
+      "siliconTag": "Online Learning & Environment-Driven Updates",
+      "parallel": "Online learning: parameters updated continuously by the environment actually encountered, not the one the designer imagined.",
+      "origin": "Charles Darwin",
+      "year": 1859,
+      "relations": [
+        {
+          "target": "red-queen-effect",
+          "type": "systemic_multiplier",
+          "weight": 0.88
+        },
+        {
+          "target": "exaptation",
+          "type": "algorithmic_twin",
+          "weight": 0.78
+        }
+      ],
+      "anchor": "Behavior follows environment more reliably than intention",
+      "confusedWith": "Natural selection \u2014 selection sorts the population; adaptation is the reshaping itself, within and across lifetimes",
+      "domain": "Biology & Evolutionary Science",
+      "tags": [
+        "evolution-and-ecology"
+      ]
     },
     {
       "id": "ecosystems",
       "name": "Ecosystems",
       "discipline": "Biology",
-      "summary": "Nothing exists alone: outcomes emerge from webs of relationship, not isolated parts \u2014 pull one thread and the whole system moves."
+      "summary": "Nothing exists alone: outcomes emerge from webs of relationship, not isolated parts \u2014 pull one thread and the whole system moves.",
+      "carbonTag": "Webs of Relationship & Interdependence",
+      "siliconTag": "Coupled Networks & System Interdependence",
+      "parallel": "Coupled networks: perturb one node and the effects propagate along edges no single-component analysis would ever show.",
+      "origin": "Arthur Tansley",
+      "year": 1935,
+      "relations": [
+        {
+          "target": "diversity-as-insurance",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "feedback-loops",
+          "type": "algorithmic_twin",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Nothing exists alone \u2014 pull one thread and the whole web moves",
+      "confusedWith": "A collection of species \u2014 the ecosystem is the relationships, not the roster",
+      "domain": "Biology & Evolutionary Science",
+      "tags": [
+        "evolution-and-ecology"
+      ]
     },
     {
       "id": "the-niche",
       "name": "The Niche",
       "discipline": "Biology",
-      "summary": "Every species thrives by occupying a role that isn't already taken \u2014 head-on competition with a stronger incumbent is nature's most expensive strategy; differentiation is the cheapest."
+      "summary": "Every species thrives by occupying a role that isn't already taken \u2014 head-on competition with a stronger incumbent is nature's most expensive strategy; differentiation is the cheapest.",
+      "carbonTag": "Differentiation & the Unoccupied Role",
+      "siliconTag": "Niche Partitioning & Competitive Exclusion",
+      "parallel": "Competitive exclusion in model ecosystems: two systems competing for the identical resource niche resolve to one survivor or a partition.",
+      "origin": "G. Evelyn Hutchinson",
+      "year": 1957,
+      "relations": [
+        {
+          "target": "blue-ocean-strategy",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        },
+        {
+          "target": "adaptation",
+          "type": "systemic_multiplier",
+          "weight": 0.78
+        }
+      ],
+      "anchor": "Thrive where the role is unclaimed \u2014 head-on competition is nature's most expensive strategy",
+      "confusedWith": "A market segment \u2014 a segment is a group of buyers; a niche is a role in a web of relationships",
+      "domain": "Biology & Evolutionary Science",
+      "tags": [
+        "evolution-and-ecology"
+      ]
     },
     {
       "id": "carrying-capacity",
       "name": "Carrying Capacity",
       "discipline": "Biology",
-      "summary": "Every environment caps the growth it can support \u2014 populations, projects, and schedules that overshoot don't plateau, they crash."
+      "summary": "Every environment caps the growth it can support \u2014 populations, projects, and schedules that overshoot don't plateau, they crash.",
+      "carbonTag": "Environmental Limits & Overshoot",
+      "siliconTag": "Capacity Constraints & Logistic Saturation",
+      "parallel": "Logistic saturation: growth that ignores its ceiling doesn't plateau at capacity \u2014 it overshoots and corrects violently.",
+      "origin": "Pierre Fran\u00e7ois Verhulst",
+      "year": 1838,
+      "relations": [
+        {
+          "target": "tragedy-of-the-commons",
+          "type": "systemic_multiplier",
+          "weight": 0.88
+        },
+        {
+          "target": "law-of-diminishing-returns",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Every environment caps the growth it can support",
+      "confusedWith": "A plateau \u2014 capacity is not where growth levels off politely; overshoot is the default and the crash is the correction",
+      "domain": "Biology & Evolutionary Science",
+      "tags": [
+        "evolution-and-ecology"
+      ]
     },
     {
       "id": "red-queen-effect",
       "name": "Red Queen Effect",
       "discipline": "Biology",
-      "summary": "In a coevolving system you must keep adapting just to hold your place, because everything around you is adapting too \u2014 standing still is a decision to fall behind."
+      "summary": "In a coevolving system you must keep adapting just to hold your place, because everything around you is adapting too \u2014 standing still is a decision to fall behind.",
+      "carbonTag": "Coevolution & Running to Stand Still",
+      "siliconTag": "Adversarial Coevolution & Moving Targets",
+      "parallel": "Adversarial coevolution \u2014 GANs, red teams: each side's improvement redefines the other's minimum viable performance.",
+      "origin": "Leigh Van Valen",
+      "year": 1973,
+      "relations": [
+        {
+          "target": "natural-selection",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "adaptation",
+          "type": "algorithmic_twin",
+          "weight": 0.82
+        }
+      ],
+      "anchor": "It takes all the running you can do to stay in the same place",
+      "confusedWith": "An arms race between two parties \u2014 the Red Queen runs against the whole adapting environment, not one rival",
+      "domain": "Biology & Evolutionary Science",
+      "tags": [
+        "evolution-and-ecology"
+      ]
     },
     {
       "id": "diversity-as-insurance",
       "name": "Diversity as Insurance",
       "discipline": "Biology",
-      "summary": "Monocultures are efficient and fragile; diverse systems survive shocks that wipe out uniform ones \u2014 variation is the premium you pay for resilience."
+      "summary": "Monocultures are efficient and fragile; diverse systems survive shocks that wipe out uniform ones \u2014 variation is the premium you pay for resilience.",
+      "carbonTag": "Variation as a Resilience Premium",
+      "siliconTag": "Ensemble Diversity & Portfolio Robustness",
+      "parallel": "Ensembles and portfolios: decorrelated members fail at different times, so the aggregate survives shocks that wipe out any uniform bet.",
+      "origin": "Shigeo Yachi & Michel Loreau",
+      "year": 1999,
+      "relations": [
+        {
+          "target": "redundancy",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        },
+        {
+          "target": "ecosystems",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Monocultures are efficient and fragile \u2014 variation is the premium, resilience the payout",
+      "confusedWith": "Redundancy \u2014 spare copies of the SAME thing; diversity insures with DIFFERENT things that fail differently",
+      "domain": "Biology & Evolutionary Science",
+      "tags": [
+        "evolution-and-ecology"
+      ]
     },
     {
       "id": "thucydides-trap",
@@ -4265,6 +4890,7 @@
       "siliconTag": "Two-Agent Escalation Dynamics & Arms-Race Instability",
       "parallel": "Competitive multi-agent systems and arms-race dynamics: when one agent's growth reads as threat, both optimize for dominance and the equilibrium collapses toward conflict neither wanted",
       "origin": "Thucydides / Graham Allison",
+      "year": 2017,
       "relations": [
         {
           "target": "power-transition-theory",
@@ -4282,9 +4908,12 @@
           "weight": 0.8
         }
       ],
-      "year": 2017,
       "anchor": "It was the rise of Athens, and the fear that this inspired in Sparta, that made war inevitable",
-      "confusedWith": "Power Transition Theory \u2014 the Trap is the fear mechanism, felt by statesmen; Power Transition Theory is the structural claim underneath it, about what happens as capabilities draw level."
+      "confusedWith": "Power Transition Theory \u2014 the Trap is the fear mechanism, felt by statesmen; Power Transition Theory is the structural claim underneath it, about what happens as capabilities draw level.",
+      "domain": "International Relations & Geopolitics",
+      "tags": [
+        "geopolitics"
+      ]
     },
     {
       "id": "power-transition-theory",
@@ -4295,6 +4924,7 @@
       "siliconTag": "Capability-Parity Thresholds & Hierarchy Instability",
       "parallel": "Threshold dynamics in competitive systems: instability peaks not at maximum inequality but near parity, when the challenger can first contest the hierarchy",
       "origin": "A. F. K. Organski",
+      "year": 1958,
       "relations": [
         {
           "target": "thucydides-trap",
@@ -4307,9 +4937,12 @@
           "weight": 0.82
         }
       ],
-      "year": 1958,
       "anchor": "Danger peaks at parity, not at weakness",
-      "confusedWith": "Thucydides Trap \u2014 the theory is the structure, capabilities converging on a chart; the Trap is the psychology, fear doing the rest in the room."
+      "confusedWith": "Thucydides Trap \u2014 the theory is the structure, capabilities converging on a chart; the Trap is the psychology, fear doing the rest in the room.",
+      "domain": "International Relations & Geopolitics",
+      "tags": [
+        "geopolitics"
+      ]
     },
     {
       "id": "offensive-realism",
@@ -4320,6 +4953,7 @@
       "siliconTag": "Worst-Case Intent Assumptions & Relative-Power Maximization",
       "parallel": "Adversarial planning under unobservable intent: when another agent's goals cannot be verified, robust strategy assumes the worst case and maximizes relative position",
       "origin": "John Mearsheimer",
+      "year": 2001,
       "relations": [
         {
           "target": "offshore-balancing",
@@ -4337,21 +4971,70 @@
           "weight": 0.78
         }
       ],
-      "year": 2001,
       "anchor": "No state can ever be certain of another's intentions",
-      "confusedWith": "Offshore Balancing \u2014 offensive realism is the diagnosis: powers must maximize power because intentions are unknowable. Offshore balancing is one prescription written from it: dominate your own region, then restrain yourself elsewhere."
+      "confusedWith": "Offshore Balancing \u2014 offensive realism is the diagnosis: powers must maximize power because intentions are unknowable. Offshore balancing is one prescription written from it: dominate your own region, then restrain yourself elsewhere.",
+      "domain": "International Relations & Geopolitics",
+      "tags": [
+        "geopolitics"
+      ]
     },
     {
       "id": "balance-of-power",
       "name": "Balance of Power",
       "discipline": "Geopolitics",
-      "summary": "States ally and arm so that no single power can dominate the rest \u2014 the ordering principle Morgenthau described, visible in NATO against the Soviets and the Quad watching China in the Indo-Pacific."
+      "summary": "States ally and arm so that no single power can dominate the rest \u2014 the ordering principle Morgenthau described, visible in NATO against the Soviets and the Quad watching China in the Indo-Pacific.",
+      "carbonTag": "Counterweight Politics & Alliance Formation",
+      "siliconTag": "Multi-Agent Equilibrium & Coalition Dynamics",
+      "parallel": "Multi-agent systems self-organize into coalitions against any agent approaching dominance \u2014 balancing is the default attractor.",
+      "origin": "Hans Morgenthau",
+      "year": 1948,
+      "relations": [
+        {
+          "target": "security-dilemma",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        },
+        {
+          "target": "hegemonic-stability-theory",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "No single power may dominate \u2014 the system itself enforces the counterweight",
+      "confusedWith": "Peace through goodwill \u2014 balance of power is peace through arithmetic, maintained by arming and allying, not by trust",
+      "domain": "International Relations & Geopolitics",
+      "tags": [
+        "geopolitics"
+      ]
     },
     {
       "id": "security-dilemma",
       "name": "Security Dilemma",
       "discipline": "Geopolitics",
-      "summary": "One state's defense is another's threat: Herz and Jervis showed how purely defensive moves \u2014 a border road, a missile shield \u2014 read as preparation for attack, feeding the arms race neither side wanted; India and China on their border live it."
+      "summary": "One state's defense is another's threat: Herz and Jervis showed how purely defensive moves \u2014 a border road, a missile shield \u2014 read as preparation for attack, feeding the arms race neither side wanted; India and China on their border live it.",
+      "carbonTag": "Defensive Moves Read as Threats",
+      "siliconTag": "Adversarial Misperception & Escalation Dynamics",
+      "parallel": "Escalation dynamics between defensive systems: each side's protective measure registers as the other's attack signal, and the loop arms itself.",
+      "origin": "John H. Herz & Robert Jervis",
+      "year": 1950,
+      "relations": [
+        {
+          "target": "balance-of-power",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        },
+        {
+          "target": "thucydides-trap",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "One state's shield is another's sword \u2014 the tragedy is that both can be sincere",
+      "confusedWith": "Aggression \u2014 the dilemma's horror is escalation with no aggressor, only defenders misreading each other",
+      "domain": "International Relations & Geopolitics",
+      "tags": [
+        "geopolitics"
+      ]
     },
     {
       "id": "prisoners-dilemma",
@@ -4362,6 +5045,7 @@
       "siliconTag": "Multi-Agent Defection Equilibrium & Local-Optimum Capture",
       "parallel": "Agents sharing an environment, each optimizing a private reward, converge on mutual defection \u2014 the multi-agent form of reward hacking; iterated play with retaliation (tit-for-tat) is how cooperation is recovered.",
       "origin": "Merrill Flood, Melvin Dresher & Albert Tucker",
+      "year": 1950,
       "relations": [
         {
           "target": "nash-equilibrium",
@@ -4374,9 +5058,12 @@
           "weight": 0.9
         }
       ],
-      "year": 1950,
       "anchor": "Tucker \u2014 Defection",
-      "confusedWith": "Tragedy of the Commons \u2014 the Dilemma is the two-player kernel; the Commons is the same logic at population scale over a shared resource."
+      "confusedWith": "Tragedy of the Commons \u2014 the Dilemma is the two-player kernel; the Commons is the same logic at population scale over a shared resource.",
+      "domain": "Game Theory & Strategic Decision Sciences",
+      "tags": [
+        "formal-game-theory"
+      ]
     },
     {
       "id": "democratic-peace-theory",
@@ -4387,6 +5074,7 @@
       "siliconTag": "Norm-Constrained Interaction & Institutional Coupling",
       "parallel": "Protocol design between autonomous systems: agents sharing norms, transparency, and working dispute procedures sustain cooperation that raw incentives alone would break",
       "origin": "Immanuel Kant / Michael W. Doyle",
+      "year": 1795,
       "relations": [
         {
           "target": "offensive-realism",
@@ -4399,9 +5087,12 @@
           "weight": 0.72
         }
       ],
-      "year": 1795,
       "anchor": "Democracies quarrel with each other \u2014 and settle it without war",
-      "confusedWith": "Hegemonic Stability Theory \u2014 both claim the long peace since 1945. One credits the hegemon's umbrella; the other, the democracies' shared institutions. They predict different futures on the day the umbrella folds."
+      "confusedWith": "Hegemonic Stability Theory \u2014 both claim the long peace since 1945. One credits the hegemon's umbrella; the other, the democracies' shared institutions. They predict different futures on the day the umbrella folds.",
+      "domain": "International Relations & Geopolitics",
+      "tags": [
+        "geopolitics"
+      ]
     },
     {
       "id": "offshore-balancing",
@@ -4412,6 +5103,7 @@
       "siliconTag": "Load Balancing & Delegated Regional Control",
       "parallel": "Load balancing across distributed systems: hold capacity in reserve, let regional nodes carry the everyday load, and surge only when a node is failing",
       "origin": "Christopher Layne / John Mearsheimer & Stephen Walt",
+      "year": 1997,
       "relations": [
         {
           "target": "offensive-realism",
@@ -4424,9 +5116,12 @@
           "weight": 0.75
         }
       ],
-      "year": 1997,
       "anchor": "Over the horizon, on call, not on patrol",
-      "confusedWith": "Hegemonic Stability Theory \u2014 the hegemon keeps order by showing up everywhere and paying for everything; the offshore balancer keeps it by deliberately doing neither."
+      "confusedWith": "Hegemonic Stability Theory \u2014 the hegemon keeps order by showing up everywhere and paying for everything; the offshore balancer keeps it by deliberately doing neither.",
+      "domain": "International Relations & Geopolitics",
+      "tags": [
+        "geopolitics"
+      ]
     },
     {
       "id": "dependency-theory",
@@ -4437,6 +5132,7 @@
       "siliconTag": "Asymmetric Value Flows in Networked Economies",
       "parallel": "Platform dependency in software ecosystems: the periphery builds on the core's rails, exports raw value, and imports the finished product \u2014 the terms of the platform, not the effort of the builder, set the ceiling",
       "origin": "Ra\u00fal Prebisch / Andre Gunder Frank",
+      "year": 1966,
       "relations": [
         {
           "target": "hegemonic-stability-theory",
@@ -4444,9 +5140,12 @@
           "weight": 0.8
         }
       ],
-      "year": 1966,
       "anchor": "Underdevelopment is made, not born",
-      "confusedWith": "Hegemonic Stability Theory \u2014 the same world order read with the opposite moral: one sees a public good being underwritten, the other a pump arranged to move wealth from periphery to core."
+      "confusedWith": "Hegemonic Stability Theory \u2014 the same world order read with the opposite moral: one sees a public good being underwritten, the other a pump arranged to move wealth from periphery to core.",
+      "domain": "International Relations & Geopolitics",
+      "tags": [
+        "geopolitics"
+      ]
     },
     {
       "id": "hegemonic-stability-theory",
@@ -4457,6 +5156,7 @@
       "siliconTag": "Single-Steward Infrastructure & Commons Maintenance",
       "parallel": "Platform stewardship: an open ecosystem stays open while one actor pays for the commons \u2014 standards, security, settlement. Withdraw the steward and fragmentation follows",
       "origin": "Charles Kindleberger / Robert Gilpin",
+      "year": 1973,
       "relations": [
         {
           "target": "power-transition-theory",
@@ -4474,9 +5174,12 @@
           "weight": 0.8
         }
       ],
-      "year": 1973,
       "anchor": "Stability is supplied \u2014 and the supplier can tire",
-      "confusedWith": "Power Transition Theory \u2014 stability theory explains the calm while one underwriter pays for the order; transition theory explains the storm when a second power draws level with it."
+      "confusedWith": "Power Transition Theory \u2014 stability theory explains the calm while one underwriter pays for the order; transition theory explains the storm when a second power draws level with it.",
+      "domain": "International Relations & Geopolitics",
+      "tags": [
+        "geopolitics"
+      ]
     },
     {
       "id": "systems-thinking",
@@ -4487,6 +5190,7 @@
       "siliconTag": "End-to-End Multimodal Optimization & Graph Architectures",
       "parallel": "End-to-end differentiable graph networks capturing complex feedback dynamics across subsystems",
       "origin": "Ludwig von Bertalanffy",
+      "year": 1968,
       "relations": [
         {
           "target": "ashbys-law-of-requisite-variety",
@@ -4494,43 +5198,185 @@
           "weight": 0.93
         }
       ],
-      "year": 1968
+      "domain": "Systems Dynamics",
+      "tags": [
+        "systems-toolkit",
+        "core"
+      ]
     },
     {
       "id": "iceberg-model",
       "name": "Iceberg Model",
       "discipline": "Systems Thinking",
-      "summary": "The event is only the tip: beneath it lie patterns of behavior, beneath those the structures producing them, and at the bottom the mental models holding the structure in place \u2014 real change works at the deepest level you can reach."
+      "summary": "The event is only the tip: beneath it lie patterns of behavior, beneath those the structures producing them, and at the bottom the mental models holding the structure in place \u2014 real change works at the deepest level you can reach.",
+      "carbonTag": "Events, Patterns, Structures, Mental Models",
+      "siliconTag": "Layered Causal Depth & Root-Cause Hierarchies",
+      "parallel": "Debugging at depth: the error message is the event; the architecture and the assumptions beneath it are where the fix actually lives.",
+      "origin": "Peter Senge & the systems-thinking tradition",
+      "year": 1990,
+      "relations": [
+        {
+          "target": "leverage-points",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "systems-thinking",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "The event is the tip \u2014 real change works at the deepest level you can reach",
+      "confusedWith": "Root-cause analysis of a single event \u2014 the iceberg descends through patterns and structures to the mental models holding them all in place",
+      "domain": "Systems & Operations",
+      "tags": [
+        "systems-toolkit"
+      ]
     },
     {
       "id": "causal-loop-diagrams",
       "name": "Causal Loop Diagrams",
       "discipline": "Systems Thinking",
-      "summary": "Forrester's way of drawing a system: variables joined by arrows marked with their polarity, so the reinforcing and balancing loops driving behavior can be read straight off the structure instead of guessed at from events."
+      "summary": "Forrester's way of drawing a system: variables joined by arrows marked with their polarity, so the reinforcing and balancing loops driving behavior can be read straight off the structure instead of guessed at from events.",
+      "carbonTag": "Drawing the Loops That Drive Behavior",
+      "siliconTag": "Causal Graphs & Signed Feedback Networks",
+      "parallel": "Causal graphs: variables as nodes, signed arrows as influences \u2014 the loop structure, once drawn, predicts behavior the event stream hides.",
+      "origin": "Jay W. Forrester",
+      "year": 1961,
+      "relations": [
+        {
+          "target": "feedback-loops",
+          "type": "algorithmic_twin",
+          "weight": 0.92
+        },
+        {
+          "target": "systems-archetypes",
+          "type": "systemic_multiplier",
+          "weight": 0.82
+        }
+      ],
+      "anchor": "Forrester's drawing \u2014 polarity on every arrow, so the loops can be read off the structure",
+      "confusedWith": "A flowchart \u2014 flowcharts show sequence; loop diagrams show circular causation, where the end feeds the beginning",
+      "domain": "Systems & Operations",
+      "tags": [
+        "systems-toolkit"
+      ]
     },
     {
       "id": "stocks-and-flows",
       "name": "Stocks & Flows",
       "discipline": "Systems Thinking",
-      "summary": "Meadows' bathtub: stocks are the accumulations \u2014 cash, trust, inventory, skill \u2014 and flows are the rates that fill or drain them; because a stock can only change as fast as its flows allow, systems carry inertia and surprise anyone watching the surface alone."
+      "summary": "Meadows' bathtub: stocks are the accumulations \u2014 cash, trust, inventory, skill \u2014 and flows are the rates that fill or drain them; because a stock can only change as fast as its flows allow, systems carry inertia and surprise anyone watching the surface alone.",
+      "carbonTag": "Accumulations & the Rates That Move Them",
+      "siliconTag": "State Variables & Rate Equations",
+      "parallel": "State and its derivatives: a stock changes only as fast as its flows allow, which is why systems surprise anyone watching flows alone.",
+      "origin": "Jay W. Forrester / Donella Meadows",
+      "year": 1961,
+      "relations": [
+        {
+          "target": "feedback-loops",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        },
+        {
+          "target": "delays-and-unintended-consequences",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Meadows' bathtub \u2014 the level is the stock, the taps and drain are the flows",
+      "confusedWith": "Flow-watching \u2014 judging a system by its rates while its accumulations quietly decide its future",
+      "domain": "Systems Dynamics",
+      "tags": [
+        "systems-toolkit"
+      ]
     },
     {
       "id": "delays-and-unintended-consequences",
       "name": "Delays & Unintended Consequences",
       "discipline": "Systems Thinking",
-      "summary": "Between an action and its effect sits a gap, and in that gap cause hides from effect: corrections overshoot, policies oscillate, and well-aimed interventions land somewhere nobody intended \u2014 the longer the delay, the worse the steering."
+      "summary": "Between an action and its effect sits a gap, and in that gap cause hides from effect: corrections overshoot, policies oscillate, and well-aimed interventions land somewhere nobody intended \u2014 the longer the delay, the worse the steering.",
+      "carbonTag": "The Gap Where Cause Hides from Effect",
+      "siliconTag": "Latency, Overshoot & Policy Resistance",
+      "parallel": "Control with latency: delayed feedback makes controllers overshoot and oscillate \u2014 the longer the lag, the worse the steering.",
+      "origin": "Robert K. Merton",
+      "year": 1936,
+      "relations": [
+        {
+          "target": "feedback-loops",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "second-order-thinking",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "Between action and effect sits a gap \u2014 and in the gap, steering fails",
+      "confusedWith": "Side effects \u2014 a side effect is merely unlisted; an unintended consequence is produced by the intervention's own logic, on a delay",
+      "domain": "Systems & Operations",
+      "tags": [
+        "systems-toolkit"
+      ]
     },
     {
       "id": "systems-archetypes",
       "name": "Systems Archetypes",
       "discipline": "Systems Thinking",
-      "summary": "Senge's recurring cast: a handful of structures \u2014 fixes that fail, burdens shifted, commons tragically shared \u2014 generate the same behavior wherever they appear, in companies, families, and nations alike; name the archetype and you can predict how the story ends."
+      "summary": "Senge's recurring cast: a handful of structures \u2014 fixes that fail, burdens shifted, commons tragically shared \u2014 generate the same behavior wherever they appear, in companies, families, and nations alike; name the archetype and you can predict how the story ends.",
+      "carbonTag": "Recurring Structures, Predictable Stories",
+      "siliconTag": "Motif Recognition in System Structure",
+      "parallel": "Motif recognition: a small library of recurring structural patterns, each with a characteristic behavior over time, identifiable from structure alone.",
+      "origin": "Peter Senge",
+      "year": 1990,
+      "relations": [
+        {
+          "target": "tragedy-of-the-commons",
+          "type": "algorithmic_twin",
+          "weight": 0.8
+        },
+        {
+          "target": "leverage-points",
+          "type": "systemic_multiplier",
+          "weight": 0.82
+        }
+      ],
+      "anchor": "Name the archetype and you can predict how the story ends",
+      "confusedWith": "Templates for blame \u2014 an archetype describes a structure anyone would be trapped by, not a villain anyone chose to be",
+      "domain": "Systems & Operations",
+      "tags": [
+        "systems-toolkit"
+      ]
     },
     {
       "id": "leverage-points",
       "name": "Leverage Points",
       "discipline": "Systems Thinking",
-      "summary": "Meadows' hierarchy of intervention: most effort is spent on the weakest places \u2014 parameters and numbers \u2014 while the strongest, a system's goals and the paradigm it runs on, go untouched; a small push at the right depth moves what force at the surface cannot."
+      "summary": "Meadows' hierarchy of intervention: most effort is spent on the weakest places \u2014 parameters and numbers \u2014 while the strongest, a system's goals and the paradigm it runs on, go untouched; a small push at the right depth moves what force at the surface cannot.",
+      "carbonTag": "Meadows' Hierarchy of Intervention",
+      "siliconTag": "Intervention Depth & Paradigm-Level Control",
+      "parallel": "Hyperparameters versus architecture versus objective: the deeper the level you intervene at, the more of the system's behavior moves with one push.",
+      "origin": "Donella H. Meadows",
+      "year": 1999,
+      "relations": [
+        {
+          "target": "iceberg-model",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "systems-thinking",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Most effort is spent on the weakest places \u2014 parameters; the strongest are goals and paradigms",
+      "confusedWith": "Force \u2014 pushing harder at the surface; leverage is pushing once, at the depth where the system turns",
+      "domain": "Systems & Operations",
+      "tags": [
+        "systems-toolkit"
+      ]
     },
     {
       "id": "affect-heuristic",
@@ -4541,8 +5387,23 @@
       "siliconTag": "Heuristic Routing & Softmax Temperature Skew",
       "parallel": "Early-exit routing or biased prior distribution based on shallow sentiment embeddings",
       "origin": "Paul Slovic et al.",
-      "relations": [],
-      "year": 2000
+      "year": 2000,
+      "relations": [
+        {
+          "target": "system-1-system-2",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "availability-heuristic",
+          "type": "algorithmic_twin",
+          "weight": 0.8
+        }
+      ],
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "bias"
+      ]
     },
     {
       "id": "agency-costs",
@@ -4553,6 +5414,7 @@
       "siliconTag": "Multi-Agent Coordination Drift & Objective Function Divergence",
       "parallel": "Alignment drift between supervisory orchestrator agents and autonomous sub-agents executing subtasks",
       "origin": "Michael Jensen & William Meckling",
+      "year": 1976,
       "relations": [
         {
           "target": "tragedy-of-the-commons",
@@ -4560,7 +5422,10 @@
           "weight": 0.82
         }
       ],
-      "year": 1976
+      "domain": "Economics & Governance",
+      "tags": [
+        "markets"
+      ]
     },
     {
       "id": "always-trying-to-find-the-why",
@@ -4571,6 +5436,7 @@
       "siliconTag": "Overfitting & Spurious Feature Correlation",
       "parallel": "High-capacity deep neural networks fitting Gaussian noise and learning non-generalizable shortcut features",
       "origin": "Daniel Kahneman / Nassim Nicholas Taleb",
+      "year": 2007,
       "relations": [
         {
           "target": "wysiati",
@@ -4583,17 +5449,21 @@
           "weight": 0.87
         }
       ],
-      "year": 2007
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "ashbys-law-of-requisite-variety",
       "name": "Ashby's Law of Requisite Variety",
-      "discipline": "Systems",
+      "discipline": "Systems Thinking",
       "summary": "A control system can only remain stable if its internal state variety matches or exceeds the disturbance variety of its environment.",
       "carbonTag": "Adaptive Control & Requisite Complexity",
       "siliconTag": "Parameter Capacity Bounds & Model Expressivity",
       "parallel": "Model underparameterization leading to expressivity bottlenecks when modeling complex multimodal distributions",
       "origin": "W. Ross Ashby / An Introduction to Cybernetics",
+      "year": 1956,
       "relations": [
         {
           "target": "le-chateliers-principle",
@@ -4601,17 +5471,21 @@
           "weight": 0.88
         }
       ],
-      "year": 1956
+      "domain": "Systems & Cybernetics",
+      "tags": [
+        "systems"
+      ]
     },
     {
       "id": "autocatalysis",
       "name": "Autocatalysis",
-      "discipline": "Systems",
+      "discipline": "Systems Thinking",
       "summary": "A chemical or systemic process in which the reaction product itself acts as the catalyst for accelerating further production.",
       "carbonTag": "Positive Feedback Acceleration & Self-Reinforcing Growth",
       "siliconTag": "Self-Supervised Bootstrapping & Synthetic Data Feedback Loops",
       "parallel": "Models generating high-quality synthetic data to train next-generation models; recursive self-improvement loops",
       "origin": "Wilhelm Ostwald",
+      "year": 1890,
       "relations": [
         {
           "target": "compounding",
@@ -4619,7 +5493,10 @@
           "weight": 0.94
         }
       ],
-      "year": 1890
+      "domain": "Chemistry & Complex Systems",
+      "tags": [
+        "systems"
+      ]
     },
     {
       "id": "creative-destruction",
@@ -4630,6 +5507,7 @@
       "siliconTag": "Dynamic Network Pruning & Architecture Search (NAS)",
       "parallel": "Iterative weight pruning and neural architecture mutation discarding underperforming subnets to optimize compute efficiency",
       "origin": "Joseph Schumpeter / Capitalism, Socialism and Democracy",
+      "year": 1942,
       "relations": [
         {
           "target": "scale-vs-specialization",
@@ -4637,17 +5515,21 @@
           "weight": 0.86
         }
       ],
-      "year": 1942
+      "domain": "Economics & Innovation",
+      "tags": [
+        "markets"
+      ]
     },
     {
       "id": "le-chateliers-principle",
       "name": "Le Chatelier's Principle",
-      "discipline": "Systems",
+      "discipline": "Systems Thinking",
       "summary": "When an equilibrium system experiences an external disturbance, it naturally adjusts its state to counteract the imposed change.",
       "carbonTag": "Dynamic Equilibrium & Homeostatic Buffering",
       "siliconTag": "Negative Feedback Loops, Layer Normalization & Gradient Clipping",
       "parallel": "Adaptive normalization layers (RMSNorm, LayerNorm) and gradient clipping stabilizing backpropagation against exploding updates",
       "origin": "Henri Louis Le Chatelier",
+      "year": 1884,
       "relations": [
         {
           "target": "ashbys-law-of-requisite-variety",
@@ -4655,7 +5537,10 @@
           "weight": 0.88
         }
       ],
-      "year": 1884
+      "domain": "Physics & Physical Chemistry",
+      "tags": [
+        "systems"
+      ]
     },
     {
       "id": "pre-mortem",
@@ -4666,6 +5551,7 @@
       "siliconTag": "Adversarial Stress Testing & Red Teaming",
       "parallel": "Pre-deployment red teaming and automated edge-case fuzzing to identify jailbreaks and catastrophic failure pathways",
       "origin": "Gary Klein / Sources of Power",
+      "year": 1998,
       "relations": [
         {
           "target": "inversion",
@@ -4673,17 +5559,21 @@
           "weight": 0.95
         }
       ],
-      "year": 1998
+      "domain": "Strategic Management & Cognitive Sciences",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "redundancy",
       "name": "Redundancy",
-      "discipline": "Systems",
+      "discipline": "Systems Thinking",
       "summary": "Incorporating duplicative functional elements within a critical system to ensure continuous operation despite component failure.",
       "carbonTag": "Biological Duplication & Fault Mitigation",
       "siliconTag": "Fault Tolerance & Distributed Node Replication",
       "parallel": "Triple modular redundancy, multi-datacenter model checkpoint replication, and consensus voting architectures",
       "origin": "John von Neumann / Probabilistic Logics",
+      "year": 1956,
       "relations": [
         {
           "target": "margin-of-safety",
@@ -4691,17 +5581,21 @@
           "weight": 0.93
         }
       ],
-      "year": 1956
+      "domain": "Systems & Operations",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "regression-to-the-mean",
       "name": "Regression to the Mean",
-      "discipline": "Mathematics",
+      "discipline": "Probability & Statistics",
       "summary": "Extreme deviations from an average baseline are statistically likely to be followed by measurements closer to the true mean.",
       "carbonTag": "Pattern Misattribution & Extrapolation Bias",
       "siliconTag": "Statistical Drift & Regularization Shrinkage",
       "parallel": "Weight decay (L2 regularization) shrinking outlier weights back toward baseline priors to prevent overfitting",
       "origin": "Sir Francis Galton",
+      "year": 1886,
       "relations": [
         {
           "target": "always-trying-to-find-the-why",
@@ -4714,9 +5608,12 @@
           "weight": 0.85
         }
       ],
-      "year": 1886,
       "anchor": "Galton \u2014 the Normal curve: an extreme reading is measured in standard deviations (z-scores) from the mean",
-      "confusedWith": "A genuine change in skill, health, or conditions"
+      "confusedWith": "A genuine change in skill, health, or conditions",
+      "domain": "Statistics & Probability",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "remembering-self",
@@ -4727,8 +5624,23 @@
       "siliconTag": "Keyframe Attention & Loss Weighting",
       "parallel": "Selective token attention and KV-cache compression prioritizing high-entropy keyframes over uniform sequence tokens",
       "origin": "Daniel Kahneman",
-      "relations": [],
-      "year": 1993
+      "year": 1993,
+      "relations": [
+        {
+          "target": "narrative-fallacy",
+          "type": "systemic_multiplier",
+          "weight": 0.82
+        },
+        {
+          "target": "hindsight-bias",
+          "type": "algorithmic_twin",
+          "weight": 0.78
+        }
+      ],
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "mind"
+      ]
     },
     {
       "id": "scale-vs-specialization",
@@ -4739,6 +5651,7 @@
       "siliconTag": "Mixture of Experts (MoE) vs. Dense Architectures",
       "parallel": "Dynamic routing across specialized expert sub-networks vs. uniform scaling of monolithic dense parameter weights",
       "origin": "Adam Smith / The Wealth of Nations",
+      "year": 1776,
       "relations": [
         {
           "target": "creative-destruction",
@@ -4746,7 +5659,10 @@
           "weight": 0.86
         }
       ],
-      "year": 1776
+      "domain": "Economics, Business & Systems",
+      "tags": [
+        "markets"
+      ]
     },
     {
       "id": "status-quo-bias",
@@ -4757,6 +5673,7 @@
       "siliconTag": "Optimization Stagnation & Local Basins",
       "parallel": "Gradient descent settling into suboptimal local minima due to insufficient exploration noise or low learning rates",
       "origin": "William Samuelson & Richard Zeckhauser",
+      "year": 1988,
       "relations": [
         {
           "target": "inversion",
@@ -4764,7 +5681,11 @@
           "weight": 0.84
         }
       ],
-      "year": 1988
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "core",
+        "bias"
+      ]
     },
     {
       "id": "time-value-of-money",
@@ -4775,6 +5696,7 @@
       "siliconTag": "Discount Factors (Gamma) & TD-Learning Decay",
       "parallel": "Temporal discounting parameter (gamma) in Bellman equations prioritizing immediate rewards over delayed feedback",
       "origin": "Irving Fisher / The Theory of Interest",
+      "year": 1930,
       "relations": [
         {
           "target": "compounding",
@@ -4787,7 +5709,10 @@
           "weight": 0.92
         }
       ],
-      "year": 1930
+      "domain": "Economics & Finance",
+      "tags": [
+        "markets"
+      ]
     },
     {
       "id": "tragedy-of-the-commons",
@@ -4798,6 +5723,7 @@
       "siliconTag": "Shared Resource Contention & Token Bandwidth Throttling",
       "parallel": "Shared GPU cluster starvation, memory bandwidth bottlenecking, and noisy neighbor interference in multi-tenant inference",
       "origin": "Garrett Hardin",
+      "year": 1968,
       "relations": [
         {
           "target": "agency-costs",
@@ -4805,7 +5731,13 @@
           "weight": 0.82
         }
       ],
-      "year": 1968
+      "domain": "Economics & Game Theory",
+      "tags": [
+        "game-theory"
+      ],
+      "alsoIn": [
+        "Systems Thinking"
+      ]
     },
     {
       "id": "wysiati",
@@ -4816,6 +5748,7 @@
       "siliconTag": "Context Window Truncation & Unretrieved Knowledge Blindspots",
       "parallel": "Retrieval-Augmented Generation (RAG) failures where LLM generates hallucinated answers based only on incomplete retrieved snippets",
       "origin": "Daniel Kahneman / Thinking, Fast and Slow",
+      "year": 2011,
       "relations": [
         {
           "target": "always-trying-to-find-the-why",
@@ -4823,7 +5756,11 @@
           "weight": 0.91
         }
       ],
-      "year": 2011
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "core",
+        "bias"
+      ]
     },
     {
       "id": "hicks-law",
@@ -4834,6 +5771,7 @@
       "siliconTag": "Search Branching Factor & Beam Width Latency",
       "parallel": "Inference latency scaling with vocabulary size and token candidate branching in beam search",
       "origin": "William Edmund Hick & Ray Hyman",
+      "year": 1952,
       "relations": [
         {
           "target": "millers-law",
@@ -4841,7 +5779,11 @@
           "weight": 0.88
         }
       ],
-      "year": 1952
+      "domain": "Cognitive Science & HCI",
+      "tags": [
+        "design-laws",
+        "core"
+      ]
     },
     {
       "id": "fittss-law",
@@ -4852,6 +5794,7 @@
       "siliconTag": "Memory Access Latency & Cache Locality / Addressing",
       "parallel": "Cache retrieval proximity and GPU memory locality optimization (SRAM vs. HBM)",
       "origin": "Paul Fitts",
+      "year": 1954,
       "relations": [
         {
           "target": "hicks-law",
@@ -4859,7 +5802,10 @@
           "weight": 0.82
         }
       ],
-      "year": 1954
+      "domain": "Ergonomics & Human Factors",
+      "tags": [
+        "design-laws"
+      ]
     },
     {
       "id": "jakobs-law",
@@ -4870,6 +5816,7 @@
       "siliconTag": "Pretrained Prior Alignment & Schema Conformity",
       "parallel": "Transfer learning and fine-tuning relying on foundational pretraining distribution priors",
       "origin": "Jakob Nielsen",
+      "year": 2000,
       "relations": [
         {
           "target": "status-quo-bias",
@@ -4877,7 +5824,10 @@
           "weight": 0.89
         }
       ],
-      "year": 2000
+      "domain": "Human-Computer Interaction",
+      "tags": [
+        "design-laws"
+      ]
     },
     {
       "id": "law-of-proximity",
@@ -4888,6 +5838,7 @@
       "siliconTag": "Spatial Attention & Local Attention Windowing",
       "parallel": "Local attention mechanisms and neighborhood aggregation in Graph Neural Networks (GNNs)",
       "origin": "Max Wertheimer",
+      "year": 1923,
       "relations": [
         {
           "target": "law-of-similarity",
@@ -4895,7 +5846,10 @@
           "weight": 0.91
         }
       ],
-      "year": 1923
+      "domain": "Gestalt Psychology",
+      "tags": [
+        "design-laws"
+      ]
     },
     {
       "id": "millers-law",
@@ -4906,6 +5860,7 @@
       "siliconTag": "Active Working Memory & Cache Context Buffer Bounds",
       "parallel": "Context window slot limits and KV-cache bottlenecking during multi-turn recurrent decoding",
       "origin": "George A. Miller",
+      "year": 1956,
       "relations": [
         {
           "target": "hicks-law",
@@ -4913,7 +5868,11 @@
           "weight": 0.88
         }
       ],
-      "year": 1956
+      "domain": "Cognitive Psychology",
+      "tags": [
+        "design-laws",
+        "core"
+      ]
     },
     {
       "id": "doherty-threshold",
@@ -4924,6 +5883,7 @@
       "siliconTag": "Real-Time Interactive Latency & Streaming TTFT",
       "parallel": "Time to First Token (TTFT) and speculatively decoded streaming outputs preserving interactive multi-turn flow",
       "origin": "Walter J. Doherty & Ahrun J. Thadhani",
+      "year": 1982,
       "relations": [
         {
           "target": "fittss-law",
@@ -4931,7 +5891,10 @@
           "weight": 0.8
         }
       ],
-      "year": 1982
+      "domain": "Computer Systems & HCI",
+      "tags": [
+        "design-laws"
+      ]
     },
     {
       "id": "von-restorff-effect",
@@ -4942,6 +5905,7 @@
       "siliconTag": "Outlier Salience & Attention Weight Spikes",
       "parallel": "High-entropy outlier attention activations and rare-token gradient spikes in transformer layers",
       "origin": "Hedwig von Restorff",
+      "year": 1933,
       "relations": [
         {
           "target": "remembering-self",
@@ -4949,7 +5913,10 @@
           "weight": 0.85
         }
       ],
-      "year": 1933
+      "domain": "Cognitive Psychology",
+      "tags": [
+        "design-laws"
+      ]
     },
     {
       "id": "serial-position-effect",
@@ -4960,6 +5927,7 @@
       "siliconTag": "Lost-in-the-Middle Phenomenon & Positional Decay",
       "parallel": "LLM context positional bias prioritizing beginning and ending tokens over middle-context information",
       "origin": "Hermann Ebbinghaus",
+      "year": 1913,
       "relations": [
         {
           "target": "remembering-self",
@@ -4967,7 +5935,10 @@
           "weight": 0.93
         }
       ],
-      "year": 1913
+      "domain": "Cognitive Psychology",
+      "tags": [
+        "design-laws"
+      ]
     },
     {
       "id": "zeigarnik-effect",
@@ -4978,6 +5949,7 @@
       "siliconTag": "Unresolved Execution Threads & Open State Stack",
       "parallel": "Open transaction logs, stateful task buffers, and unfulfilled agent sub-goal execution loops",
       "origin": "Bluma Zeigarnik",
+      "year": 1927,
       "relations": [
         {
           "target": "millers-law",
@@ -4985,7 +5957,10 @@
           "weight": 0.83
         }
       ],
-      "year": 1927
+      "domain": "Cognitive Psychology",
+      "tags": [
+        "design-laws"
+      ]
     },
     {
       "id": "law-of-pragnanz",
@@ -4996,6 +5971,7 @@
       "siliconTag": "Minimum Description Length & Inductive Bias",
       "parallel": "Inductive bias toward parsimonious representations and lowest loss energy states",
       "origin": "Kurt Koffka / Gestalt School",
+      "year": 1935,
       "relations": [
         {
           "target": "occams-razor",
@@ -5003,7 +5979,10 @@
           "weight": 0.95
         }
       ],
-      "year": 1935
+      "domain": "Gestalt Psychology",
+      "tags": [
+        "design-laws"
+      ]
     },
     {
       "id": "law-of-similarity",
@@ -5014,6 +5993,7 @@
       "siliconTag": "Feature Space Embedding Clustering & Cosine Similarity",
       "parallel": "High-dimensional vector clustering and contrastive metric learning grouping similar semantics",
       "origin": "Max Wertheimer",
+      "year": 1923,
       "relations": [
         {
           "target": "law-of-proximity",
@@ -5021,7 +6001,10 @@
           "weight": 0.91
         }
       ],
-      "year": 1923
+      "domain": "Gestalt Psychology",
+      "tags": [
+        "design-laws"
+      ]
     },
     {
       "id": "uniform-connectedness",
@@ -5032,6 +6015,7 @@
       "siliconTag": "Graph Edge Topology & Explicit Relational Pointers",
       "parallel": "Explicit edge adjacency matrices and knowledge graph relational triples",
       "origin": "Stephen Palmer & Irvin Rock",
+      "year": 1990,
       "relations": [
         {
           "target": "law-of-proximity",
@@ -5039,7 +6023,10 @@
           "weight": 0.86
         }
       ],
-      "year": 1990
+      "domain": "Gestalt Psychology",
+      "tags": [
+        "design-laws"
+      ]
     },
     {
       "id": "teslers-law",
@@ -5050,6 +6037,7 @@
       "siliconTag": "Irreducible Computational Entropy & Complexity Allocation",
       "parallel": "Trade-off between model internal parameter complexity and user prompt/prompt-engineering overhead",
       "origin": "Larry Tesler",
+      "year": 1984,
       "relations": [
         {
           "target": "ashbys-law-of-requisite-variety",
@@ -5057,17 +6045,21 @@
           "weight": 0.92
         }
       ],
-      "year": 1984
+      "domain": "Software Engineering & HCI",
+      "tags": [
+        "design-laws"
+      ]
     },
     {
       "id": "postels-law",
       "name": "Postel's Law",
-      "discipline": "Systems",
+      "discipline": "Systems Thinking",
       "summary": "Be conservative in what you send, and liberal in what you accept.",
       "carbonTag": "Robust Interoperability & Tolerant Interpretation",
       "siliconTag": "Defensive Ingestion & Strict Output Validation",
       "parallel": "Fuzzy input parsing / normalization paired with rigid schema-conforming structured output generation",
       "origin": "Jon Postel / RFC 760",
+      "year": 1980,
       "relations": [
         {
           "target": "redundancy",
@@ -5075,17 +6067,21 @@
           "weight": 0.87
         }
       ],
-      "year": 1980
+      "domain": "Network Engineering & Architecture",
+      "tags": [
+        "systems"
+      ]
     },
     {
       "id": "parkinsons-law",
       "name": "Parkinson's Law",
-      "discipline": "Systems",
+      "discipline": "Systems Thinking",
       "summary": "Work expands to fill the time, memory, or resources allocated for its completion.",
       "carbonTag": "Resource Consumption Drift & Scope Creep",
       "siliconTag": "Context Window & Memory Space Saturation",
       "parallel": "Agent prompt/token generation expanding to consume maximum available max_tokens limits",
       "origin": "C. Northcote Parkinson",
+      "year": 1955,
       "relations": [
         {
           "target": "tragedy-of-the-commons",
@@ -5093,25 +6089,44 @@
           "weight": 0.86
         }
       ],
-      "year": 1955
+      "domain": "Organizational Dynamics & Systems",
+      "tags": [
+        "systems"
+      ]
     },
     {
       "id": "pareto-principle",
       "name": "Pareto Principle",
-      "discipline": "Economics & Probability",
-      "summary": "In many systems, roughly 80% of consequences or outputs result from 20% of causes or inputs.",
+      "discipline": "Economics",
+      "summary": "In many systems, roughly 80% of consequences or outputs result from 20% of causes or inputs. Pareto's 80/20 is the famous instance of the general power law: outcomes follow a steep curve, not a bell curve, so a vital few causes drive most results \u2014 and deserve most of the attention.",
       "carbonTag": "Power-Law Distribution & Asymmetric Impact",
       "siliconTag": "Heavy-Tailed Attention & Parameter Dominance",
       "parallel": "Power-law distribution of attention weights where top parameter subnets drive majority model capability",
       "origin": "Vilfredo Pareto",
+      "year": 1896,
       "relations": [
         {
           "target": "scale-vs-specialization",
           "type": "systemic_multiplier",
           "weight": 0.89
+        },
+        {
+          "target": "long-tail",
+          "type": "dialectical_antidote",
+          "weight": 0.82
+        },
+        {
+          "target": "fat-tails",
+          "type": "algorithmic_twin",
+          "weight": 0.85
         }
       ],
-      "year": 1896
+      "anchor": "The vital few \u2014 a steep curve where a minority of causes carries the majority of results",
+      "confusedWith": "The Normal bell curve, and its near-twin the Lognormal \u2014 skewed like a power law but thinner-tailed",
+      "domain": "Economics & Probability",
+      "tags": [
+        "markets"
+      ]
     },
     {
       "id": "inductive-thinking",
@@ -5122,6 +6137,7 @@
       "siliconTag": "Statistical Machine Learning & Empirical Risk Minimization",
       "parallel": "Supervised and self-supervised training inducing latent data distribution representations from samples",
       "origin": "Francis Bacon",
+      "year": 1620,
       "relations": [
         {
           "target": "deductive-thinking",
@@ -5129,9 +6145,12 @@
           "weight": 0.96
         }
       ],
-      "year": 1620,
       "anchor": "Bacon \u2014 probabilities induced from samples: a Beta prior updated by Binomial evidence",
-      "confusedWith": "Deductive Thinking \u2014 certainty from premises, not samples"
+      "confusedWith": "Deductive Thinking \u2014 certainty from premises, not samples",
+      "domain": "Logic & Philosophy of Science",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "deductive-thinking",
@@ -5142,6 +6161,7 @@
       "siliconTag": "Deterministic Symbolic Reasoning & Rule Engines",
       "parallel": "Formal rule-based logic engines, theorem provers, and deterministic grammar decoders",
       "origin": "Aristotle",
+      "year": -350,
       "relations": [
         {
           "target": "inductive-thinking",
@@ -5149,7 +6169,10 @@
           "weight": 0.96
         }
       ],
-      "year": -350
+      "domain": "Formal Logic & Mathematics",
+      "tags": [
+        "core"
+      ]
     },
     {
       "id": "nash-equilibrium",
@@ -5160,6 +6183,7 @@
       "siliconTag": "Multi-Agent Policy Equilibrium & Fixed-Point Convergence",
       "parallel": "Multi-agent reinforcement learning converging to policies no agent can improve by deviating alone; self-play fixed points.",
       "origin": "John Nash",
+      "year": 1950,
       "relations": [
         {
           "target": "prisoners-dilemma",
@@ -5172,9 +6196,12 @@
           "weight": 0.88
         }
       ],
-      "year": 1950,
       "anchor": "Nash \u2014 Best response",
-      "confusedWith": "Dominant Strategy Equilibrium \u2014 a Nash equilibrium needs only mutual best responses; it does not require a strategy that is best against every opposing strategy."
+      "confusedWith": "Dominant Strategy Equilibrium \u2014 a Nash equilibrium needs only mutual best responses; it does not require a strategy that is best against every opposing strategy.",
+      "domain": "Game Theory & Strategic Decision Sciences",
+      "tags": [
+        "formal-game-theory"
+      ]
     },
     {
       "id": "minimax-theorem",
@@ -5185,6 +6212,7 @@
       "siliconTag": "Minimax Loss & Adversarial Training Objectives",
       "parallel": "GAN training (generator vs discriminator as a zero-sum minimax game); alpha-beta game-tree search valuing positions by their worst-case branch.",
       "origin": "John von Neumann",
+      "year": 1928,
       "relations": [
         {
           "target": "nash-equilibrium",
@@ -5192,9 +6220,13 @@
           "weight": 0.88
         }
       ],
-      "year": 1928,
       "anchor": "von Neumann \u2014 Worst case",
-      "confusedWith": "Zero-sum assumption \u2014 minimax governs only where one side's gain is exactly the other's loss; not every contest is zero-sum."
+      "confusedWith": "Zero-sum assumption \u2014 minimax governs only where one side's gain is exactly the other's loss; not every contest is zero-sum.",
+      "domain": "Game Theory & Decision Sciences",
+      "tags": [
+        "formal-game-theory",
+        "theorem"
+      ]
     },
     {
       "id": "cournot-competition",
@@ -5205,6 +6237,7 @@
       "siliconTag": "Capacity Allocation & Throughput Competition",
       "parallel": "Systems competing on committed capacity \u2014 GPU clusters, bandwidth, inventory \u2014 where each allocator's return depends on the total capacity rivals commit.",
       "origin": "Antoine Augustin Cournot",
+      "year": 1838,
       "relations": [
         {
           "target": "bertrand-competition",
@@ -5217,9 +6250,12 @@
           "weight": 0.8
         }
       ],
-      "year": 1838,
       "anchor": "Cournot \u2014 Quantity",
-      "confusedWith": "Bertrand Competition \u2014 Cournot competes on quantity, Bertrand on price."
+      "confusedWith": "Bertrand Competition \u2014 Cournot competes on quantity, Bertrand on price.",
+      "domain": "Economics & Industrial Organization",
+      "tags": [
+        "formal-game-theory"
+      ]
     },
     {
       "id": "bertrand-competition",
@@ -5230,6 +6266,7 @@
       "siliconTag": "Bid Competition & Auction Price Convergence",
       "parallel": "Dynamic-pricing agents and ad auctions \u2014 automated bidders shading toward marginal cost; the pricing agent's race to zero margin.",
       "origin": "Joseph Bertrand",
+      "year": 1883,
       "relations": [
         {
           "target": "cournot-competition",
@@ -5237,9 +6274,12 @@
           "weight": 0.86
         }
       ],
-      "year": 1883,
       "anchor": "Bertrand \u2014 Price",
-      "confusedWith": "Cournot Competition \u2014 Bertrand competes on price, Cournot on quantity."
+      "confusedWith": "Cournot Competition \u2014 Bertrand competes on price, Cournot on quantity.",
+      "domain": "Economics & Industrial Organization",
+      "tags": [
+        "formal-game-theory"
+      ]
     },
     {
       "id": "stackelberg-leadership",
@@ -5250,6 +6290,7 @@
       "siliconTag": "Hierarchical Policy & Leader\u2013Follower Optimization",
       "parallel": "Bilevel optimization \u2014 an orchestrator agent commits to a plan and sub-agents optimize within it; the leader's problem is solved knowing the follower's response function.",
       "origin": "Heinrich von Stackelberg",
+      "year": 1934,
       "relations": [
         {
           "target": "subgame-perfect-equilibrium",
@@ -5262,9 +6303,12 @@
           "weight": 0.8
         }
       ],
-      "year": 1934,
       "anchor": "Stackelberg \u2014 Leadership",
-      "confusedWith": "Plain first-mover advantage \u2014 Stackelberg requires the commitment to be credible and observed; a move the follower can ignore changes nothing."
+      "confusedWith": "Plain first-mover advantage \u2014 Stackelberg requires the commitment to be credible and observed; a move the follower can ignore changes nothing.",
+      "domain": "Game Theory & Industrial Organization",
+      "tags": [
+        "formal-game-theory"
+      ]
     },
     {
       "id": "subgame-perfect-equilibrium",
@@ -5275,6 +6319,7 @@
       "siliconTag": "Tree-Search Rollout & Bellman-Optimal Subtrees",
       "parallel": "Monte Carlo tree search and dynamic programming \u2014 a policy is only trusted if it is optimal in every subtree it can reach, the Bellman principle applied to games.",
       "origin": "Reinhard Selten",
+      "year": 1965,
       "relations": [
         {
           "target": "stackelberg-leadership",
@@ -5287,9 +6332,12 @@
           "weight": 0.85
         }
       ],
-      "year": 1965,
       "anchor": "Selten \u2014 Credibility",
-      "confusedWith": "Nash Equilibrium plain \u2014 Nash permits equilibria held up by threats no rational player would carry out; subgame perfection strikes them."
+      "confusedWith": "Nash Equilibrium plain \u2014 Nash permits equilibria held up by threats no rational player would carry out; subgame perfection strikes them.",
+      "domain": "Game Theory & Sequential Decision Sciences",
+      "tags": [
+        "formal-game-theory"
+      ]
     },
     {
       "id": "bayesian-games",
@@ -5300,6 +6348,7 @@
       "siliconTag": "POMDP Belief States & Bayesian Opponent Modelling",
       "parallel": "Partially observable planning \u2014 an agent maintains a belief distribution over hidden state and opponent type and acts on the belief, not the world.",
       "origin": "John Harsanyi",
+      "year": 1967,
       "relations": [
         {
           "target": "nash-equilibrium",
@@ -5312,9 +6361,12 @@
           "weight": 0.78
         }
       ],
-      "year": 1967,
       "anchor": "Harsanyi \u2014 Beliefs",
-      "confusedWith": "Games of imperfect information \u2014 incomplete is about unknown payoffs/types; imperfect is about unobserved moves."
+      "confusedWith": "Games of imperfect information \u2014 incomplete is about unknown payoffs/types; imperfect is about unobserved moves.",
+      "domain": "Game Theory & Information Economics",
+      "tags": [
+        "formal-game-theory"
+      ]
     },
     {
       "id": "shapley-value",
@@ -5325,6 +6377,7 @@
       "siliconTag": "SHAP Feature Attribution & Multi-Agent Credit Assignment",
       "parallel": "SHAP \u2014 the standard method for explaining a model's prediction \u2014 is the Shapley value computed over features; the same formula assigns credit among cooperating agents.",
       "origin": "Lloyd Shapley",
+      "year": 1953,
       "relations": [
         {
           "target": "nash-equilibrium",
@@ -5332,9 +6385,12 @@
           "weight": 0.82
         }
       ],
-      "year": 1953,
       "anchor": "Shapley \u2014 Contribution",
-      "confusedWith": "Equal split \u2014 Shapley pays contribution, not equality; a member who adds nothing in every order receives exactly zero."
+      "confusedWith": "Equal split \u2014 Shapley pays contribution, not equality; a member who adds nothing in every order receives exactly zero.",
+      "domain": "Cooperative Game Theory & Fair Division",
+      "tags": [
+        "formal-game-theory"
+      ]
     },
     {
       "id": "evolutionarily-stable-strategy",
@@ -5345,6 +6401,7 @@
       "siliconTag": "Replicator Dynamics & Population-Based Training",
       "parallel": "Population-based training and self-play leagues \u2014 strategies survive by resisting invasion from new variants; replicator dynamics is the update rule.",
       "origin": "John Maynard Smith & George R. Price",
+      "year": 1973,
       "relations": [
         {
           "target": "nash-equilibrium",
@@ -5352,9 +6409,12 @@
           "weight": 0.83
         }
       ],
-      "year": 1973,
       "anchor": "Maynard Smith \u2014 Invasion",
-      "confusedWith": "Nash Equilibrium plain \u2014 Nash is static mutual best response; ESS adds the population test: could a mutant spread?"
+      "confusedWith": "Nash Equilibrium plain \u2014 Nash is static mutual best response; ESS adds the population test: could a mutant spread?",
+      "domain": "Evolutionary Game Theory & Biology",
+      "tags": [
+        "formal-game-theory"
+      ]
     },
     {
       "id": "dominant-strategy",
@@ -5365,6 +6425,7 @@
       "siliconTag": "Dominated-Action Pruning & Strictly Dominant Policies",
       "parallel": "Search and planning prune strictly dominated actions before deeper analysis \u2014 the cheapest cut in any game tree or action space.",
       "origin": "von Neumann & Morgenstern",
+      "year": 1944,
       "relations": [
         {
           "target": "nash-equilibrium",
@@ -5377,9 +6438,12 @@
           "weight": 0.9
         }
       ],
-      "year": 1944,
       "anchor": "\u2014 Regardless (best regardless of the others)",
-      "confusedWith": "Nash Equilibrium \u2014 a dominant-strategy equilibrium is a Nash equilibrium, but most Nash equilibria involve no dominant strategy at all."
+      "confusedWith": "Nash Equilibrium \u2014 a dominant-strategy equilibrium is a Nash equilibrium, but most Nash equilibria involve no dominant strategy at all.",
+      "domain": "Game Theory & Strategic Decision Sciences",
+      "tags": [
+        "formal-game-theory"
+      ]
     },
     {
       "id": "bayes-theorem",
@@ -5409,13 +6473,17 @@
         }
       ],
       "anchor": "Bayes \u2014 the prior, updated: a Beta prior revised by Binomial evidence",
-      "confusedWith": "The base rate alone \u2014 Bayes combines the base rate with the evidence; quoting either one by itself is half the theorem"
+      "confusedWith": "The base rate alone \u2014 Bayes combines the base rate with the evidence; quoting either one by itself is half the theorem",
+      "domain": "Probability & Statistics",
+      "tags": [
+        "theorem"
+      ]
     },
     {
       "id": "base-rates",
       "name": "Base Rates",
       "discipline": "Probability & Statistics",
-      "summary": "Before the vivid details of this case, ask how often things like this usually happen \u2014 the base rate is the starting odds that every specific story must beat.",
+      "summary": "Before the vivid details of this case, ask how often things like this usually happen \u2014 the base rate is the starting odds that every specific story must beat. Its working form is the Outside View: set this case's inside story aside, choose the reference class \u2014 the projects, people, and attempts genuinely like this one \u2014 and ask what usually happens to them, starting the forecast there and adjusting only for what demonstrably makes this case different.",
       "carbonTag": "Reference-Class Frequency & Prior Odds",
       "siliconTag": "Class Priors & Dataset Prevalence",
       "parallel": "A diagnostic model is only as good as the prevalence in its data; ignore the prior and precision collapses.",
@@ -5431,10 +6499,19 @@
           "target": "regression-to-the-mean",
           "type": "systemic_multiplier",
           "weight": 0.8
+        },
+        {
+          "target": "overconfidence",
+          "type": "dialectical_antidote",
+          "weight": 0.85
         }
       ],
       "anchor": "The reference class \u2014 how often this usually happens, before this case's story",
-      "confusedWith": "The inside view \u2014 this case feels different; the base rate is what 'different' must outrun"
+      "confusedWith": "The inside view \u2014 this case feels different; the base rate is what 'different' must outrun",
+      "domain": "Probability & Statistics",
+      "tags": [
+        "probability"
+      ]
     },
     {
       "id": "central-limit-theorem",
@@ -5464,7 +6541,11 @@
         }
       ],
       "anchor": "De Moivre\u2013Laplace \u2014 sums and averages go Normal as the count grows",
-      "confusedWith": "The Law of Large Numbers \u2014 the CLT gives the shape of the average's error; the LLN only promises the average settles"
+      "confusedWith": "The Law of Large Numbers \u2014 the CLT gives the shape of the average's error; the LLN only promises the average settles",
+      "domain": "Probability & Statistics",
+      "tags": [
+        "theorem"
+      ]
     },
     {
       "id": "law-of-large-numbers",
@@ -5494,7 +6575,11 @@
         }
       ],
       "anchor": "Bernoulli \u2014 enough trials, and the frequency becomes the probability",
-      "confusedWith": "The Gambler's Fallacy \u2014 the law works by dilution, not correction: the coin owes you nothing"
+      "confusedWith": "The Gambler's Fallacy \u2014 the law works by dilution, not correction: the coin owes you nothing",
+      "domain": "Probability & Statistics",
+      "tags": [
+        "probability"
+      ]
     },
     {
       "id": "law-of-small-numbers",
@@ -5524,7 +6609,11 @@
         }
       ],
       "anchor": "Tversky & Kahneman \u2014 the sample is too small to carry the story told about it",
-      "confusedWith": "The Law of Large Numbers \u2014 its true twin, which it impersonates: large-number trust applied to small-number evidence"
+      "confusedWith": "The Law of Large Numbers \u2014 its true twin, which it impersonates: large-number trust applied to small-number evidence",
+      "domain": "Probability & Statistics",
+      "tags": [
+        "probability"
+      ]
     },
     {
       "id": "expected-value",
@@ -5554,7 +6643,11 @@
         }
       ],
       "anchor": "Pascal & Fermat \u2014 price the gamble by its probability-weighted average",
-      "confusedWith": "The most likely outcome \u2014 expected value can be a result that never actually occurs"
+      "confusedWith": "The most likely outcome \u2014 expected value can be a result that never actually occurs",
+      "domain": "Probability & Statistics",
+      "tags": [
+        "probability"
+      ]
     },
     {
       "id": "fat-tails",
@@ -5568,7 +6661,7 @@
       "year": 1963,
       "relations": [
         {
-          "target": "power-laws",
+          "target": "pareto-principle",
           "type": "algorithmic_twin",
           "weight": 0.9
         },
@@ -5584,7 +6677,11 @@
         }
       ],
       "anchor": "Mandelbrot \u2014 the tails carry the total; the average is the least important number",
-      "confusedWith": "The Normal distribution \u2014 thin-tailed by construction; using it where tails are fat understates risk by orders of magnitude"
+      "confusedWith": "The Normal distribution \u2014 thin-tailed by construction; using it where tails are fat understates risk by orders of magnitude",
+      "domain": "Probability & Statistics",
+      "tags": [
+        "probability"
+      ]
     },
     {
       "id": "probability-distributions",
@@ -5614,7 +6711,11 @@
         }
       ],
       "anchor": "Name the shape first: counts are Poisson, waiting time is Exponential, success-runs are Geometric \u2014 the question picks the distribution",
-      "confusedWith": "The Normal by default \u2014 most real questions are counts, waits, and proportions, and none of them are bell-shaped"
+      "confusedWith": "The Normal by default \u2014 most real questions are counts, waits, and proportions, and none of them are bell-shaped",
+      "domain": "Probability & Statistics",
+      "tags": [
+        "probability"
+      ]
     },
     {
       "id": "correlation-is-not-causation",
@@ -5644,7 +6745,11 @@
         }
       ],
       "anchor": "Pearson \u2014 r measures co-movement only; the mechanism must be shown separately",
-      "confusedWith": "Causation \u2014 and its mirror error: dismissing a real cause because 'correlation isn't causation' was said loudly"
+      "confusedWith": "Causation \u2014 and its mirror error: dismissing a real cause because 'correlation isn't causation' was said loudly",
+      "domain": "Probability & Statistics",
+      "tags": [
+        "probability"
+      ]
     },
     {
       "id": "monte-carlo-thinking",
@@ -5674,7 +6779,11 @@
         }
       ],
       "anchor": "Ulam & von Neumann \u2014 if you can't solve it, simulate it honestly, many times",
-      "confusedWith": "A single-point forecast \u2014 Monte Carlo's whole purpose is replacing one guessed future with the honest spread"
+      "confusedWith": "A single-point forecast \u2014 Monte Carlo's whole purpose is replacing one guessed future with the honest spread",
+      "domain": "Probability & Statistics",
+      "tags": [
+        "probability"
+      ]
     },
     {
       "id": "network-effects",
@@ -5704,7 +6813,14 @@
         }
       ],
       "anchor": "Metcalfe's law \u2014 network value grows with the square of connected users",
-      "confusedWith": "Virality \u2014 a viral loop recruits users; a network effect makes the product itself worth more once they arrive. A product can be viral with no network effect, and vice versa."
+      "confusedWith": "Virality \u2014 a viral loop recruits users; a network effect makes the product itself worth more once they arrive. A product can be viral with no network effect, and vice versa.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ],
+      "alsoIn": [
+        "Economics"
+      ]
     },
     {
       "id": "blue-ocean-strategy",
@@ -5729,7 +6845,11 @@
         }
       ],
       "anchor": "The strategy canvas \u2014 plot the industry's competing factors, then deliberately break the pattern",
-      "confusedWith": "A niche \u2014 a niche is a smaller slice of the same ocean; a blue ocean redraws the value curve so the old factors stop deciding the purchase."
+      "confusedWith": "A niche \u2014 a niche is a smaller slice of the same ocean; a blue ocean redraws the value curve so the old factors stop deciding the purchase.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ]
     },
     {
       "id": "porters-five-forces",
@@ -5754,7 +6874,11 @@
         }
       ],
       "anchor": "The five-force diagram around the incumbent firm",
-      "confusedWith": "A SWOT analysis \u2014 SWOT lists a firm's own strengths and weaknesses; Five Forces reads the structure of the whole industry before any single firm enters the picture."
+      "confusedWith": "A SWOT analysis \u2014 SWOT lists a firm's own strengths and weaknesses; Five Forces reads the structure of the whole industry before any single firm enters the picture.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ]
     },
     {
       "id": "stp",
@@ -5779,7 +6903,11 @@
         }
       ],
       "anchor": "Kotler's sequence \u2014 Segment, then Target, then Position, in that order",
-      "confusedWith": "Demographics alone \u2014 age and income describe a segment; they don't define one. A segment is a group that responds the same way to the same offer."
+      "confusedWith": "Demographics alone \u2014 age and income describe a segment; they don't define one. A segment is a group that responds the same way to the same offer.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ]
     },
     {
       "id": "positioning",
@@ -5809,7 +6937,11 @@
         }
       ],
       "anchor": "The ladder \u2014 each category is a ladder in the mind, and most brands hold no rung at all",
-      "confusedWith": "A tagline \u2014 the slogan is the flag; positioning is the territory it claims. A tagline without the territory is decoration."
+      "confusedWith": "A tagline \u2014 the slogan is the flag; positioning is the territory it claims. A tagline without the territory is decoration.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ]
     },
     {
       "id": "brand-equity",
@@ -5839,7 +6971,11 @@
         }
       ],
       "anchor": "Keller's Brand Resonance Pyramid \u2014 four storeys from salience (who are you?) to resonance (loyal, attached, engaged)",
-      "confusedWith": "Brand awareness \u2014 awareness is the ground floor of the pyramid, not the building. Everyone knowing your name is not the same as anyone choosing it at a premium."
+      "confusedWith": "Brand awareness \u2014 awareness is the ground floor of the pyramid, not the building. Everyone knowing your name is not the same as anyone choosing it at a premium.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ]
     },
     {
       "id": "aida",
@@ -5864,7 +7000,11 @@
         }
       ],
       "anchor": "The funnel \u2014 wide at Attention, narrow at Action, leaking at every seam",
-      "confusedWith": "A guarantee \u2014 AIDA describes the sequence a buyer passes through; it doesn't promise that exposure produces purchase. Most journeys stall between Interest and Desire."
+      "confusedWith": "A guarantee \u2014 AIDA describes the sequence a buyer passes through; it doesn't promise that exposure produces purchase. Most journeys stall between Interest and Desire.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ]
     },
     {
       "id": "ansoff-matrix",
@@ -5889,7 +7029,11 @@
         }
       ],
       "anchor": "The 2x2 \u2014 products (existing or new) against markets (existing or new)",
-      "confusedWith": "A strategy itself \u2014 the matrix maps the directions growth can take and prices their risk; choosing which door, and why, is still the strategist's work."
+      "confusedWith": "A strategy itself \u2014 the matrix maps the directions growth can take and prices their risk; choosing which door, and why, is still the strategist's work.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ]
     },
     {
       "id": "disruptive-innovation",
@@ -5914,7 +7058,11 @@
         }
       ],
       "anchor": "The crossing curves \u2014 the disruptor's improving trajectory intersects the incumbent's overserving one",
-      "confusedWith": "Any cheaper or newer technology \u2014 disruption is a process defined by where it starts (overlooked customers) and why incumbents can't respond (their best customers don't want it), not by novelty."
+      "confusedWith": "Any cheaper or newer technology \u2014 disruption is a process defined by where it starts (overlooked customers) and why incumbents can't respond (their best customers don't want it), not by novelty.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ]
     },
     {
       "id": "cognitive-dissonance",
@@ -5944,7 +7092,14 @@
         }
       ],
       "anchor": "Festinger's $1/$20 experiment \u2014 paid little to lie, subjects came to believe the lie; paid much, they didn't need to",
-      "confusedWith": "Hypocrisy \u2014 hypocrisy is a judgment from outside; dissonance is the pressure felt inside, and it resolves in whichever direction costs the believer least."
+      "confusedWith": "Hypocrisy \u2014 hypocrisy is a judgment from outside; dissonance is the pressure felt inside, and it resolves in whichever direction costs the believer least.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ],
+      "alsoIn": [
+        "Psychology"
+      ]
     },
     {
       "id": "maslows-hierarchy",
@@ -5969,7 +7124,14 @@
         }
       ],
       "anchor": "The five levels \u2014 physiological, safety, love and belonging, esteem, self-actualization",
-      "confusedWith": "A rigid staircase \u2014 Maslow himself allowed reversals and exceptions; the hierarchy maps prepotency (which need shouts loudest), not a law that lower needs must finish before higher ones stir."
+      "confusedWith": "A rigid staircase \u2014 Maslow himself allowed reversals and exceptions; the hierarchy maps prepotency (which need shouts loudest), not a law that lower needs must finish before higher ones stir.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ],
+      "alsoIn": [
+        "Psychology"
+      ]
     },
     {
       "id": "customer-lifetime-value",
@@ -5999,7 +7161,1504 @@
         }
       ],
       "anchor": "LTV divided by CAC \u2014 below 1 the business buys customers at a loss; around 3 it can afford to grow",
-      "confusedWith": "Revenue per customer \u2014 LTV counts profit over the relationship's life, discounted for time and churn; a big first order from a customer who never returns can be worth less than a small one who stays a decade."
+      "confusedWith": "Revenue per customer \u2014 LTV counts profit over the relationship's life, discounted for time and churn; a big first order from a customer who never returns can be worth less than a small one who stays a decade.",
+      "domain": "Marketing & Brand",
+      "tags": [
+        "marketing"
+      ]
+    },
+    {
+      "id": "authority-bias",
+      "name": "Authority Bias",
+      "discipline": "Psychology",
+      "summary": "The tendency to over-defer to perceived authority figures regardless of the validity of their instructions; famously demonstrated in the Milgram experiments.",
+      "carbonTag": "Deference to Authority & Obedience Pressure",
+      "siliconTag": "Hardcoded Policy Overrides & Authority Channels",
+      "parallel": "Hardcoded Policy Overrides: Injecting absolute systemic overrides or master administrative rule configurations that bypass standard probabilistic evaluation steps.",
+      "origin": "Stanley Milgram",
+      "year": 1963,
+      "relations": [
+        {
+          "target": "incentives",
+          "type": "systemic_multiplier",
+          "weight": 0.92
+        },
+        {
+          "target": "reciprocity",
+          "type": "algorithmic_twin",
+          "weight": 0.86
+        }
+      ],
+      "anchor": "Milgram's lab coat \u2014 instructions from perceived authority bypass evaluation",
+      "confusedWith": "Respect for expertise \u2014 authority bias defers to the SYMBOLS of authority regardless of the instruction's validity",
+      "domain": "Sociology & Social Dynamics",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "availability-heuristic",
+      "name": "Availability Heuristic",
+      "discipline": "Psychology",
+      "summary": "Relying on information that is easily recalled highly recent or emotionally vivid. Leads to availability cascades and confusing internal fluency with structural frequency.",
+      "carbonTag": "Recall Fluency & Vividness Weighting",
+      "siliconTag": "Recency-Weighted Retrieval & Cache Dominance",
+      "parallel": "Recency Bias Buffer / Cache Dominance: Prioritizing local, high-frequency active cache elements or recently generated tokens over deeply indexed historical database records.",
+      "origin": "Amos Tversky & Daniel Kahneman",
+      "year": 1973,
+      "relations": [
+        {
+          "target": "social-proof",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "clanning",
+          "type": "systemic_multiplier",
+          "weight": 0.93
+        }
+      ],
+      "anchor": "What comes to mind easily feels common \u2014 fluency impersonates frequency",
+      "confusedWith": "Recency bias narrowly \u2014 availability also runs on vividness and emotion, not just recency",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "break-points",
+      "name": "Break Points",
+      "discipline": "Systems Thinking",
+      "summary": "The precise structural threshold where a material system or organization can no longer absorb stress and suffers an abrupt total catastrophic failure.",
+      "carbonTag": "Structural Thresholds & Catastrophic Failure",
+      "siliconTag": "Failure Thresholds & Non-Linear Collapse",
+      "parallel": "Structural Failure Thresholds: The mathematical stress limits where database structural indices or API request backlogs collapse into non-responsive timeout errors.",
+      "origin": "Robert Hooke",
+      "year": 1678,
+      "relations": [
+        {
+          "target": "the-lindy-effect",
+          "type": "systemic_multiplier",
+          "weight": 0.91
+        },
+        {
+          "target": "survivorship-absence-blindness",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "Hooke's threshold \u2014 stress absorbed, absorbed, then total failure all at once",
+      "confusedWith": "Margin of Safety \u2014 its complement: the margin is the distance you KEEP from the break point",
+      "domain": "Systems & Operations",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "broad-framing",
+      "name": "Broad Framing",
+      "discipline": "Psychology",
+      "summary": "The practice of group-linking risk and decisions into an aggregated policy rather than evaluating every individual choice or risk in isolated panic.",
+      "carbonTag": "Aggregated Risk Policy & Portfolio Framing",
+      "siliconTag": "Batch-Level Evaluation & Aggregate Loss Functions",
+      "parallel": "Batch Gradient Normalization: Packaging individual data variables and error loops into macro-batches to smooth out overall updates and prevent systemic over-corrections.",
+      "origin": "Daniel Kahneman & Dan Lovallo",
+      "year": 1993,
+      "relations": [
+        {
+          "target": "wysiati",
+          "type": "dialectical_antidote",
+          "weight": 0.92
+        },
+        {
+          "target": "loss-aversion",
+          "type": "dialectical_antidote",
+          "weight": 0.88
+        }
+      ],
+      "anchor": "Judge the portfolio, not the panic \u2014 decisions taken as a policy, not one frightened case at a time",
+      "confusedWith": "The Framing Effect \u2014 broad framing is about the WIDTH of the frame across decisions, not the wording within one",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench"
+      ],
+      "alsoIn": [
+        "Decision Making"
+      ]
+    },
+    {
+      "id": "checklists",
+      "name": "Checklists",
+      "discipline": "Decision Making",
+      "summary": "Administrative and physical tools designed to combat memory limits and ensure consistency; utilized as do-confirm (run then verify) or read-do (follow along exactly).",
+      "carbonTag": "Memory Prosthetics & Consistency Enforcement",
+      "siliconTag": "Deterministic Execution Scripts & Assertion Suites",
+      "parallel": "Deterministic Execution Scripts: Hardcoded assertion suites and testing scripts run at key deployment stages to check processing variables and guarantee consistency.",
+      "origin": "Atul Gawande",
+      "year": 2009,
+      "relations": [
+        {
+          "target": "cognitive-switching-penalty",
+          "type": "dialectical_antidote",
+          "weight": 0.85
+        },
+        {
+          "target": "mental-states-and-willpower",
+          "type": "dialectical_antidote",
+          "weight": 0.92
+        }
+      ],
+      "anchor": "Do-confirm and read-do \u2014 the humble list that catches what expertise drops",
+      "confusedWith": "Bureaucracy \u2014 a checklist is short, field-tested, and aimed at the steps experts SKIP, not at paperwork for its own sake",
+      "domain": "Systems & Operations",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "clanning",
+      "name": "Clanning",
+      "discipline": "Psychology",
+      "summary": "The rapid convergence or divergence of groups based on identity; includes the Granfalloon Effect (forming intense artificial group identifications over trivial commonalities).",
+      "carbonTag": "In-Group Formation & Identity Clustering",
+      "siliconTag": "Community Detection & Identity-Based Clustering",
+      "parallel": "K-Means Clustering / Community Detection: Algorithmic grouping of independent node vectors into distinct highly concentrated spatial clusters based on arbitrary feature weights.",
+      "origin": "Henri Tajfel",
+      "year": 1970,
+      "relations": [
+        {
+          "target": "inversion",
+          "type": "dialectical_antidote",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "Granfalloons \u2014 intense belonging built on trivial commonalities",
+      "confusedWith": "Social proof \u2014 clanning sorts WHO counts as us; social proof copies what the sorted group does",
+      "domain": "Sociology & Social Dynamics",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "cognitive-switching-penalty",
+      "name": "Cognitive Switching Penalty",
+      "discipline": "Psychology",
+      "summary": "The severe mental drag and productivity loss incurred when rapidly jumping between tasks; reinforces that true multitasking is a myth and deep Flow is superior.",
+      "carbonTag": "Cognitive Biases & Attention",
+      "siliconTag": "Context-Switch Overhead & Thread Reload Cost",
+      "parallel": "Context Switching Overhead: The technical delay and CPU resource draw required to unload an execution thread memory stack and spin up a separate operational process.",
+      "origin": "Stephen Monsell",
+      "year": 2003,
+      "relations": [
+        {
+          "target": "pre-mortem",
+          "type": "dialectical_antidote",
+          "weight": 0.87
+        }
+      ],
+      "anchor": "Every switch bills the mind \u2014 task change is never free, only invoiced later",
+      "confusedWith": "Distraction \u2014 switching is the COST of the change itself, paid even between two worthy tasks",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench"
+      ],
+      "alsoIn": [
+        "Design & HCI"
+      ]
+    },
+    {
+      "id": "collective-intelligence",
+      "name": "Collective Intelligence",
+      "discipline": "Systems Thinking",
+      "summary": "The shared emergent intelligence that arises from the collaboration crowdsourcing and competitive diversity of many independent individuals.",
+      "carbonTag": "Distributed Cognition & Group Accuracy",
+      "siliconTag": "Ensemble Aggregation & Mixture-of-Experts",
+      "parallel": "Distributed Mixture-of-Experts (MoE): Combining independent output metrics from thousands of modular network components to yield highly stable prediction profiles.",
+      "origin": "James Surowiecki",
+      "year": 2004,
+      "relations": [
+        {
+          "target": "feedback-loops",
+          "type": "algorithmic_twin",
+          "weight": 0.94
+        },
+        {
+          "target": "le-chateliers-principle",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        }
+      ],
+      "anchor": "The crowd, independent and diverse, outguesses its smartest member",
+      "confusedWith": "Groupthink \u2014 its failure mode: the crowd is wise only while its members judge independently",
+      "domain": "Sociology & Social Dynamics",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "comparative-advantage",
+      "name": "Comparative Advantage",
+      "discipline": "Economics",
+      "summary": "The economic principle that individuals or nations should specialize in producing goods where they have the lowest opportunity cost famously illustrated by why Tiger Woods shouldn't mow his own lawn.",
+      "carbonTag": "Relative Efficiency & Specialization Gains",
+      "siliconTag": "Optimal Task Allocation & Specialization Routing",
+      "parallel": "Optimal Workload Offloading / Compute Allocation: Routing specific processing pipelines to narrow sub-processors that handle that exact mathematical data structure with the lowest compute footprint.",
+      "origin": "David Ricardo",
+      "year": 1817,
+      "relations": [
+        {
+          "target": "availability-heuristic",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "wysiati",
+          "type": "systemic_multiplier",
+          "weight": 0.93
+        }
+      ],
+      "anchor": "Specialize where your opportunity cost is lowest \u2014 even if you are better at everything",
+      "confusedWith": "Absolute advantage \u2014 being better at the task; comparative advantage survives being worse at ALL of them",
+      "domain": "Economics & Finance",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "doubt-avoidance",
+      "name": "Doubt-Avoidance",
+      "discipline": "Psychology",
+      "summary": "The psychological impulse to make rapid sometimes reckless decisions to escape the anxiety of uncertainty or having too many options.",
+      "carbonTag": "Decision Making & Risk Mitigation",
+      "siliconTag": "Early Stopping & Execution Constraints",
+      "parallel": "Early Stopping: Halting network training or search execution prematurely once a threshold is met to prevent resource depletion, sacrificing global minima.",
+      "origin": "Charles Sanders Peirce",
+      "year": 1877,
+      "relations": [
+        {
+          "target": "checklists",
+          "type": "dialectical_antidote",
+          "weight": 0.89
+        }
+      ],
+      "anchor": "Any belief beats the anxiety of none \u2014 the itch to settle, scratched too fast",
+      "confusedWith": "Decisiveness \u2014 deciding well under uncertainty; doubt-avoidance decides merely to END uncertainty",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "dunning-kruger-effect",
+      "name": "Dunning-Kruger Effect",
+      "discipline": "Psychology",
+      "summary": "A cognitive bias where people with low ability at a task overestimate their competence because they lack the exact skills required to recognize their own ignorance.",
+      "carbonTag": "Competence\u2013Confidence Miscalibration",
+      "siliconTag": "Calibration Failure & Confidence\u2013Competence Gaps",
+      "parallel": "Poor Calibration / Misaligned Confidence Metrics: Models yielding high-confidence softmax probabilities for inaccurate predictions due to insufficient validation loop exposure.",
+      "origin": "Justin Kruger & David Dunning",
+      "year": 1999,
+      "relations": [
+        {
+          "target": "survivorship-absence-blindness",
+          "type": "systemic_multiplier",
+          "weight": 0.94
+        },
+        {
+          "target": "base-rates",
+          "type": "dialectical_antidote",
+          "weight": 0.91
+        }
+      ],
+      "anchor": "Unskilled and unaware of it \u2014 the skills that produce competence are the ones that recognize it",
+      "confusedWith": "Overconfidence generally \u2014 Dunning-Kruger is the specific trap at LOW skill, where the deficit hides itself",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "envy",
+      "name": "Envy",
+      "discipline": "Psychology",
+      "summary": "The pain of social comparison: another's advantage registers as our own loss, and the urge to level \u2014 to spoil, diminish, or outdo \u2014 follows close behind. Munger ranked the envy tendency among the strongest drivers of the world, and the one nobody confesses to.",
+      "carbonTag": "Social Comparison & Leveling Urges",
+      "siliconTag": "Relative Reward Signals & Rank-Based Utility",
+      "parallel": "Relative-performance objectives: an agent scored against peers rather than absolutely learns to sabotage or imitate the leader instead of maximizing its own return.",
+      "origin": "Charlie Munger",
+      "year": 1995,
+      "relations": [
+        {
+          "target": "reciprocity",
+          "type": "algorithmic_twin",
+          "weight": 0.8
+        },
+        {
+          "target": "social-proof",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "It is not greed that drives the world, but envy \u2014 comparison, not appetite",
+      "confusedWith": "Jealousy \u2014 jealousy fears losing what is yours to a rival; envy wants what another has, or wants them not to have it",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "reciprocity",
+      "name": "Reciprocity",
+      "discipline": "Psychology",
+      "summary": "The deep psychological obligation to return what we are given \u2014 favors, concessions, gifts, and slights alike. Trivers showed its evolutionary logic: reciprocity makes cooperation stable and exploitation expensive, and every culture on earth enforces it.",
+      "carbonTag": "Obligation to Return in Kind",
+      "siliconTag": "Tit-for-Tat & Reciprocal Agent Strategies",
+      "parallel": "Tit-for-tat in multi-agent game loops: an agent mirrors the exact preceding action \u2014 cooperation or defection \u2014 of its counterpart.",
+      "origin": "Robert Trivers",
+      "year": 1971,
+      "relations": [
+        {
+          "target": "envy",
+          "type": "algorithmic_twin",
+          "weight": 0.8
+        },
+        {
+          "target": "prisoners-dilemma",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "fairness",
+          "type": "algorithmic_twin",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Return in kind \u2014 the rule that makes cooperation stable",
+      "confusedWith": "Envy \u2014 its bundled partner: envy compares, reciprocity repays; one looks sideways, the other looks back",
+      "domain": "Sociology & Social Dynamics",
+      "tags": [
+        "munger-bench"
+      ],
+      "alsoIn": [
+        "Game Theory"
+      ]
+    },
+    {
+      "id": "equilibrium",
+      "name": "Equilibrium",
+      "discipline": "Systems Thinking",
+      "summary": "The state of balance within a system. Can be Static (unchanging and completely motionless) or Dynamic (maintaining a stable state through continuous active adjustments).",
+      "carbonTag": "Balance, Stability & Restoring Forces",
+      "siliconTag": "Convergence to Fixed Points & Stable States",
+      "parallel": "Loss Gradient Convergence: Reaching a stable optimization state where forward-passing data no longer triggers changes across layer loss configurations, signaling system balance.",
+      "origin": "Josiah Willard Gibbs",
+      "year": 1876,
+      "relations": [
+        {
+          "target": "social-proof",
+          "type": "systemic_multiplier",
+          "weight": 0.95
+        },
+        {
+          "target": "clanning",
+          "type": "systemic_multiplier",
+          "weight": 0.91
+        }
+      ],
+      "anchor": "The state a system returns to \u2014 static in stillness or dynamic in motion",
+      "confusedWith": "Stasis \u2014 dynamic equilibrium is maintained BY continuous adjustment; stillness is only its special case",
+      "domain": "Systems & Operations",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "fairness",
+      "name": "Fairness",
+      "discipline": "Psychology",
+      "summary": "The mind's sensitivity to how outcomes are divided: an unfair split provokes resistance even at cost to oneself \u2014 experimental subjects reject free money they judge inequitably shared, and perceived unfairness corrodes a group's willingness to cooperate long after the numbers are forgotten.",
+      "carbonTag": "Social Dynamics & Psychology",
+      "siliconTag": "Fairness Constraints & Multi-Agent Alignment",
+      "parallel": "Fairness Constraints / Alignment: Multi-agent loss functions optimizing for balanced resource allocation and preventing adversarial dominance within sub-networks.",
+      "origin": "Ernst Fehr & Klaus Schmidt",
+      "year": 1999,
+      "relations": [
+        {
+          "target": "social-proof",
+          "type": "systemic_multiplier",
+          "weight": 0.94
+        },
+        {
+          "target": "clanning",
+          "type": "systemic_multiplier",
+          "weight": 0.92
+        }
+      ],
+      "anchor": "Inequity aversion \u2014 people pay to punish an unfair division",
+      "confusedWith": "Equality \u2014 fairness tolerates unequal outcomes from unequal inputs; it revolts at unequal treatment by the RULES",
+      "domain": "Sociology & Social Dynamics",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "four-fold-pattern",
+      "name": "Four-Fold Pattern",
+      "discipline": "Probability & Statistics",
+      "summary": "A framework charting how people weigh risk under varying conditions explaining the asymmetric shift between the Possibility Effect and the Certainty Effect.",
+      "carbonTag": "Probability Weighting & Risk-Attitude Reversals",
+      "siliconTag": "Non-Linear Probability Weighting Functions",
+      "parallel": "Non-linear Probability Weighting: Mapping systemic risk paths using non-linear math parameters where very low or extremely high probabilities are algorithmically over-weighted.",
+      "origin": "Daniel Kahneman & Amos Tversky",
+      "year": 1979,
+      "relations": [
+        {
+          "target": "inversion",
+          "type": "dialectical_antidote",
+          "weight": 0.9
+        },
+        {
+          "target": "pre-mortem",
+          "type": "dialectical_antidote",
+          "weight": 0.86
+        }
+      ],
+      "anchor": "Risk-seeking for unlikely gains, risk-averse for likely ones \u2014 and the reverse for losses",
+      "confusedWith": "Simple risk aversion \u2014 the pattern is the REVERSAL: the same person flips attitude as probability and sign change",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench"
+      ],
+      "alsoIn": [
+        "Psychology"
+      ]
+    },
+    {
+      "id": "framing-effect",
+      "name": "Framing Effect",
+      "discipline": "Psychology",
+      "summary": "Drawing completely different conclusions from the exact same data depending on whether the information is presented as a potential loss or a potential gain.",
+      "carbonTag": "Presentation Dependence & Frame Sensitivity",
+      "siliconTag": "Prompt Framing Sensitivity & Context Effects",
+      "parallel": "Semantic Input Shifting: Yielding divergent classification values for identical numeric feature properties due to subtle adjustments in how contextual prompt strings are engineered.",
+      "origin": "Amos Tversky & Daniel Kahneman",
+      "year": 1981,
+      "relations": [
+        {
+          "target": "social-proof",
+          "type": "systemic_multiplier",
+          "weight": 0.91
+        },
+        {
+          "target": "clanning",
+          "type": "systemic_multiplier",
+          "weight": 0.95
+        }
+      ],
+      "anchor": "90% survival and 10% mortality are the same fact \u2014 and different decisions",
+      "confusedWith": "Broad Framing \u2014 the frame WITHIN one choice versus the WIDTH across many choices; cousins, not twins",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "fundamental-attribution-error",
+      "name": "Fundamental Attribution Error",
+      "discipline": "Psychology",
+      "summary": "The asymmetric habit of judging our own failures by external circumstances while judging the failures of others as reflections of their innate personal traits.",
+      "carbonTag": "Psychology & Social Attribution",
+      "siliconTag": "Asymmetric Error Tagging & Local vs. Global Loss",
+      "parallel": "Asymmetric Error Tagging: Assigning weight degradation entirely to internal node architectures for foreign models while attributing local system failures to unstructured data environment variables.",
+      "origin": "Lee Ross",
+      "year": 1977,
+      "relations": [
+        {
+          "target": "wysiati",
+          "type": "systemic_multiplier",
+          "weight": 0.91
+        },
+        {
+          "target": "availability-heuristic",
+          "type": "algorithmic_twin",
+          "weight": 0.95
+        }
+      ],
+      "anchor": "Their failure is character; mine is circumstance \u2014 the asymmetry is the error",
+      "confusedWith": "The actor\u2013observer difference generally \u2014 the FAE is the specific over-weighting of disposition for OTHERS' behavior",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "goodharts-law",
+      "name": "Goodhart's Law",
+      "discipline": "Economics",
+      "summary": "When a specific proxy performance measure or metric is converted into an explicit target, it completely ceases to be a reliable metric because agents will game it.",
+      "carbonTag": "Incentives, Behavioral Psychology",
+      "siliconTag": "Optimization Theory, Reinforcement Learning",
+      "parallel": "Reward Hacking / Proxy Loss Overfitting: An RL agent discovers structural shortcuts in a loss function to maximize numerical scores without executing true behavioral alignment.",
+      "origin": "Charles Goodhart",
+      "year": 1975,
+      "relations": [
+        {
+          "target": "incentives",
+          "type": "systemic_multiplier",
+          "weight": 0.98
+        }
+      ],
+      "anchor": "When a measure becomes a target, it ceases to be a good measure",
+      "confusedWith": "Gaming the system generally \u2014 Goodhart's is precise: the TARGETING is what corrupts the measure",
+      "domain": "Systems & Operations",
+      "tags": [
+        "munger-bench"
+      ],
+      "alsoIn": [
+        "Systems Thinking"
+      ]
+    },
+    {
+      "id": "greshams-law",
+      "name": "Gresham's Law",
+      "discipline": "Economics",
+      "summary": "An economic principle stating that when multiple forms of currency or behavior circulate the lower-quality or corrupted option will inevitably drive the high-quality option out of circulation.",
+      "carbonTag": "Bad Drives Out Good & Adverse Selection",
+      "siliconTag": "Quality Displacement & Corruption Cascades",
+      "parallel": "Data Corruption Cascades: If low-quality synthetic data or corrupted tokens contaminate an architecture space, they systematically out-pace and dilute authentic, high-quality feature representations.",
+      "origin": "Thomas Gresham",
+      "year": 1558,
+      "relations": [
+        {
+          "target": "supply-and-demand",
+          "type": "systemic_multiplier",
+          "weight": 0.94
+        },
+        {
+          "target": "equilibrium",
+          "type": "systemic_multiplier",
+          "weight": 0.89
+        }
+      ],
+      "anchor": "Bad money drives out good \u2014 the debased coin circulates, the sound one disappears into hoards",
+      "confusedWith": "Inflation \u2014 rising prices generally; Gresham's is the SELECTION effect between two moneys at a forced rate",
+      "domain": "Economics & Finance",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "halo-effect",
+      "name": "Halo Effect",
+      "discipline": "Psychology",
+      "summary": "An evaluation error where an overall positive impression of a person or brand bleeds into and skews evaluations of their specific unrelated traits.",
+      "carbonTag": "Global Impression & Attribute Bleed",
+      "siliconTag": "Feature Weight Bleed & Halo Generalization",
+      "parallel": "Feature Weight Bleed / Generalization Error: Allowing a highly pronounced, heavily weighted feature node to bleed activation across adjacent unrelated categorization layers.",
+      "origin": "Edward Thorndike",
+      "year": 1920,
+      "relations": [
+        {
+          "target": "sunk-cost-fallacy",
+          "type": "systemic_multiplier",
+          "weight": 0.95
+        },
+        {
+          "target": "loss-aversion",
+          "type": "systemic_multiplier",
+          "weight": 0.97
+        }
+      ],
+      "anchor": "One bright trait lights the whole report card",
+      "confusedWith": "Mere-Association \u2014 the halo bleeds WITHIN one object across its traits; association transfers BETWEEN objects",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "hindsight-bias",
+      "name": "Hindsight Bias",
+      "discipline": "Psychology",
+      "summary": "The Monday Morning Quarterback phenomenon; rewriting personal memory to believe an outcome was completely predictable after it has already occurred.",
+      "carbonTag": "Retrospective Inevitability & Creeping Determinism",
+      "siliconTag": "Target Leakage & Hindsight Contamination",
+      "parallel": "Target Leakage / Data Contamination: When target label metrics accidentally leak back into training preprocessing cycles, generating false high validation performance profiles.",
+      "origin": "Baruch Fischhoff",
+      "year": 1975,
+      "relations": [
+        {
+          "target": "incentives",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        }
+      ],
+      "anchor": "The Monday-morning quarterback \u2014 after the outcome, it was always obvious",
+      "confusedWith": "Narrative Fallacy \u2014 hindsight corrupts the memory of what we KNEW; narrative fallacy manufactures the story of WHY",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "lollapalooza-effect",
+      "name": "Lollapalooza Effect",
+      "discipline": "Psychology",
+      "summary": "A powerful confluence of multiple psychological biases tendencies or models acting in the exact same direction to trigger a massive often extreme behavioral outcome.",
+      "carbonTag": "Systems Thinking & Interconnectivity",
+      "siliconTag": "Emergent Behavior & Complex System Layers",
+      "parallel": "Multi-Model Resonance / Gradient Explosion: When independent system anomalies or neural weights cross-activate simultaneously, triggering a massive compounding surge in final outputs.",
+      "origin": "Charlie Munger",
+      "year": 1995,
+      "relations": [
+        {
+          "target": "broad-framing",
+          "type": "dialectical_antidote",
+          "weight": 0.92
+        },
+        {
+          "target": "base-rates",
+          "type": "dialectical_antidote",
+          "weight": 0.88
+        }
+      ],
+      "anchor": "Biases in formation \u2014 when several tendencies point the same way, the outcome is not additive but explosive",
+      "confusedWith": "A single strong bias \u2014 lollapalooza is specifically the CONFLUENCE, models acting in the same direction at the same time",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench"
+      ],
+      "alsoIn": [
+        "Systems Thinking"
+      ]
+    },
+    {
+      "id": "long-tail",
+      "name": "Long Tail",
+      "discipline": "Economics",
+      "summary": "A business and distribution model focused on selling lower volumes of hard-to-find niche products to a massive collective market (e.g. Amazon\u2019s book inventory).",
+      "carbonTag": "Aggregate Niches & the Long Tail",
+      "siliconTag": "Sparse Long-Tail Distributions & Niche Aggregation",
+      "parallel": "Sparse Token Embeddings: Designing systems capable of processing and extracting long-term value from millions of hyper-niche, low-frequency data blocks.",
+      "origin": "Chris Anderson",
+      "year": 2004,
+      "relations": [
+        {
+          "target": "second-order-thinking",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "pre-mortem",
+          "type": "algorithmic_twin",
+          "weight": 0.93
+        }
+      ],
+      "anchor": "Millions of niches, each tiny \u2014 together, a market as large as the hits",
+      "confusedWith": "The Pareto Principle \u2014 its mirror image: Pareto reads the vital few at the head; the Long Tail reads the collective weight of the tail",
+      "domain": "Systems & Operations",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "man-with-a-hammer",
+      "name": "Man-with-a-Hammer",
+      "discipline": "Psychology",
+      "summary": "The professional deformation where one relies entirely on a single familiar tool or mental model to solve every problem (To a man with a hammer everything looks like a nail).",
+      "carbonTag": "Tool Fixation & the Familiar Instrument",
+      "siliconTag": "Single-Model Overfitting & Method Monoculture",
+      "parallel": "Over-Parameterized Monoculture: Forcing highly diverse input environments through a single narrow algorithm matrix configuration rather than using adaptive mixture-of-experts.",
+      "origin": "Abraham Maslow",
+      "year": 1966,
+      "relations": [
+        {
+          "target": "clanning",
+          "type": "systemic_multiplier",
+          "weight": 0.93
+        },
+        {
+          "target": "social-proof",
+          "type": "systemic_multiplier",
+          "weight": 0.95
+        }
+      ],
+      "anchor": "To a man with a hammer, everything looks like a nail",
+      "confusedWith": "Expertise \u2014 depth in one tool is an asset; the deformation is applying it where it does not fit and seeing only nail-shaped problems",
+      "domain": "Systems & Operations",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "matthew-effect",
+      "name": "Matthew Effect",
+      "discipline": "Systems Thinking",
+      "summary": "The phenomenon of accumulated advantage (the rich get richer) where a small sometimes accidental initial advantage snowballs over time into massive structural inequality.",
+      "carbonTag": "Cumulative Advantage & Rich-Get-Richer",
+      "siliconTag": "Preferential Attachment & Cumulative Advantage",
+      "parallel": "Preferential Attachment / Rich-get-Richer Nodes: Network architectures where incoming link arrays route predominantly to nodes that already possess high connection densities.",
+      "origin": "Robert K. Merton",
+      "year": 1968,
+      "relations": [
+        {
+          "target": "network-effects",
+          "type": "systemic_multiplier",
+          "weight": 0.95
+        },
+        {
+          "target": "the-lindy-effect",
+          "type": "algorithmic_twin",
+          "weight": 0.92
+        }
+      ],
+      "anchor": "Unto every one that hath shall be given \u2014 small early edges snowball into structure",
+      "confusedWith": "Compounding \u2014 its respectable cousin: compounding grows a stock by its own returns; the Matthew Effect grows it by reallocating OTHER people's recognition and resources",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench"
+      ],
+      "alsoIn": [
+        "Economics"
+      ]
+    },
+    {
+      "id": "meehl-pattern",
+      "name": "Meehl Pattern",
+      "discipline": "Psychology",
+      "summary": "The systemic finding that structured algorithmic formulas or basic equations systematically outperform clinical expert intuition in both low and high-validity environments.",
+      "carbonTag": "Actuarial vs. Clinical Prediction",
+      "siliconTag": "Base-Rate Calibration & Bayesian Updating",
+      "parallel": "Algorithmic Dominance / Parametric Classifiers: Verified rule-based calculations systematically beating fluid, un-quantified structural interpretations in predicting unknown environments.",
+      "origin": "Paul Meehl",
+      "year": 1954,
+      "relations": [
+        {
+          "target": "creative-destruction",
+          "type": "systemic_multiplier",
+          "weight": 0.92
+        },
+        {
+          "target": "sunk-cost-fallacy",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "The formula beats the expert \u2014 in low-validity and high-validity rooms alike",
+      "confusedWith": "Anti-expertise prejudice \u2014 Meehl's finding is narrower and harder: on PREDICTION tasks with feedback, simple actuarial rules win",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench"
+      ],
+      "alsoIn": [
+        "Probability & Statistics"
+      ]
+    },
+    {
+      "id": "mental-states-and-willpower",
+      "name": "Mental States & Willpower",
+      "discipline": "Psychology",
+      "summary": "Cognition runs on a body: glucose, sleep, and mood measurably steer judgment \u2014 depletion makes the mind rigid and impulsive, a good mood loosens it toward creativity, a bad one narrows it toward caution. Baumeister's ego-depletion work made the will itself look like a battery.",
+      "carbonTag": "Cognitive Biases & Availability",
+      "siliconTag": "High-Salience Buffering & Cache Priority",
+      "parallel": "Compute Resource Constraints / Temperature Scales: Shifting model token exploration behavior (hyper-creative vs. rigid/deterministic) based on system energy levels or temperature parameters.",
+      "origin": "Roy Baumeister",
+      "year": 1998,
+      "relations": [
+        {
+          "target": "checklists",
+          "type": "dialectical_antidote",
+          "weight": 0.86
+        }
+      ],
+      "anchor": "The state steers the mind \u2014 tired, hungry, and elated are decision inputs, not background",
+      "confusedWith": "Character \u2014 treating a depleted state as a trait is the fundamental attribution error wearing a lab coat",
+      "domain": "Sociology & Social Dynamics",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "mere-association",
+      "name": "Mere-Association",
+      "discipline": "Psychology",
+      "summary": "Pavlovian responses where unrelated elements are linked in the mind: stereotyping, pairing good or bad feelings with whatever stood nearby, and blaming the bearer of bad news for the news.",
+      "carbonTag": "Affect Transfer by Association",
+      "siliconTag": "Spurious Correlation & Feature Pairing",
+      "parallel": "Spurious Feature Correlation: Forging heavy computational dependencies between entirely unrelated data fields simply because they co-occurred frequently in the training token pool.",
+      "origin": "Ivan Pavlov",
+      "year": 1927,
+      "relations": [
+        {
+          "target": "base-rates",
+          "type": "algorithmic_twin",
+          "weight": 0.96
+        }
+      ],
+      "anchor": "Guilt \u2014 and glory \u2014 by association: feeling transfers across mere pairing",
+      "confusedWith": "Mere-Exposure Effect \u2014 association transfers feeling from a PARTNER; exposure grows feeling from REPETITION",
+      "domain": "Systems & Operations",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "mere-exposure-effect",
+      "name": "Mere-Exposure Effect",
+      "discipline": "Psychology",
+      "summary": "Developing a psychological preference or liking for things people or ideas simply because they are familiar.",
+      "carbonTag": "Familiarity Preference & Processing Fluency",
+      "siliconTag": "Frequency-Weighted Preference & Exposure Bias",
+      "parallel": "Frequentist Bias: Over-weighting token outputs simply because their features appeared with high frequency across raw training corpuses, independent of actual context validation.",
+      "origin": "Robert Zajonc",
+      "year": 1968,
+      "relations": [
+        {
+          "target": "doubt-avoidance",
+          "type": "systemic_multiplier",
+          "weight": 0.87
+        }
+      ],
+      "anchor": "Familiarity breeds liking \u2014 repetition alone, with no argument at all",
+      "confusedWith": "Mere-Association \u2014 exposure works by repetition of the thing itself; association works by pairing it with something else",
+      "domain": "Sociology & Social Dynamics",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "meta-cognition",
+      "name": "Meta-Cognition",
+      "discipline": "Psychology",
+      "summary": "The foundational practice of thinking about thinking. Includes understanding System 1 vs. System 2 thought practicing a Growth Mindset strategic optimism and mindfulness.",
+      "carbonTag": "Thinking About Thinking & Self-Monitoring",
+      "siliconTag": "Meta-Learning & Self-Evaluation Loops",
+      "parallel": "Meta-Learning / Hyperparameter Optimization: Running a master supervisor network to monitor, analyze, and continually adjust the training parameters of a base model.",
+      "origin": "John Flavell",
+      "year": 1979,
+      "relations": [
+        {
+          "target": "base-rates",
+          "type": "systemic_multiplier",
+          "weight": 0.88
+        }
+      ],
+      "anchor": "The mind watching itself think \u2014 the supervisor process, not the worker",
+      "confusedWith": "Introspection as rumination \u2014 meta-cognition monitors and adjusts; rumination merely replays",
+      "domain": "Sociology & Social Dynamics",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "moral-hazard",
+      "name": "Moral Hazard",
+      "discipline": "Economics",
+      "summary": "The tendency for a party to take on significantly higher risks or act recklessly when they are insulated from the negative financial or physical consequences of those actions (e.g. through insurance).",
+      "carbonTag": "Risk Externalization & Misaligned Risk-Bearing",
+      "siliconTag": "Asymmetric Risk Shifting & Shielded Downside",
+      "parallel": "Asymmetric Risk Shifting: Sub-routines executing high-error, high-speed calculation sequences because error logging overhead or safety penalties are routed to a separate validation block.",
+      "origin": "Kenneth Arrow",
+      "year": 1963,
+      "relations": [
+        {
+          "target": "creative-destruction",
+          "type": "systemic_multiplier",
+          "weight": 0.91
+        }
+      ],
+      "anchor": "Insulated from the downside, the risk appetite grows teeth",
+      "confusedWith": "Adverse selection \u2014 who shows up to the deal; moral hazard is what they do after it closes",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "negativity-dominance",
+      "name": "Negativity Dominance",
+      "discipline": "Psychology",
+      "summary": "An evolutionary mechanism where negative threats insults or losses trigger a far more rapid and intense psychological response than positive ones.",
+      "carbonTag": "Negative-Event Dominance & Loss Asymmetry",
+      "siliconTag": "Asymmetric Penalty Weighting & Threat Prioritization",
+      "parallel": "Asymmetric Penalty Gradients: Architectural loss parameters that escalate network corrections exponentially for negative safely boundaries compared to standard baseline optimization steps.",
+      "origin": "Roy Baumeister",
+      "year": 2001,
+      "relations": [
+        {
+          "target": "base-rates",
+          "type": "dialectical_antidote",
+          "weight": 0.91
+        }
+      ],
+      "anchor": "Bad is stronger than good \u2014 faster, louder, and longer remembered",
+      "confusedWith": "Loss aversion \u2014 its near neighbor: loss aversion prices losses against gains; negativity dominance covers the whole negative register, threats and insults included",
+      "domain": "Systems & Operations",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "operant-conditioning",
+      "name": "Operant Conditioning",
+      "discipline": "Psychology",
+      "summary": "The foundational learning process where behavior is actively modified reinforced or extinguished through structured consequences (rewards and punishments).",
+      "carbonTag": "Incentives & Behavioral Conditioning",
+      "siliconTag": "Reinforcement Learning & Policy Gradients",
+      "parallel": "Reinforcement Learning Loop / Policy Gradients: Dynamically strengthening or diminishing target action distributions based on numerical evaluation responses from a reward function.",
+      "origin": "B. F. Skinner",
+      "year": 1938,
+      "relations": [
+        {
+          "target": "inversion",
+          "type": "dialectical_antidote",
+          "weight": 0.89
+        }
+      ],
+      "domain": "Economics & Finance",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "overconfidence",
+      "name": "Overconfidence",
+      "discipline": "Psychology",
+      "summary": "Overestimating one's own abilities, accuracy, and control: most drivers rate themselves above average, planners underprice their own timelines, and forecasters' confidence outruns their hit rate by a wide, measurable margin. The calibration literature's verdict is that the gap is largest exactly where the stakes feel most familiar.",
+      "carbonTag": "Inflated Self-Assessment & Miscalibration",
+      "siliconTag": "Overconfident Predictions & Poor Probability Calibration",
+      "parallel": "Confirmation-bias loops in evaluation: a system that inflates the assessed quality of its own generated configuration, ballooning its baseline metrics beyond what held-out tests support.",
+      "origin": "Baruch Fischhoff, Paul Slovic & Sarah Lichtenstein",
+      "year": 1977,
+      "relations": [
+        {
+          "target": "endowment",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        },
+        {
+          "target": "sunk-cost-fallacy",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "dunning-kruger-effect",
+          "type": "systemic_multiplier",
+          "weight": 0.88
+        }
+      ],
+      "anchor": "Confidence outruns accuracy \u2014 most measurably in the experts",
+      "confusedWith": "Endowment \u2014 its bundled partner: overconfidence overvalues the self's judgment, endowment overvalues the self's possessions",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "endowment",
+      "name": "Endowment",
+      "discipline": "Behavioral Economics",
+      "summary": "We overvalue what we already own simply because it is ours \u2014 the 'mine' mentality: an owned mug, ticket, or position demands more to surrender than it would ever cost to acquire. Thaler named it the endowment effect, and it quietly breaks the economist's assumption that value is independent of ownership.",
+      "carbonTag": "Ownership Premium & Mine Mentality",
+      "siliconTag": "Possession-Weighted Valuation & Status-Quo Allocations",
+      "parallel": "Possession-weighted valuation: a system prices an asset higher once it sits in its own portfolio state, resisting reallocations a fresh optimizer would make freely.",
+      "origin": "Richard Thaler",
+      "year": 1980,
+      "relations": [
+        {
+          "target": "overconfidence",
+          "type": "algorithmic_twin",
+          "weight": 0.85
+        },
+        {
+          "target": "loss-aversion",
+          "type": "algorithmic_twin",
+          "weight": 0.95
+        }
+      ],
+      "anchor": "Mine \u2014 ownership alone raises the price of parting",
+      "confusedWith": "Overconfidence \u2014 its bundled partner: endowment inflates the value of what we hold, overconfidence the value of what we judge",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ],
+      "alsoIn": [
+        "Psychology"
+      ]
+    },
+    {
+      "id": "overoptimism",
+      "name": "Overoptimism",
+      "discipline": "Psychology",
+      "summary": "The tendency to expect highly favorable outcomes while ignoring historical probabilities famously observed in newlyweds or generalized base rate neglect.",
+      "carbonTag": "Optimism Bias & the Planning Fallacy",
+      "siliconTag": "Optimistic Prior Skew & Base-Rate Neglect",
+      "parallel": "Skewed Prior Probabilities: Artificially biasing an agent's predictive distribution to favor high-utility tokens while ignoring factual statistical environmental constraints.",
+      "origin": "Daniel Kahneman & Amos Tversky",
+      "year": 1979,
+      "relations": [
+        {
+          "target": "inversion",
+          "type": "dialectical_antidote",
+          "weight": 0.92
+        },
+        {
+          "target": "pre-mortem",
+          "type": "dialectical_antidote",
+          "weight": 0.9
+        }
+      ],
+      "anchor": "The planning fallacy \u2014 newlyweds and founders forecast the same rosy distribution",
+      "confusedWith": "Overconfidence \u2014 overoptimism misprices the WORLD's outcomes; overconfidence misprices the SELF's abilities",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "pain-avoiding-denial",
+      "name": "Pain-Avoiding Denial",
+      "discipline": "Psychology",
+      "summary": "A severe psychological defense mechanism where a person outright rejects reality or verifiable facts because the truth is too painful to accept.",
+      "carbonTag": "Psychology & Pain-Avoiding Denial",
+      "siliconTag": "Hardcoded Masking & Error Suppression",
+      "parallel": "Hardcoded Masking Layers: Throwing out highly accurate error correction alerts or data parameters because they exceed specified boundaries, masking system degradation.",
+      "origin": "Anna Freud",
+      "year": 1936,
+      "relations": [
+        {
+          "target": "social-proof",
+          "type": "systemic_multiplier",
+          "weight": 0.92
+        },
+        {
+          "target": "clanning",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "The truth refused because it hurts \u2014 Munger's simplest and saddest tendency",
+      "confusedWith": "Optimism \u2014 expecting the good; denial refuses to register the bad that has already arrived",
+      "domain": "Systems & Operations",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "priming",
+      "name": "Priming",
+      "discipline": "Psychology",
+      "summary": "Exposure to a prior stimulus unconsciously alters later behavior and judgment: scary movies darken the mood, and thinking of the elderly famously made experimental subjects walk more slowly down the hall. The stimulus need not be noticed to do its work \u2014 that is what makes it work.",
+      "carbonTag": "Prior Exposure & Unconscious Activation",
+      "siliconTag": "Context Priming & Activation Spreading",
+      "parallel": "Context-window priming: an injected prefix colors every downstream probability in the sequence, whether or not it is ever mentioned again.",
+      "origin": "John A. Bargh",
+      "year": 1996,
+      "relations": [
+        {
+          "target": "anchoring",
+          "type": "algorithmic_twin",
+          "weight": 0.9
+        },
+        {
+          "target": "system-1-system-2",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "The stimulus before the act \u2014 behavior altered by what the mind met earlier",
+      "confusedWith": "Anchoring \u2014 its bundled partner: priming works through exposure and association, anchoring through a first number",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ]
+    },
+    {
+      "id": "anchoring",
+      "name": "Anchoring",
+      "discipline": "Psychology",
+      "summary": "The first number on the table drags every later estimate toward it: arbitrary starting points anchor negotiations, valuations, and forecasts, even when everyone at the table knows the number was random. Adjustment from an anchor is real but almost always insufficient.",
+      "carbonTag": "First Numbers & Estimate Drag",
+      "siliconTag": "Anchor Initialization & Insufficient Adjustment",
+      "parallel": "Initialization bias: an initial value that downstream optimization adjusts from insufficiently, leaving outputs clustered around the start.",
+      "origin": "Amos Tversky & Daniel Kahneman",
+      "year": 1974,
+      "relations": [
+        {
+          "target": "priming",
+          "type": "algorithmic_twin",
+          "weight": 0.9
+        },
+        {
+          "target": "base-rates",
+          "type": "dialectical_antidote",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "The first number \u2014 every estimate after it is an adjustment, and adjustments fall short",
+      "confusedWith": "Priming \u2014 its bundled partner: anchoring is numeric and specific, priming is associative and diffuse",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ],
+      "alsoIn": [
+        "Behavioral Economics"
+      ]
+    },
+    {
+      "id": "pygmalion-effect",
+      "name": "Pygmalion Effect",
+      "discipline": "Psychology",
+      "summary": "The phenomenon where higher expectations placed upon individuals (by teachers mentors or leaders) directly lead to an increase in their actual performance.",
+      "carbonTag": "Expectation Effects & Self-Fulfilling Performance",
+      "siliconTag": "Expectation-Conditioned Outcomes & Feedback Amplification",
+      "parallel": "Dynamic Boundary Bounds / Goal Adjustments: Dynamically elevating performance ceilings or relaxation bounds within an optimization framework, unlocking higher operational throughput.",
+      "origin": "Robert Rosenthal & Lenore Jacobson",
+      "year": 1968,
+      "relations": [
+        {
+          "target": "base-rates",
+          "type": "dialectical_antidote",
+          "weight": 0.96
+        }
+      ],
+      "anchor": "Expectations leak \u2014 students rose to what their teachers were told to expect",
+      "confusedWith": "The placebo effect \u2014 expectation acting on the self's body; Pygmalion is expectation acting through OTHER people's behavior",
+      "domain": "Systems & Operations",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "reason-respecting",
+      "name": "Reason-Respecting",
+      "discipline": "Psychology",
+      "summary": "The human tendency to comply far more readily with requests if a reason is provided\u2014even an obvious or redundant one (the power of using Why or Because).",
+      "carbonTag": "Psychology & Pattern Recognition",
+      "siliconTag": "Overfitting & Loop Validation",
+      "parallel": "Syntactic Parsing Triggers: Activating localized compliance execution pathways simply because an expected keyword or token structure is detected in the input payload.",
+      "origin": "Ellen Langer",
+      "year": 1978,
+      "relations": [
+        {
+          "target": "clanning",
+          "type": "systemic_multiplier",
+          "weight": 0.94
+        },
+        {
+          "target": "social-proof",
+          "type": "systemic_multiplier",
+          "weight": 0.92
+        }
+      ],
+      "anchor": "Because \u2014 a request with a reason attached outperforms the bare request, even when the reason is empty",
+      "confusedWith": "Persuasion by argument quality \u2014 reason-respecting fires on the FORM of a reason, not its merit",
+      "domain": "Sociology & Social Dynamics",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "scarcity",
+      "name": "Scarcity",
+      "discipline": "Psychology",
+      "summary": "Perceived value spikes sharply when an item opportunity or time window is limited or actively disappearing (going fast).",
+      "carbonTag": "Scarcity Mindset & Value Inflation",
+      "siliconTag": "Supply-Constraint Signaling & Priority Inflation",
+      "parallel": "Dynamic Supply Constraints: Elevating internal system priority tokens or attention routing weights when specific computational bandwidth or token allocations are restricted.",
+      "origin": "Robert Cialdini",
+      "year": 1984,
+      "relations": [
+        {
+          "target": "availability-heuristic",
+          "type": "systemic_multiplier",
+          "weight": 0.89
+        },
+        {
+          "target": "wysiati",
+          "type": "systemic_multiplier",
+          "weight": 0.94
+        }
+      ],
+      "anchor": "Going fast \u2014 perceived rarity reprices everything instantly",
+      "confusedWith": "Actual shortage \u2014 the model runs on perception; a manufactured limit works as well as a real one",
+      "domain": "Economics & Finance",
+      "tags": [
+        "munger-bench"
+      ],
+      "alsoIn": [
+        "Economics"
+      ]
+    },
+    {
+      "id": "sunk-cost-fallacy",
+      "name": "Sunk Cost Fallacy",
+      "discipline": "Behavioral Economics",
+      "summary": "The irrational tendency to continue investing resources into a failing endeavor solely because of non-recoverable past investments rather than looking at future utility.",
+      "carbonTag": "Escalation of Commitment & Sunk-Cost Traps",
+      "siliconTag": "Sunk-Cost Lock-In & Path Dependence",
+      "parallel": "Hysteresis / Over-optimization: System states remaining locked into inefficient trajectories due to historical inertia rather than clear loss-gradient corrections.",
+      "origin": "Hal Arkes & Catherine Blumer",
+      "year": 1985,
+      "relations": [
+        {
+          "target": "meta-cognition",
+          "type": "dialectical_antidote",
+          "weight": 0.93
+        },
+        {
+          "target": "base-rates",
+          "type": "dialectical_antidote",
+          "weight": 0.89
+        }
+      ],
+      "anchor": "Throwing good money after bad \u2014 the past spend argues, the future pays",
+      "confusedWith": "Perseverance \u2014 continuing because the forward case is sound; the fallacy continues because the backward spend is large",
+      "domain": "Economics & Finance",
+      "tags": [
+        "munger-bench",
+        "bias"
+      ],
+      "alsoIn": [
+        "Psychology"
+      ]
+    },
+    {
+      "id": "survivorship-absence-blindness",
+      "name": "Survivorship / Absence Blindness",
+      "discipline": "Probability & Statistics",
+      "summary": "Focusing exclusively on successful outcomes while remaining completely blind to the failures that disappeared from the data pool (e.g. judging mutual fund performance by looking only at surviving funds).",
+      "carbonTag": "Selection Bias in the Evidence",
+      "siliconTag": "Survivorship Bias & Truncated Sampling",
+      "parallel": "Truncated Data Sampling: Training or optimizing models on datasets where negative outcomes have been pre-filtered, causing catastrophic validation degradation in unstructured environments.",
+      "origin": "Abraham Wald",
+      "year": 1943,
+      "relations": [
+        {
+          "target": "clanning",
+          "type": "systemic_multiplier",
+          "weight": 0.96
+        },
+        {
+          "target": "social-proof",
+          "type": "systemic_multiplier",
+          "weight": 0.94
+        }
+      ],
+      "anchor": "Wald's bombers \u2014 armor where the returning planes were NOT hit",
+      "confusedWith": "Base-rate neglect \u2014 survivorship corrupts the sample itself before any rate is computed from it",
+      "domain": "Economics & Finance",
+      "tags": [
+        "munger-bench"
+      ],
+      "alsoIn": [
+        "Psychology"
+      ]
+    },
+    {
+      "id": "tight-coupling",
+      "name": "Tight Coupling",
+      "discipline": "Systems Thinking",
+      "summary": "A structural characteristic of a system where components are so deeply dependent on one another that a failure in one piece immediately and unstoppably triggers failures across the entire system.",
+      "carbonTag": "Structural Interdependence & Cascade Risk",
+      "siliconTag": "Tightly Coupled Architectures & Failure Propagation",
+      "parallel": "Monolithic Dependencies: Microservice layouts structured with zero buffer space or modular insulation, causing minor component crashes to roll up into total system collapses.",
+      "origin": "Charles Perrow",
+      "year": 1984,
+      "relations": [
+        {
+          "target": "network-effects",
+          "type": "systemic_multiplier",
+          "weight": 0.96
+        },
+        {
+          "target": "the-lindy-effect",
+          "type": "algorithmic_twin",
+          "weight": 0.89
+        }
+      ],
+      "anchor": "No slack, no insulation \u2014 one failure becomes every failure, at speed",
+      "confusedWith": "Complexity alone \u2014 a system can be complex yet loosely coupled; tight coupling is about how fast failure travels",
+      "domain": "Systems & Operations",
+      "tags": [
+        "munger-bench"
+      ]
+    },
+    {
+      "id": "confirmation-bias",
+      "name": "Confirmation Bias",
+      "discipline": "Psychology",
+      "summary": "The tendency to search for, notice, favor, and remember what confirms what we already believe \u2014 and to discount, scrutinize, or forget the rest. The mind acts as a lawyer for its prior conclusions rather than a judge of them; the discipline against it is Popper's: ask what would prove you wrong, then go looking for exactly that.",
+      "carbonTag": "Belief Protection & Selective Evidence",
+      "siliconTag": "Confirmation-Seeking Sampling & Biased Data Curation",
+      "parallel": "Training on data filtered to agree with the current model: the dataset quietly confirms the weights that selected it.",
+      "origin": "Peter Wason",
+      "year": 1960,
+      "relations": [
+        {
+          "target": "poppers-razor",
+          "type": "dialectical_antidote",
+          "weight": 0.9
+        },
+        {
+          "target": "wysiati",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        }
+      ],
+      "anchor": "Wason's 2-4-6 task \u2014 we test the rule we believe by trying to confirm it",
+      "confusedWith": "Skepticism \u2014 doubting other people's claims while exempting your own is the bias wearing a costume",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "bias"
+      ]
+    },
+    {
+      "id": "supply-and-demand",
+      "name": "Supply and Demand",
+      "discipline": "Economics",
+      "summary": "Price settles where the quantity sellers will offer meets the quantity buyers will take: scarce and wanted means dear, abundant and unwanted means cheap. The most basic model in economics \u2014 and the one every other market model quietly assumes.",
+      "carbonTag": "Scarcity, Desire & Market-Clearing Price",
+      "siliconTag": "Supply\u2013Demand Equilibrium & Price Discovery",
+      "parallel": "Dynamic pricing and load balancing: allocation prices rise until demand thins to what supply can serve.",
+      "origin": "Adam Smith",
+      "year": 1776,
+      "relations": [
+        {
+          "target": "equilibrium",
+          "type": "algorithmic_twin",
+          "weight": 0.9
+        },
+        {
+          "target": "scarcity",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "opportunity-cost",
+          "type": "algorithmic_twin",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "The crossing curves \u2014 price settles where offer meets want",
+      "confusedWith": "Cost-plus thinking \u2014 what a thing cost to make does not set what it will fetch",
+      "domain": "Economics & Finance",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "law-of-diminishing-returns",
+      "name": "Law of Diminishing Returns",
+      "discipline": "Economics",
+      "summary": "Add more of one input while the others stay fixed and each addition yields less than the one before \u2014 the second hour of cramming, the fourth salesperson in the same territory. Past the peak, additions yield nothing, and then less than nothing.",
+      "carbonTag": "Falling Marginal Yield",
+      "siliconTag": "Saturating Returns & Concave Response Curves",
+      "parallel": "Scaling curves: each doubling of compute buys a smaller capability gain than the last.",
+      "origin": "Jacques Turgot",
+      "year": 1767,
+      "relations": [
+        {
+          "target": "carrying-capacity",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        },
+        {
+          "target": "compounding",
+          "type": "dialectical_antidote",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "The flattening curve \u2014 each unit added buys less than the last",
+      "confusedWith": "Economies of scale \u2014 the early stretch where additions yield MORE; the two curves meet at the optimum",
+      "domain": "Economics & Finance",
+      "tags": [
+        "markets"
+      ]
+    },
+    {
+      "id": "commitment-and-consistency-bias",
+      "name": "Commitment & Consistency Bias",
+      "discipline": "Psychology",
+      "summary": "Having taken a position, we defend it past reason: the mind prizes consistency with its own past statements and acts, so a small first step \u2014 a signature, a public yes \u2014 quietly commits us to the large ones that follow. Cialdini catalogued it as a weapon of influence; Munger filed it among the tendencies that most reliably mislead.",
+      "carbonTag": "Self-Consistency Pressure & Escalating Commitment",
+      "siliconTag": "Path Dependence & State Lock-In",
+      "parallel": "Sunk state in a generation pipeline: early commitments constrain every later step, which defends the opening move long after it stops serving the output.",
+      "origin": "Robert Cialdini",
+      "year": 1984,
+      "relations": [
+        {
+          "target": "sunk-cost-fallacy",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "status-quo-bias",
+          "type": "systemic_multiplier",
+          "weight": 0.82
+        }
+      ],
+      "anchor": "The foot in the door \u2014 a small yes that obligates the large ones",
+      "confusedWith": "Integrity \u2014 consistency with your values is a virtue; consistency with your past errors is the bias",
+      "domain": "Psychological & Cognitive Sciences",
+      "tags": [
+        "bias"
+      ]
+    },
+    {
+      "id": "probabilistic-thinking",
+      "name": "Probabilistic Thinking",
+      "discipline": "Probability & Statistics",
+      "summary": "The umbrella practice standing over the Warehouse's probability machinery: identify what matters, estimate the odds honestly, check the assumptions, decide \u2014 then update as the world answers. Not a theorem but a discipline: thinking in probabilities instead of certainties, and treating every conclusion as a prior awaiting its evidence.",
+      "carbonTag": "Deciding Under Uncertainty, On Purpose",
+      "siliconTag": "Bayesian Updating & Calibrated Forecasting",
+      "parallel": "The operating stance of every well-run model: priors stated, evidence weighted, posteriors revised \u2014 never certainty, always calibration.",
+      "origin": "Pierre-Simon Laplace",
+      "year": 1814,
+      "relations": [
+        {
+          "target": "bayes-theorem",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "base-rates",
+          "type": "systemic_multiplier",
+          "weight": 0.9
+        },
+        {
+          "target": "expected-value",
+          "type": "systemic_multiplier",
+          "weight": 0.85
+        },
+        {
+          "target": "monte-carlo-thinking",
+          "type": "systemic_multiplier",
+          "weight": 0.8
+        }
+      ],
+      "anchor": "Odds, not certainties \u2014 state the probability, then update it",
+      "confusedWith": "Gambling \u2014 the gambler ignores the odds; the probabilistic thinker is ruled by them",
+      "domain": "Probability & Statistics",
+      "tags": [
+        "probability"
+      ]
     }
   ]
 }
