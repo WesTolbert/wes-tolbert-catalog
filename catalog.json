@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T01:17:17Z",
+  "updatedAt": "2026-12-07T21:17:47Z",
   "categories": [
     {
       "id": "books",
@@ -3183,6 +3183,7 @@
           "url": "https://www.mygiftstop.com/products/watches-citizen-jy8030-83e-navihawk-a-t"
         }
       ],
+      "price": 695,
       "specs": [
         {
           "label": "Reference",
@@ -3193,32 +3194,72 @@
           "value": "Promaster Navihawk A-T"
         },
         {
-          "label": "Movement",
-          "value": "Eco-Drive, radio-controlled atomic timekeeping"
+          "label": "Movement family",
+          "value": "Solar quartz (Eco-Drive), radio-controlled atomic timekeeping"
         },
         {
           "label": "Calibre",
-          "value": "U680 \u2014 powered by any light, world time in 43 cities"
+          "value": "U680"
+        },
+        {
+          "label": "Power reserve",
+          "value": "Light-powered; reserve indicator on dial"
+        },
+        {
+          "label": "Jewels",
+          "value": "Not stated"
         },
         {
           "label": "Case",
-          "value": "Silver-tone stainless steel, 48mm \u00d7 15.5mm, pilot's rotating slide rule dial ring"
+          "value": "Silver-tone stainless steel \u00b7 48 \u00d7 15.5mm"
         },
         {
-          "label": "Dial",
-          "value": "Black, analog-digital, perpetual calendar, power reserve indicator"
+          "label": "Case shape",
+          "value": "Round"
         },
         {
-          "label": "Bracelet / Strap",
-          "value": "Stainless steel mesh bracelet, deployant clasp"
+          "label": "Bezel",
+          "value": "Pilot's rotating slide-rule ring"
+        },
+        {
+          "label": "Crown",
+          "value": "Promaster crown; type not stated"
         },
         {
           "label": "Crystal",
           "value": "Anti-reflective mineral crystal"
         },
         {
-          "label": "Water Resistance",
+          "label": "Case back",
+          "value": "Not stated"
+        },
+        {
+          "label": "Water resistance",
           "value": "200m (20 bar)"
+        },
+        {
+          "label": "Dial",
+          "value": "Black analog-digital"
+        },
+        {
+          "label": "Dial finish",
+          "value": "Not yet classified"
+        },
+        {
+          "label": "Complications",
+          "value": "World time in 43 cities, perpetual calendar, dual alarms, 1/100-second chronograph"
+        },
+        {
+          "label": "Bracelet / Strap",
+          "value": "Stainless steel mesh bracelet"
+        },
+        {
+          "label": "Clasp / Buckle",
+          "value": "Deployant clasp"
+        },
+        {
+          "label": "Lugs",
+          "value": "23mm between lugs; style not yet classified"
         },
         {
           "label": "Condition",
@@ -3343,6 +3384,7 @@
         }
       ],
       "video": "/media/video/bulova-precisionist-x",
+      "price": 1425,
       "specs": [
         {
           "label": "Reference",
@@ -3353,32 +3395,72 @@
           "value": "Precisionist X Special Edition (10th Anniversary)"
         },
         {
-          "label": "Movement",
-          "value": "High-performance quartz, eight-hand chronograph"
+          "label": "Movement family",
+          "value": "Quartz \u2014 high-performance, eight-hand chronograph"
         },
         {
           "label": "Calibre",
-          "value": "NN50 \u2014 1/1000-second chronograph, calendar"
+          "value": "NN50"
+        },
+        {
+          "label": "Power reserve",
+          "value": "Battery quartz"
+        },
+        {
+          "label": "Jewels",
+          "value": "8"
         },
         {
           "label": "Case",
-          "value": "Rose gold-tone stainless steel with grey Damascus steel top ring, 44.5mm \u00d7 17.55mm"
+          "value": "Rose gold-tone stainless steel, grey Damascus steel top ring \u00b7 44.5 \u00d7 17.55mm"
         },
         {
-          "label": "Dial",
-          "value": "Black, calendar window, exhibition aperture, luminous accents"
+          "label": "Case shape",
+          "value": "Round"
         },
         {
-          "label": "Bracelet / Strap",
-          "value": "Brown leather strap, deployant buckle"
+          "label": "Bezel",
+          "value": "Grey Damascus steel top ring, fixed"
+        },
+        {
+          "label": "Crown",
+          "value": "Not yet classified"
         },
         {
           "label": "Crystal",
           "value": "Curved sapphire, anti-reflective"
         },
         {
-          "label": "Water Resistance",
+          "label": "Case back",
+          "value": "Screw-down case back"
+        },
+        {
+          "label": "Water resistance",
           "value": "50m"
+        },
+        {
+          "label": "Dial",
+          "value": "Black, calendar window, exhibition aperture, luminous accents"
+        },
+        {
+          "label": "Dial finish",
+          "value": "Not yet classified"
+        },
+        {
+          "label": "Complications",
+          "value": "1/1000-second chronograph, calendar"
+        },
+        {
+          "label": "Bracelet / Strap",
+          "value": "Brown leather strap"
+        },
+        {
+          "label": "Clasp / Buckle",
+          "value": "Deployant buckle"
+        },
+        {
+          "label": "Lugs",
+          "value": "Not yet classified"
         },
         {
           "label": "Condition",
@@ -3497,32 +3579,72 @@
           "value": "Seiko 5 Sports (SKX series)"
         },
         {
-          "label": "Movement",
+          "label": "Movement family",
           "value": "Automatic with manual winding"
         },
         {
           "label": "Calibre",
-          "value": "4R36 \u2014 24 jewels, ~41-hour power reserve"
+          "value": "4R36"
+        },
+        {
+          "label": "Power reserve",
+          "value": "~41 hours"
+        },
+        {
+          "label": "Jewels",
+          "value": "24"
         },
         {
           "label": "Case",
-          "value": "Stainless steel, 42.5mm \u00d7 13.4mm"
+          "value": "Stainless steel \u00b7 42.5 \u00d7 13.4mm"
         },
         {
-          "label": "Dial",
-          "value": "Blue sunray, day/date, LumiBrite hands and markers"
+          "label": "Case shape",
+          "value": "Round"
         },
         {
-          "label": "Bracelet / Strap",
-          "value": "Stainless steel bracelet, three-fold clasp"
+          "label": "Bezel",
+          "value": "Blue unidirectional rotating bezel"
+        },
+        {
+          "label": "Crown",
+          "value": "Not yet classified"
         },
         {
           "label": "Crystal",
           "value": "Hardlex"
         },
         {
-          "label": "Water Resistance",
+          "label": "Case back",
+          "value": "See-through screw case back"
+        },
+        {
+          "label": "Water resistance",
           "value": "100m (10 bar)"
+        },
+        {
+          "label": "Dial",
+          "value": "Blue, day/date, LumiBrite hands and markers"
+        },
+        {
+          "label": "Dial finish",
+          "value": "Blue sunray"
+        },
+        {
+          "label": "Complications",
+          "value": "Day and date"
+        },
+        {
+          "label": "Bracelet / Strap",
+          "value": "Stainless steel bracelet"
+        },
+        {
+          "label": "Clasp / Buckle",
+          "value": "Three-fold clasp with secure lock, push button release"
+        },
+        {
+          "label": "Lugs",
+          "value": "22mm between lugs; style not yet classified"
         },
         {
           "label": "Condition",
@@ -3571,32 +3693,72 @@
           "value": "Khaki Field"
         },
         {
-          "label": "Movement",
+          "label": "Movement family",
           "value": "Mechanical, hand-wound"
         },
         {
           "label": "Calibre",
-          "value": "H-50 \u2014 80-hour power reserve, Nivachron balance spring"
+          "value": "H-50 \u2014 Nivachron balance spring"
+        },
+        {
+          "label": "Power reserve",
+          "value": "80 hours"
+        },
+        {
+          "label": "Jewels",
+          "value": "Not stated"
         },
         {
           "label": "Case",
-          "value": "Matt stainless steel, 38mm \u00d7 9.5mm"
+          "value": "Matt stainless steel \u00b7 38 \u00d7 9.5mm"
         },
         {
-          "label": "Dial",
-          "value": "Black, luminous numerals and indexes"
+          "label": "Case shape",
+          "value": "Round"
         },
         {
-          "label": "Bracelet / Strap",
-          "value": "Green NATO strap, 20mm lugs"
+          "label": "Bezel",
+          "value": "Not stated"
+        },
+        {
+          "label": "Crown",
+          "value": "Not yet classified"
         },
         {
           "label": "Crystal",
           "value": "Sapphire"
         },
         {
-          "label": "Water Resistance",
+          "label": "Case back",
+          "value": "Not stated"
+        },
+        {
+          "label": "Water resistance",
           "value": "50m (5 bar)"
+        },
+        {
+          "label": "Dial",
+          "value": "Black, luminous numerals and indexes"
+        },
+        {
+          "label": "Dial finish",
+          "value": "Not yet classified"
+        },
+        {
+          "label": "Complications",
+          "value": "None \u2014 hours, minutes, seconds"
+        },
+        {
+          "label": "Bracelet / Strap",
+          "value": "Green NATO strap"
+        },
+        {
+          "label": "Clasp / Buckle",
+          "value": "Not stated"
+        },
+        {
+          "label": "Lugs",
+          "value": "20mm between lugs; style not yet classified"
         },
         {
           "label": "Condition",
@@ -3640,32 +3802,72 @@
           "value": "Chronomaster Original"
         },
         {
-          "label": "Movement",
+          "label": "Movement family",
           "value": "Automatic chronograph, 1/10th-second"
         },
         {
           "label": "Calibre",
-          "value": "El Primero 3600 \u2014 36,000 VpH (5 Hz), 60-hour power reserve"
+          "value": "El Primero 3600 \u2014 36,000 VpH (5 Hz)"
+        },
+        {
+          "label": "Power reserve",
+          "value": "60 hours"
+        },
+        {
+          "label": "Jewels",
+          "value": "Not stated"
         },
         {
           "label": "Case",
-          "value": "Stainless steel, 38mm \u00d7 12.6mm"
+          "value": "Stainless steel \u00b7 38 \u00d7 12.6mm"
+        },
+        {
+          "label": "Case shape",
+          "value": "Round"
+        },
+        {
+          "label": "Bezel",
+          "value": "Bezel-less design"
+        },
+        {
+          "label": "Crown",
+          "value": "Not yet classified"
+        },
+        {
+          "label": "Crystal",
+          "value": "Sapphire"
+        },
+        {
+          "label": "Case back",
+          "value": "Sapphire exhibition"
+        },
+        {
+          "label": "Water resistance",
+          "value": "50m (5 bar)"
         },
         {
           "label": "Dial",
-          "value": "Silver-toned with tri-colour counters"
+          "value": "Tri-colour counters"
+        },
+        {
+          "label": "Dial finish",
+          "value": "Not yet classified"
+        },
+        {
+          "label": "Complications",
+          "value": "1/10th-second chronograph"
         },
         {
           "label": "Bracelet / Strap",
           "value": "Blue calfskin leather strap"
         },
         {
-          "label": "Crystal",
-          "value": "Sapphire, sapphire case back"
+          "label": "Clasp / Buckle",
+          "value": "Not stated"
         },
         {
-          "label": "Water Resistance",
-          "value": "50m (5 bar)"
+          "label": "Lugs",
+          "value": "Faceted lugs; width not stated"
         },
         {
           "label": "Condition",
@@ -3709,32 +3911,72 @@
           "value": "Calatrava"
         },
         {
-          "label": "Movement",
-          "value": "Manual winding, small seconds"
+          "label": "Movement family",
+          "value": "Manual winding"
         },
         {
           "label": "Calibre",
-          "value": "30-255 PS \u2014 65-hour power reserve, twin barrels, Patek Philippe Seal"
+          "value": "30-255 PS \u2014 twin barrels, Patek Philippe Seal"
+        },
+        {
+          "label": "Power reserve",
+          "value": "65 hours"
+        },
+        {
+          "label": "Jewels",
+          "value": "27"
         },
         {
           "label": "Case",
-          "value": "18k rose gold, 39mm \u00d7 8.08mm, Clous de Paris hobnail bezel"
+          "value": "18k rose gold \u00b7 39 \u00d7 8.08mm"
         },
         {
-          "label": "Dial",
-          "value": "Silvery grained, gold applied hour markers"
+          "label": "Case shape",
+          "value": "Round"
         },
         {
-          "label": "Bracelet / Strap",
-          "value": "Alligator leather, shiny chocolate brown, rose gold prong buckle"
+          "label": "Bezel",
+          "value": "Clous de Paris hobnail bezel"
+        },
+        {
+          "label": "Crown",
+          "value": "Not yet classified"
         },
         {
           "label": "Crystal",
-          "value": "Sapphire, sapphire case back"
+          "value": "Sapphire"
         },
         {
-          "label": "Water Resistance",
+          "label": "Case back",
+          "value": "Sapphire exhibition"
+        },
+        {
+          "label": "Water resistance",
           "value": "30m"
+        },
+        {
+          "label": "Dial",
+          "value": "Silvery, gold applied hour markers"
+        },
+        {
+          "label": "Dial finish",
+          "value": "Silvery grained"
+        },
+        {
+          "label": "Complications",
+          "value": "Small seconds"
+        },
+        {
+          "label": "Bracelet / Strap",
+          "value": "Alligator leather, shiny chocolate brown"
+        },
+        {
+          "label": "Clasp / Buckle",
+          "value": "Rose gold prong buckle"
+        },
+        {
+          "label": "Lugs",
+          "value": "Not yet classified"
         },
         {
           "label": "Condition",
@@ -3784,32 +4026,72 @@
           "value": "Seamaster Diver 300M"
         },
         {
-          "label": "Movement",
+          "label": "Movement family",
           "value": "Automatic, Co-Axial Master Chronometer (METAS)"
         },
         {
           "label": "Calibre",
-          "value": "Omega 8800 \u2014 55-hour power reserve, resistant to 15,000 gauss"
+          "value": "Omega 8800 \u2014 resistant to 15,000 gauss"
+        },
+        {
+          "label": "Power reserve",
+          "value": "55 hours"
+        },
+        {
+          "label": "Jewels",
+          "value": "Not stated"
         },
         {
           "label": "Case",
-          "value": "Stainless steel, 42mm, black ceramic bezel, helium escape valve"
+          "value": "Stainless steel \u00b7 42 \u00d7 13.56mm"
         },
         {
-          "label": "Dial",
-          "value": "Black ceramic, laser-engraved wave pattern, date at 6"
+          "label": "Case shape",
+          "value": "Round"
         },
         {
-          "label": "Bracelet / Strap",
-          "value": "Stainless steel bracelet"
+          "label": "Bezel",
+          "value": "Black ceramic unidirectional rotating dive bezel"
+        },
+        {
+          "label": "Crown",
+          "value": "Screw-in crown; helium escape valve"
         },
         {
           "label": "Crystal",
           "value": "Sapphire"
         },
         {
-          "label": "Water Resistance",
+          "label": "Case back",
+          "value": "Sapphire exhibition (transparent caseback)"
+        },
+        {
+          "label": "Water resistance",
           "value": "300m (30 bar)"
+        },
+        {
+          "label": "Dial",
+          "value": "Black ceramic, laser-engraved wave pattern, date at 6"
+        },
+        {
+          "label": "Dial finish",
+          "value": "Ceramic, wave-engraved"
+        },
+        {
+          "label": "Complications",
+          "value": "Date; helium escape valve"
+        },
+        {
+          "label": "Bracelet / Strap",
+          "value": "Stainless steel bracelet"
+        },
+        {
+          "label": "Clasp / Buckle",
+          "value": "Foldover clasp with comfort setting and diver extension"
+        },
+        {
+          "label": "Lugs",
+          "value": "20mm between lugs; style not yet classified"
         },
         {
           "label": "Condition",
