@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T22:01:35Z",
+ "updatedAt": "2026-12-08T01:14:11Z",
  "categories": [
   {
    "id": "books",
@@ -4924,6 +4924,8 @@
      "weight": 0.95
     }
    ],
+   "anchor": "Turn the problem around — list how to guarantee failure, then refuse each item on the list",
+   "confusedWith": "Second-Order Thinking — second-order asks what happens next; inversion asks what must be avoided, and works backward from ruin",
    "domain": "Logic & First Principles",
    "tags": [
     "core"
@@ -4975,6 +4977,8 @@
      "weight": 0.95
     }
    ],
+   "anchor": "Entities are not to be multiplied beyond necessity — hold the leanest explanation first, and let evidence fatten it",
+   "confusedWith": "Einstein's Razor — Occam prefers fewest assumptions; Einstein demands simplest that still explains everything, no simpler",
    "domain": "Philosophy & Epistemology",
    "tags": [
     "razors",
@@ -5100,6 +5104,8 @@
      "weight": 0.92
     }
    ],
+   "anchor": "Know the boundary of what you understand — the size matters less than knowing where the fence runs",
+   "confusedWith": "Overconfidence — the circle is a discipline about limits; overconfidence is the failure to see them",
    "domain": "Epistemology & Decision Theory",
    "tags": [
     "core"
@@ -6208,6 +6214,8 @@
      "weight": 0.93
     }
    ],
+   "anchor": "Structure produces behavior — loops, stocks, and delays, not isolated events",
+   "confusedWith": "Iceberg Model — the iceberg is a diagnostic picture (events→patterns→structure); systems thinking is the whole discipline that picture serves",
    "domain": "Systems Dynamics",
    "tags": [
     "systems-toolkit",
@@ -6410,6 +6418,8 @@
      "weight": 0.8
     }
    ],
+   "anchor": "Good feeling reads as low risk and high benefit; bad feeling flips both — the gut grades before the numbers arrive",
+   "confusedWith": "Availability Heuristic — availability judges by what comes to mind; affect judges by how it feels",
    "domain": "Psychological & Cognitive Sciences",
    "tags": [
     "bias"
@@ -6432,6 +6442,8 @@
      "weight": 0.82
     }
    ],
+   "anchor": "The agent's incentives are not the principal's — the gap is paid in monitoring, bonding, and residual loss",
+   "confusedWith": "Moral Hazard — moral hazard is hidden action after the contract; agency costs are the full bill for the principal–agent split, hidden action included",
    "domain": "Economics & Governance",
    "tags": [
     "markets"
@@ -6459,6 +6471,8 @@
      "weight": 0.87
     }
    ],
+   "anchor": "The mind demands a story for noise — a cause is manufactured where only chance was present",
+   "confusedWith": "Narrative Fallacy — near-twin: narrative fallacy is the flawed story itself; this is the compulsion that keeps demanding one",
    "domain": "Psychological & Cognitive Sciences",
    "tags": [
     "core"
@@ -6481,6 +6495,8 @@
      "weight": 0.88
     }
    ],
+   "anchor": "Only variety can absorb variety — the controller must be at least as varied as the disturbance",
+   "confusedWith": "Feedback Loops — a loop is the mechanism; requisite variety is the capacity condition the loop must meet to hold",
    "domain": "Systems & Cybernetics",
    "tags": [
     "systems"
@@ -6503,6 +6519,8 @@
      "weight": 0.94
     }
    ],
+   "anchor": "The product feeds the reaction — output becomes input, and growth accelerates itself",
+   "confusedWith": "Feedback Loops (positive) — autocatalysis is the chemical original: the catalyst is manufactured by the reaction itself, not merely amplified by it",
    "domain": "Chemistry & Complex Systems",
    "tags": [
     "systems"
@@ -6525,6 +6543,8 @@
      "weight": 0.86
     }
    ],
+   "anchor": "The new gale dismantles the old structure — capitalism advances by demolishing its own arrangements",
+   "confusedWith": "Disruptive Innovation — Christensen's entrant undercuts from below; Schumpeter's gale is the system-wide churn, incumbents included",
    "domain": "Economics & Innovation",
    "tags": [
     "markets"
@@ -6547,6 +6567,8 @@
      "weight": 0.88
     }
    ],
+   "anchor": "Push an equilibrium and it pushes back — the system shifts to partially undo the disturbance",
+   "confusedWith": "Equilibrium — equilibrium is the resting state; Le Chatelier is its response when disturbed",
    "domain": "Physics & Physical Chemistry",
    "tags": [
     "systems"
@@ -6569,6 +6591,8 @@
      "weight": 0.95
     }
    ],
+   "anchor": "It is a year from now and the project has failed — write the obituary before you launch",
+   "confusedWith": "Inversion — inversion avoids ruin in general; the pre-mortem is inversion staged as a team exercise on one plan, failure assumed as fact",
    "domain": "Strategic Management & Cognitive Sciences",
    "tags": [
     "core"
@@ -6591,6 +6615,8 @@
      "weight": 0.93
     }
    ],
+   "anchor": "Duplicate the part whose failure you cannot afford — reliability from unreliable components",
+   "confusedWith": "Margin of Safety — margin of safety is slack in a single estimate; redundancy is parallel copies that vote or take over",
    "domain": "Systems & Operations",
    "tags": [
     "core"
@@ -6647,6 +6673,8 @@
      "weight": 0.78
     }
    ],
+   "anchor": "Memory keeps the peak and the end, and lets duration go — we judge the story, not the sum",
+   "confusedWith": "Hindsight Bias — hindsight rewrites what we knew; the remembering self rewrites how it felt, by peak and ending",
    "domain": "Psychological & Cognitive Sciences",
    "tags": [
     "mind"
@@ -6669,6 +6697,8 @@
      "weight": 0.86
     }
    ],
+   "anchor": "Division of labor makes the pin factory — output rises as tasks narrow, until coordination eats the gain",
+   "confusedWith": "Comparative Advantage — comparative advantage is who should produce; scale vs. specialization is how production is organized",
    "domain": "Economics, Business & Systems",
    "tags": [
     "markets"
@@ -6691,6 +6721,8 @@
      "weight": 0.84
     }
    ],
+   "anchor": "What is, is preferred — change is coded as loss before it is weighed as gain",
+   "confusedWith": "Loss Aversion — loss aversion is the engine (losses loom larger); status-quo bias is the resulting preference for the current state",
    "domain": "Psychological & Cognitive Sciences",
    "tags": [
     "core",
@@ -6719,6 +6751,8 @@
      "weight": 0.92
     }
    ],
+   "anchor": "A dollar today outranks a dollar tomorrow — it can be put to work in between",
+   "confusedWith": "Opportunity Cost — opportunity cost prices the forgone alternative; time value prices the wait itself",
    "domain": "Economics & Finance",
    "tags": [
     "markets"
@@ -6741,6 +6775,8 @@
      "weight": 0.82
     }
    ],
+   "anchor": "Each herdsman gains the whole animal; the pasture pays — private gain, shared ruin",
+   "confusedWith": "Prisoner's Dilemma — the dilemma is two players, one round; the commons is many actors drawing down a shared stock over time",
    "domain": "Economics & Game Theory",
    "tags": [
     "game-theory"
@@ -6766,6 +6802,8 @@
      "weight": 0.91
     }
    ],
+   "anchor": "What you see is all there is — System 1 builds the best story from the evidence at hand and never asks what is missing",
+   "confusedWith": "Availability Heuristic — availability overweights what is recalled; WYSIATI is the deeper fault: absence is not even registered",
    "domain": "Psychological & Cognitive Sciences",
    "tags": [
     "core",
@@ -6789,6 +6827,8 @@
      "weight": 0.88
     }
    ],
+   "anchor": "Decision time grows with the log of choices — every added option taxes, but at a diminishing rate",
+   "confusedWith": "Cognitive Switching Penalty — switching is the cost of changing tasks; Hick's is the cost of choosing among options at all",
    "domain": "Cognitive Science & HCI",
    "tags": [
     "design-laws",
@@ -6812,6 +6852,8 @@
      "weight": 0.82
     }
    ],
+   "anchor": "Time to target rises with distance, falls with width — big and near beats small and far",
+   "confusedWith": "Hick's Law — Hick's prices deciding; Fitts prices moving. One is the choice, the other the reach",
    "domain": "Ergonomics & Human Factors",
    "tags": [
     "design-laws"
@@ -6834,6 +6876,8 @@
      "weight": 0.89
     }
    ],
+   "anchor": "Users live on other sites — they arrive expecting yours to work the way those do",
+   "confusedWith": "Mere-Exposure Effect — exposure breeds liking; Jakob's is expectation transfer: convention is a promise users collect on",
    "domain": "Human-Computer Interaction",
    "tags": [
     "design-laws"
@@ -6856,6 +6900,8 @@
      "weight": 0.91
     }
    ],
+   "anchor": "Near things belong together — spacing is a grouping signal stronger than borders",
+   "confusedWith": "Law of Similarity — proximity groups by distance; similarity groups by resemblance. Same cluster, different cue",
    "domain": "Gestalt Psychology",
    "tags": [
     "design-laws"
@@ -6878,6 +6924,8 @@
      "weight": 0.88
     }
    ],
+   "anchor": "Seven, plus or minus two — working memory holds chunks, not items, and the shelf is short",
+   "confusedWith": "Cognitive Switching Penalty — Miller's is capacity of the shelf; switching is the cost of restocking it",
    "domain": "Cognitive Psychology",
    "tags": [
     "design-laws",
@@ -6901,6 +6949,8 @@
      "weight": 0.8
     }
    ],
+   "anchor": "Under 400 milliseconds the machine feels like an extension of thought; above it, attention leaks",
+   "confusedWith": "Fitts's Law — Fitts is the hand's travel time; Doherty is the system's reply time and what it does to engagement",
    "domain": "Computer Systems & HCI",
    "tags": [
     "design-laws"
@@ -6923,6 +6973,8 @@
      "weight": 0.85
     }
    ],
+   "anchor": "The odd one out is remembered — difference is a memory hook",
+   "confusedWith": "Serial Position Effect — serial position remembers by place in line; von Restorff remembers by standing apart from the line",
    "domain": "Cognitive Psychology",
    "tags": [
     "design-laws"
@@ -6945,6 +6997,8 @@
      "weight": 0.93
     }
    ],
+   "anchor": "First and last are kept; the middle is lost — primacy and recency guard the ends",
+   "confusedWith": "Zeigarnik Effect — Zeigarnik keeps the unfinished; serial position keeps the ends, finished or not",
    "domain": "Cognitive Psychology",
    "tags": [
     "design-laws"
@@ -6967,6 +7021,8 @@
      "weight": 0.83
     }
    ],
+   "anchor": "The unfinished task stays open in memory — completion closes the loop and lets it fade",
+   "confusedWith": "Serial Position Effect — position governs recall of a list; Zeigarnik governs recall of an interrupted intention",
    "domain": "Cognitive Psychology",
    "tags": [
     "design-laws"
@@ -6989,6 +7045,8 @@
      "weight": 0.95
     }
    ],
+   "anchor": "Perception settles on the simplest stable form the stimulus allows — good figure wins",
+   "confusedWith": "Occam's Razor — Occam is a rule for choosing explanations; Prägnanz is perception doing the same unbidden, before thought",
    "domain": "Gestalt Psychology",
    "tags": [
     "design-laws"
@@ -7011,6 +7069,8 @@
      "weight": 0.91
     }
    ],
+   "anchor": "Like things belong together — shared color, shape, or size reads as one group",
+   "confusedWith": "Law of Proximity — similarity groups by resemblance even across distance; proximity groups by nearness even among strangers",
    "domain": "Gestalt Psychology",
    "tags": [
     "design-laws"
@@ -7033,6 +7093,8 @@
      "weight": 0.86
     }
    ],
+   "anchor": "What a line or boundary joins, the eye reads as one — connection outranks proximity and similarity",
+   "confusedWith": "Law of Proximity — connected elements group even when far apart and unlike; the connector is the strongest cue of the three",
    "domain": "Gestalt Psychology",
    "tags": [
     "design-laws"
@@ -7055,6 +7117,8 @@
      "weight": 0.92
     }
    ],
+   "anchor": "Complexity is conserved — it can be moved between user and system, never destroyed",
+   "confusedWith": "Goodhart's Law — Goodhart is a measure corrupted by targeting; Tesler is complexity relocated, not removed",
    "domain": "Software Engineering & HCI",
    "tags": [
     "design-laws"
@@ -7077,6 +7141,8 @@
      "weight": 0.87
     }
    ],
+   "anchor": "Be conservative in what you send, liberal in what you accept — strict out, forgiving in",
+   "confusedWith": "Tight Coupling — tight coupling makes systems brittle together; Postel's robustness is the discipline that loosens the joint",
    "domain": "Network Engineering & Architecture",
    "tags": [
     "systems"
@@ -7099,6 +7165,8 @@
      "weight": 0.86
     }
    ],
+   "anchor": "Work expands to fill the time allotted — the deadline is a container, and work is a gas",
+   "confusedWith": "Sunk Cost Fallacy — sunk cost keeps pouring into the past; Parkinson's is time swelling to meet its allowance",
    "domain": "Organizational Dynamics & Systems",
    "tags": [
     "systems"
@@ -7179,6 +7247,8 @@
      "weight": 0.96
     }
    ],
+   "anchor": "From true premises, the conclusion cannot fail — necessity flows downward",
+   "confusedWith": "Inductive Thinking — induction generalizes upward from cases and can be wrong; deduction descends from premises and, if valid, cannot",
    "domain": "Formal Logic & Mathematics",
    "tags": [
     "core"
@@ -9135,6 +9205,8 @@
      "weight": 0.89
     }
    ],
+   "anchor": "Behavior is shaped by its consequences — reinforced acts recur, punished acts fade",
+   "confusedWith": "Incentives — incentives is the general economics of motivation; operant conditioning is the laboratory mechanism, consequence by consequence",
    "domain": "Economics & Finance",
    "tags": [
     "munger-bench"
