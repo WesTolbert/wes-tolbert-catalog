@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T01:14:11Z",
+ "updatedAt": "2026-12-15T23:11:59Z",
  "categories": [
   {
    "id": "books",
@@ -2999,6 +2999,501 @@
    },
    "bestFor": "Liberian history, faith under fire, and a legacy carried home",
    "price": 30
+  },
+  {
+   "id": "longitude",
+   "title": "Longitude: The True Story of a Lone Genius Who Solved the Greatest Scientific Problem of His Time",
+   "author": "Dava Sobel",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "History",
+    "Science"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/080271529X.01._SCLZZZZZZZ_.jpg",
+   "description": "The founding story of precision time. For centuries, sailors could measure latitude but not longitude, and ships paid for the gap in wrecks. Sobel tells how John Harrison, a lone clockmaker working against the scientific establishment, solved the problem with a timepiece accurate enough to carry Greenwich time across an ocean. Still the best first book in horology.",
+   "amazonUrl": "https://www.amazon.com/dp/080271529X",
+   "list": "new-arrival",
+   "mentalModels": [
+    "first-principles",
+    "incentives"
+   ],
+   "year": 1995,
+   "modelTakeaway": {
+    "model": "first-principles",
+    "line": "The establishment wanted astronomy; Harrison asked what the problem actually required \u2014 a clock that kept time at sea \u2014 and built to the requirement, not the consensus."
+   },
+   "bestFor": "The first book on the horology shelf",
+   "isbn13": "9780802715296"
+  },
+  {
+   "id": "hands-of-time",
+   "title": "Hands of Time: A Watchmaker's History",
+   "author": "Rebecca Struthers",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "History",
+    "Craft"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0063048701.01._SCLZZZZZZZ_.jpg",
+   "description": "A master watchmaker's history of time, told from the bench rather than the archive. Struthers \u2014 a watchmaker and historian \u2014 traces how human beings have measured, kept, and worn time, and what each era's instruments say about the people who made them. History with grease under its fingernails.",
+   "amazonUrl": "https://www.amazon.com/dp/0063048701",
+   "list": "new-arrival",
+   "mentalModels": [
+    "the-lindy-effect",
+    "systems-thinking"
+   ],
+   "year": 2023,
+   "modelTakeaway": {
+    "model": "the-lindy-effect",
+    "line": "Every era's timekeeper that survived did so because it worked. Struthers reads the survivors \u2014 and the bench knowledge inside them compounds across centuries."
+   },
+   "bestFor": "Horology history from the maker's bench",
+   "isbn13": "9780063048706"
+  },
+  {
+   "id": "timekeepers",
+   "title": "Timekeepers: How the World Became Obsessed with Time",
+   "author": "Simon Garfield",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "History",
+    "Culture"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1782113215.01._SCLZZZZZZZ_.jpg",
+   "description": "The macro-story behind the hobby. Garfield follows our obsession with time from early clocks to atomic precision \u2014 how measuring time more exactly changed work, travel, sport, and the shape of an ordinary day. The watch on your wrist is the small end of a very large story; this is the large end.",
+   "amazonUrl": "https://www.amazon.com/dp/1782113215",
+   "list": "new-arrival",
+   "mentalModels": [
+    "systems-thinking",
+    "feedback-loops"
+   ],
+   "year": 2016,
+   "modelTakeaway": {
+    "model": "feedback-loops",
+    "line": "Better clocks made schedules possible; schedules made better clocks necessary. Garfield shows the loop that turned time from a season into a second hand."
+   },
+   "bestFor": "Why the modern world runs on the clock",
+   "isbn13": "9781782113218"
+  },
+  {
+   "id": "a-grand-complication",
+   "title": "A Grand Complication: The Race to Build the World's Most Legendary Watch",
+   "author": "Stacy Perman",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "History",
+    "Patek Philippe"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1439190097.01._SCLZZZZZZZ_.jpg",
+   "description": "The race to build the world's most legendary watch. In the 1920s, banker Henry Graves Jr. commissioned Patek Philippe to build a watch more complicated than any other \u2014 and James Ward Packard answered. Perman tells the duel of the collectors and the craftsmen who spent years inside a single movement. Ambition, measured in complications.",
+   "amazonUrl": "https://www.amazon.com/dp/1439190097",
+   "list": "new-arrival",
+   "mentalModels": [
+    "incentives",
+    "scarcity"
+   ],
+   "year": 2013,
+   "modelTakeaway": {
+    "model": "incentives",
+    "line": "Two rich men, one title \u2014 most complicated watch in the world. Perman shows what unlimited incentive does to craftsmanship: it buys years of a master's life."
+   },
+   "bestFor": "The Graves Supercomplication, told as a race",
+   "isbn13": "9781439190098"
+  },
+  {
+   "id": "watchmaking",
+   "title": "Watchmaking",
+   "author": "George Daniels",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Craft",
+    "Watchmaking"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0856677043.01._SCLZZZZZZZ_.jpg",
+   "description": "The definitive text on making a watch entirely by hand. George Daniels \u2014 the greatest watchmaker of his century \u2014 sets down the whole craft: design, construction, finishing, and the standards a handmade watch must meet. Every serious shelf begins here, because every serious maker did.",
+   "amazonUrl": "https://www.amazon.com/dp/0856677043",
+   "list": "new-arrival",
+   "mentalModels": [
+    "first-principles",
+    "circle-of-competence"
+   ],
+   "year": 1981,
+   "modelTakeaway": {
+    "model": "first-principles",
+    "line": "Daniels did not inherit a method; he derived one, part by part, from what a watch must do. First principles with a lathe."
+   },
+   "bestFor": "The definitive handmade-watchmaking text",
+   "isbn13": "9780856677045"
+  },
+  {
+   "id": "all-in-good-time",
+   "title": "All in Good Time: Reflections of a Watchmaker",
+   "author": "George Daniels",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Craft",
+    "Memoir"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0856676802.01._SCLZZZZZZZ_.jpg",
+   "description": "The master's reflections \u2014 the philosophy behind the craft. Where Watchmaking is the method, All in Good Time is the man: Daniels on his life, his standards, his contempt for shortcuts, and why a watch made properly is a moral act before it is a mechanical one.",
+   "amazonUrl": "https://www.amazon.com/dp/0856676802",
+   "list": "new-arrival",
+   "mentalModels": [
+    "circle-of-competence",
+    "the-lindy-effect"
+   ],
+   "year": 2000,
+   "modelTakeaway": {
+    "model": "circle-of-competence",
+    "line": "Daniels knew exactly where his competence ended and refused to fake past it. The reflections of a man who stayed inside the circle until the circle was the whole craft."
+   },
+   "bestFor": "The philosophy behind the Daniels craft",
+   "isbn13": "9780856676802"
+  },
+  {
+   "id": "the-wristwatch-handbook",
+   "title": "The Wristwatch Handbook: A Comprehensive Guide to Mechanical Wristwatches",
+   "author": "Ryan Schmidt",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Movements",
+    "Reference"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/185149829X.01._SCLZZZZZZZ_.jpg",
+   "description": "The visual textbook on mechanical movements and complications, in plain language and macro photography. Schmidt takes the movement apart on the page \u2014 gear train, escapement, chronograph, perpetual calendar \u2014 so a reader can finally see what the spec sheet is describing. The reference to keep beside the collection.",
+   "amazonUrl": "https://www.amazon.com/dp/185149829X",
+   "list": "new-arrival",
+   "mentalModels": [
+    "systems-thinking",
+    "iceberg-model"
+   ],
+   "year": 2016,
+   "modelTakeaway": {
+    "model": "iceberg-model",
+    "line": "A watch face is the tip; the movement is the mass below the waterline. Schmidt photographs the submerged nine-tenths."
+   },
+   "bestFor": "Mechanical movements, explained visually",
+   "isbn13": "9781851498291"
+  },
+  {
+   "id": "the-theory-of-horology",
+   "title": "The Theory of Horology",
+   "author": "Charles-Andr\u00e9 Reymondin, Georges Monnier, Didier Jeanneret and Umberto Pelaratti",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Craft",
+    "Reference"
+   ],
+   "cover": "https://watchprint.com/storage/2082/1064.jpg",
+   "description": "The Swiss school's own foundation text. Written for trainee horologists and revised across decades, The Theory of Horology covers the mathematics and mechanics beneath the craft \u2014 gearing, escapements, regulation \u2014 at the depth the trade itself demands. No Amazon edition exists; the house doors this one direct to the publisher, Watchprint.",
+   "directUrl": "https://watchprint.com/en/product/theory-of-horology",
+   "list": "new-arrival",
+   "mentalModels": [
+    "first-principles",
+    "systems-thinking"
+   ],
+   "year": 1998,
+   "modelTakeaway": {
+    "model": "first-principles",
+    "line": "The Swiss schools do not teach watchmaking as a set of habits. They teach the theory first, so the hands know why. First principles, formalized as a curriculum."
+   },
+   "bestFor": "The trade's own foundation text",
+   "price": 163.2,
+   "isbn13": "9782940025749"
+  },
+  {
+   "id": "practical-watch-repairing",
+   "title": "Practical Watch Repairing",
+   "author": "Donald de Carle",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Craft",
+    "Repair"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1602393575.01._SCLZZZZZZZ_.jpg",
+   "description": "The classic bench manual, still in print for a reason. De Carle wrote for the working repairer \u2014 diagnosing faults, replacing staffs, timing and regulating \u2014 in language a bench worker can use with the movement open in front of him. First published in 1946; the watches changed less than you'd think.",
+   "amazonUrl": "https://www.amazon.com/dp/1602393575",
+   "list": "new-arrival",
+   "mentalModels": [
+    "checklists",
+    "feedback-loops"
+   ],
+   "year": 1946,
+   "modelTakeaway": {
+    "model": "checklists",
+    "line": "Repair is diagnosis in order: check, isolate, correct, verify. De Carle's manual is a checklist refined by eighty years of benches."
+   },
+   "bestFor": "The classic bench repair manual",
+   "isbn13": "9781602393578"
+  },
+  {
+   "id": "the-watch-thoroughly-revised",
+   "title": "The Watch, Thoroughly Revised: The Art and Craft of Watchmaking",
+   "author": "Gene Stone and Stephen Pulvirent",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Collecting",
+    "Reference"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1419732609.01._SCLZZZZZZZ_.jpg",
+   "description": "The visual encyclopedia of influential timepieces. Stone and Pulvirent survey the watches that matter \u2014 the designs, the makers, the movements \u2014 in large-format photography with essays that respect the reader's intelligence. A browsing book with a reference book's spine.",
+   "amazonUrl": "https://www.amazon.com/dp/1419732609",
+   "list": "new-arrival",
+   "mentalModels": [
+    "the-lindy-effect",
+    "authority-bias"
+   ],
+   "year": 2018,
+   "modelTakeaway": {
+    "model": "the-lindy-effect",
+    "line": "The watches in this encyclopedia earned their pages by surviving. Influence, in horology, is mostly longevity with good design."
+   },
+   "bestFor": "The visual encyclopedia of influential watches",
+   "isbn13": "9781419732607"
+  },
+  {
+   "id": "watches-a-guide-by-hodinkee",
+   "title": "Watches: A Guide by Hodinkee",
+   "author": "Hodinkee (foreword by Joe Thompson, introduction by Benjamin Clymer)",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Collecting",
+    "Reference"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1614288658.01._SCLZZZZZZZ_.jpg",
+   "description": "The modern watch bible. The Hodinkee editors \u2014 the publication that taught a generation to collect \u2014 set down the history, the categories, and the canon in one volume: what to know, what to look for, and why certain references became the references. History and buying guidance from the people who shaped the current market's taste.",
+   "amazonUrl": "https://www.amazon.com/dp/1614288658",
+   "list": "new-arrival",
+   "mentalModels": [
+    "social-proof",
+    "authority-bias"
+   ],
+   "year": 2019,
+   "modelTakeaway": {
+    "model": "social-proof",
+    "line": "Hodinkee did not just report the canon; it helped make it. This guide is worth reading partly to see how taste gets manufactured \u2014 and partly because the taste is good."
+   },
+   "bestFor": "The modern collector's bible",
+   "isbn13": "9781614288657"
+  },
+  {
+   "id": "chasing-time",
+   "title": "Chasing Time: Vintage Wristwatches for the Discerning Collector",
+   "author": "Alistair Gibbons",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Collecting",
+    "Vintage Watches"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0764354957.01._SCLZZZZZZZ_.jpg",
+   "description": "Vintage wristwatches for the discerning collector. Gibbons \u2014 a dealer with decades in the vintage trade \u2014 walks the great references and the traps: dials, cases, provenance, and the discipline of buying the watch, not the story. The eye, trained in print.",
+   "amazonUrl": "https://www.amazon.com/dp/0764354957",
+   "list": "new-arrival",
+   "mentalModels": [
+    "circle-of-competence",
+    "survivorship-absence-blindness"
+   ],
+   "year": 2018,
+   "modelTakeaway": {
+    "model": "circle-of-competence",
+    "line": "Vintage buying punishes everyone who strays outside what they can verify. Gibbons teaches the boundary \u2014 dial, case, movement, provenance \u2014 and to stay inside it."
+   },
+   "bestFor": "Training the vintage collector's eye",
+   "isbn13": "9780764354953"
+  },
+  {
+   "id": "retro-watches",
+   "title": "Retro Watches: The Modern Collector's Guide",
+   "author": "Josh Sims and Mitch Greenblatt",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Collecting",
+    "Design"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0500297576.01._SCLZZZZZZZ_.jpg",
+   "description": "The designs of the 1960s through the 1980s, legends and obscure independents alike. Sims and Greenblatt cover the decades when watch design went bold \u2014 cushion cases, integrated bracelets, quartz shocks \u2014 and why those watches now anchor serious collections. The retro shelf, catalogued.",
+   "amazonUrl": "https://www.amazon.com/dp/0500297576",
+   "list": "new-arrival",
+   "mentalModels": [
+    "the-lindy-effect",
+    "adaptation"
+   ],
+   "year": 2020,
+   "modelTakeaway": {
+    "model": "adaptation",
+    "line": "The quartz crisis forced mechanical design to adapt or die. The retro decades are what adaptation looked like \u2014 and the survivors now set the market's taste."
+   },
+   "bestFor": "1960s\u201380s watch design, catalogued",
+   "isbn13": "9780500297575"
+  },
+  {
+   "id": "invest-in-watches",
+   "title": "Invest in Watches: The Art of Watch Collecting",
+   "author": "Marc Montagne",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Collecting",
+    "Investing"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/2970162016.01._SCLZZZZZZZ_.jpg",
+   "description": "Building a collection that holds its value \u2014 the discipline behind the desire. Montagne treats watch collecting as an allocation problem: which references, at what prices, with what liquidity, and where collectors fool themselves. Read it as a margin-of-safety manual for the wrist.",
+   "amazonUrl": "https://www.amazon.com/dp/2970162016",
+   "list": "new-arrival",
+   "mentalModels": [
+    "margin-of-safety",
+    "opportunity-cost"
+   ],
+   "year": 2022,
+   "modelTakeaway": {
+    "model": "margin-of-safety",
+    "line": "Montagne's whole argument is a margin of safety: buy the reference, the condition, and the price so that being wrong does not ruin you."
+   },
+   "bestFor": "Collecting with an investor's discipline",
+   "isbn13": "9782970162018"
+  },
+  {
+   "id": "moonwatch-only",
+   "title": "Moonwatch Only: The Ultimate OMEGA Speedmaster Guide",
+   "author": "Gr\u00e9goire Rossier and Anthony Marqui\u00e9",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Omega",
+    "Reference"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/2940506302.01._SCLZZZZZZZ_.jpg",
+   "description": "The ultimate Omega Speedmaster guide, documented reference by reference. Rossier and Marqui\u00e9 catalogued every Moonwatch variant \u2014 dials, bezels, movements, production years \u2014 into the book the trade itself uses to authenticate. The third rung of our ladder, under a microscope. Note: the third edition is out of stock at the publisher; copies surface through the marketplace, and a fourth edition is announced for 2027.",
+   "amazonUrl": "https://www.amazon.com/dp/2940506302",
+   "list": "new-arrival",
+   "mentalModels": [
+    "base-rates",
+    "checklists"
+   ],
+   "year": 2014,
+   "modelTakeaway": {
+    "model": "checklists",
+    "line": "Authentication is a checklist executed without romance: reference, dial, bezel, movement, year. This book is that checklist, complete."
+   },
+   "bestFor": "The Speedmaster reference of record",
+   "isbn13": "9782940506309"
+  },
+  {
+   "id": "a-moon-watch-story",
+   "title": "A Moon Watch Story: The Extraordinary Destiny of the Omega Speedmaster",
+   "author": "G.R.A.M",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Omega",
+    "History"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/2940506612.01._SCLZZZZZZZ_.jpg",
+   "description": "The Speedmaster's extraordinary destiny, told as narrative. Where Moonwatch Only catalogues, A Moon Watch Story recounts \u2014 how a racing chronograph became the watch worn on the Moon, and what that did to the watch and the men who wore it. The story behind the reference numbers.",
+   "amazonUrl": "https://www.amazon.com/dp/2940506612",
+   "list": "new-arrival",
+   "mentalModels": [
+    "narrative-fallacy",
+    "the-lindy-effect"
+   ],
+   "year": 2019,
+   "modelTakeaway": {
+    "model": "the-lindy-effect",
+    "line": "The Speedmaster survived because it was there \u2014 tested, chosen, flown. Lindy with a NASA certificate: what endured the hardest environment earned the longest life."
+   },
+   "bestFor": "The Speedmaster story, told as narrative",
+   "isbn13": "9782940506613"
+  },
+  {
+   "id": "rolex-the-impossible-collection",
+   "title": "Rolex: The Impossible Collection",
+   "author": "Fabienne Reybaud",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Rolex",
+    "Icons"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1649802838.01._SCLZZZZZZZ_.jpg",
+   "description": "The crown, in one monumental volume. Reybaud surveys a century of Rolex \u2014 the references that built the most recognized name in watches \u2014 in Assouline's large-format treatment. Part history, part monument; the icons shelf's centerpiece.",
+   "amazonUrl": "https://www.amazon.com/dp/1649802838",
+   "list": "new-arrival",
+   "mentalModels": [
+    "brand-equity",
+    "scarcity"
+   ],
+   "year": 2018,
+   "modelTakeaway": {
+    "model": "brand-equity",
+    "line": "Rolex is the purest case of brand equity in objects: the name carries value the steel alone never could. This volume is the equity, photographed."
+   },
+   "bestFor": "Rolex's century in one volume",
+   "isbn13": "9781649802835"
+  },
+  {
+   "id": "the-cartiers",
+   "title": "The Cartiers: The Untold Story of the Family Behind the Jewelry Empire",
+   "author": "Francesca Cartier Brickell",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Cartier",
+    "History"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0525621636.01._SCLZZZZZZZ_.jpg",
+   "description": "The family behind the jewellery empire \u2014 and the Tank. Brickell, a descendant, opens the family archive: three brothers, three capitals, and the house that turned taste into an empire. For the watch reader, it is the origin story of the Tank and the Santos, told from inside the family.",
+   "amazonUrl": "https://www.amazon.com/dp/0525621636",
+   "list": "new-arrival",
+   "mentalModels": [
+    "brand-equity",
+    "incentives"
+   ],
+   "year": 2019,
+   "modelTakeaway": {
+    "model": "brand-equity",
+    "line": "Cartier sold recognition before it sold objects \u2014 the red box was the argument. Brickell shows the family building that equity, brother by brother, city by city."
+   },
+   "bestFor": "The Cartier family, from inside the archive",
+   "isbn13": "9780525621638"
+  },
+  {
+   "id": "a-man-and-his-watch",
+   "title": "A Man & His Watch: Iconic Watches and Stories from the Men Who Wore Them",
+   "author": "Matt Hranek",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Collecting",
+    "Stories"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/1579657141.01._SCLZZZZZZZ_.jpg",
+   "description": "Seventy-six watches, seventy-six men, and why the object matters. Hranek photographs the watches and records the stories \u2014 inheritance, achievement, survival \u2014 that make a timepiece irreplaceable to the man who wears it. Every list in the trade agrees on this one, because it understands what the spec tables cannot say: a watch is kept for the life it witnessed.",
+   "amazonUrl": "https://www.amazon.com/dp/1579657141",
+   "list": "new-arrival",
+   "mentalModels": [
+    "remembering-self",
+    "endowment"
+   ],
+   "year": 2017,
+   "modelTakeaway": {
+    "model": "remembering-self",
+    "line": "The remembering self keeps the watch long after the experiencing self has forgotten the price. Hranek's seventy-six stories are that gap, documented."
+   },
+   "bestFor": "Why a watch is kept \u2014 seventy-six stories",
+   "isbn13": "9781579657147"
   }
  ],
  "products": [
