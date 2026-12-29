@@ -3494,6 +3494,49 @@
    },
    "bestFor": "Why a watch is kept — seventy-six stories",
    "isbn13": "9781579657147"
+  },
+  {
+   "id": "horology-kaplan",
+   "title": "Horology: An Illustrated Primer on the History, Philosophy, and Science of Time",
+   "author": "Barry B. Kaplan",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "History",
+    "Collecting"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/0764363921.01._SCLZZZZZZZ_.jpg",
+   "description": "The beginner's three needs in one volume: the history of keeping time, the mechanics inside a watch, and the memorable watches and brands — with retail prices printed beside nearly every watch, a rarity in the literature. A third-generation watch-industry man writes the primer he wished existed.",
+   "amazonUrl": "https://www.amazon.com/dp/0764363921",
+   "list": "new-arrival",
+   "mentalModels": [
+    "first-principles"
+   ],
+   "year": 2022,
+   "bestFor": "The first watch book — history, mechanics, brands",
+   "isbn13": "9780764363924"
+  },
+  {
+   "id": "the-pursuit-of-time",
+   "title": "The Pursuit of Time",
+   "author": "Roger W. Smith",
+   "genre": "Non-Fiction",
+   "themes": [
+    "Horology",
+    "Craft",
+    "Independent Watchmaking"
+   ],
+   "cover": "https://images-na.ssl-images-amazon.com/images/P/103699684X.01._SCLZZZZZZZ_.jpg",
+   "description": "George Daniels' apprentice tells his own story in order: the ferry rides to the master's workshop, the co-axial escapement, the Isle of Man atelier, and full production records of more than two hundred watches made the slow way. Hodinkee's first wholly published book, foreword by Ben Clymer. Most of us will never see a Roger Smith watch in person; this is the next best thing.",
+   "amazonUrl": "https://www.amazon.com/s?k=9781036996840",
+   "list": "new-arrival",
+   "mentalModels": [
+    "compounding",
+    "craft"
+   ],
+   "year": 2026,
+   "bestFor": "Craft carried across a generation — Daniels to Smith",
+   "isbn13": "9781036996840"
   }
  ],
  "products": [
